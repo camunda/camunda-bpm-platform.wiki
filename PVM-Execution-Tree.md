@@ -11,7 +11,7 @@ Before considering runtime state, let's define the notion of *activities* the pr
 
 Consider the following example:
 
-![Composition Example][img/execution-tree/compositionExample.svg]
+[[img/execution-tree/compositionExample.svg]]
 
 Out of these, the following activities are scope activities:
 
