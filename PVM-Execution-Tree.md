@@ -152,7 +152,7 @@ The activity instance id is set on an execution following the first matching rul
 
 For Example:
 
-[[img/execution-tree/activity-instance-ids-on-execution-tree]]
+[[img/execution-tree/activity-instance-ids-on-execution-tree.png]]
 
 When both activities, **A** and **B**, are active, the execution tree looks as follows:
 
