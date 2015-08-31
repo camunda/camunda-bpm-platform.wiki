@@ -156,6 +156,6 @@ For Example:
 
 When both activities, **A** and **B**, are active, the execution tree looks as follows:
 
-![img/execution-tree/activity-instance-ids-on-execution-tree.png][img/execution-tree/activity-instance-ids-on-execution-tree.png]
+[[img/execution-tree/activity-instance-ids-on-execution-tree.png]]
 
 Both executions **4** and **6** have no child executions and have the activity instance id of the user task **A** and **B**. The executions **3** and **5** have the same activity instance id because **5** execute the composite activity **Subprocess**. **1** is the execution of the process instance and has the id of the process instance as activity instance id. The execution **2** does not match the other patterns and take the activity instance id of the parent execution **1**.
