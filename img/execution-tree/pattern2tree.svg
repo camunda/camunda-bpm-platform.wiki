@@ -8,11 +8,14 @@
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    version="1.0"
-   width="694.64178"
-   height="237.1763"
+   width="723.14001"
+   height="237.1875"
    id="svg3021"
-   inkscape:version="0.48.5 r10040"
-   sodipodi:docname="Dokument im Speicher 3">
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="pattern2tree.svg"
+   inkscape:export-filename="/home/meyerd/Documents/Workspace/camunda-bpm-platform.wiki/img/execution-tree/pattern2tree.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
   <metadata
      id="metadata3107">
     <rdf:RDF>
@@ -34,8 +37,8 @@
      guidetolerance="10"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:window-width="1920"
-     inkscape:window-height="1053"
+     inkscape:window-width="1600"
+     inkscape:window-height="855"
      id="namedview3105"
      showgrid="false"
      fit-margin-top="15"
@@ -43,17 +46,17 @@
      fit-margin-right="15"
      fit-margin-bottom="15"
      inkscape:zoom="0.98900575"
-     inkscape:cx="437.35867"
-     inkscape:cy="76.380466"
-     inkscape:window-x="1911"
-     inkscape:window-y="-9"
-     inkscape:window-maximized="1"
+     inkscape:cx="437.05665"
+     inkscape:cy="76.386189"
+     inkscape:window-x="0"
+     inkscape:window-y="45"
+     inkscape:window-maximized="0"
      inkscape:current-layer="g3025" />
   <defs
      id="defs3023" />
   <g
      id="g3025"
-     transform="translate(-30.986675,-28.130477)">
+     transform="translate(-31.288691,-28.125)">
     <path
        style="fill:#5b9bd5;fill-opacity:1;fill-rule:evenodd;stroke:none"
        d="m 332.89227,44.105601 0,69.608839 103.51315,0 0,-69.608839 -103.51315,0 z"
@@ -78,13 +81,13 @@
        id="text3035">isScope</text>
     <text
        xml:space="preserve"
-       x="518.96655"
+       x="540.96655"
        y="59.809757"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3037">: </text>
     <text
        xml:space="preserve"
-       x="529.01788"
+       x="551.01788"
        y="59.809757"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3039">true</text>
@@ -96,13 +99,13 @@
        id="text3041">isConcurrent</text>
     <text
        xml:space="preserve"
-       x="561.72198"
+       x="583.72198"
        y="83.812805"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3043">: </text>
     <text
        xml:space="preserve"
-       x="571.77332"
+       x="593.77332"
        y="83.812805"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3045">false</text>
@@ -120,7 +123,7 @@
        id="text3049">ctivityId</text>
     <text
        xml:space="preserve"
-       x="532.61835"
+       x="554.61835"
        y="107.81585"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3051">: null</text>
@@ -148,13 +151,13 @@
        id="text3059">isScope</text>
     <text
        xml:space="preserve"
-       x="624.68768"
+       x="646.68768"
        y="195.39302"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3061">: </text>
     <text
        xml:space="preserve"
-       x="634.73895"
+       x="656.73895"
        y="195.39302"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3063">false</text>
@@ -166,13 +169,13 @@
        id="text3065">isConcurrent</text>
     <text
        xml:space="preserve"
-       x="667.44312"
+       x="689.44312"
        y="219.39607"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3067">: </text>
     <text
        xml:space="preserve"
-       x="677.49438"
+       x="699.49438"
        y="219.39607"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3069">true</text>
@@ -184,13 +187,13 @@
        id="text3071">a</text>
     <text
        xml:space="preserve"
-       x="573.53119"
+       x="575.53119"
        y="243.39911"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3073">ctivityId</text>
     <text
        xml:space="preserve"
-       x="638.33942"
+       x="660.33942"
        y="243.39911"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3075">: B</text>
@@ -218,13 +221,13 @@
        id="text3083">isScope</text>
     <text
        xml:space="preserve"
-       x="105.84809"
+       x="127.84809"
        y="195.39302"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3085">: </text>
     <text
        xml:space="preserve"
-       x="115.89937"
+       x="137.89937"
        y="195.39302"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3087">false</text>
@@ -236,13 +239,13 @@
        id="text3089">isConcurrent</text>
     <text
        xml:space="preserve"
-       x="148.60352"
+       x="170.60352"
        y="219.39607"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3091">: </text>
     <text
        xml:space="preserve"
-       x="158.6548"
+       x="180.6548"
        y="219.39607"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3093">true</text>
@@ -254,13 +257,13 @@
        id="text3095">a</text>
     <text
        xml:space="preserve"
-       x="54.691589"
+       x="56.691589"
        y="243.39911"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3097">ctivityId</text>
     <text
        xml:space="preserve"
-       x="119.49982"
+       x="141.49982"
        y="243.39911"
        style="font-size:19.95253372px;font-style:normal;font-weight:normal;text-align:start;text-anchor:start;fill:#000000;font-family:Calibri"
        id="text3099">: A</text>

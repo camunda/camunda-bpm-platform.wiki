@@ -14,8 +14,11 @@
    viewBox="203 137 519 254"
    version="1.1"
    id="svg5395"
-   inkscape:version="0.48.5 r10040"
-   sodipodi:docname="pattern2.svg">
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="pattern2.svg"
+   inkscape:export-filename="/home/meyerd/Documents/Workspace/camunda-bpm-platform.wiki/img/execution-tree/pattern2.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
   <metadata
      id="metadata5727">
     <rdf:RDF>
@@ -24,6 +27,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -36,8 +40,8 @@
      guidetolerance="10"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:window-width="640"
-     inkscape:window-height="480"
+     inkscape:window-width="1600"
+     inkscape:window-height="855"
      id="namedview5725"
      showgrid="false"
      fit-margin-top="15"
@@ -48,7 +52,7 @@
      inkscape:cx="259.5"
      inkscape:cy="127"
      inkscape:window-x="0"
-     inkscape:window-y="380"
+     inkscape:window-y="45"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg5395" />
   <defs

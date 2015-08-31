@@ -14,8 +14,11 @@
    viewBox="135 78 592 394"
    version="1.1"
    id="svg3987"
-   inkscape:version="0.48.5 r10040"
-   sodipodi:docname="compositionExample.svg">
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="compositionExample.svg"
+   inkscape:export-filename="/home/meyerd/Documents/Workspace/camunda-bpm-platform.wiki/img/execution-tree/compositionExample.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
   <metadata
      id="metadata4521">
     <rdf:RDF>
@@ -24,6 +27,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -36,8 +40,8 @@
      guidetolerance="10"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:window-width="1920"
-     inkscape:window-height="1053"
+     inkscape:window-width="1600"
+     inkscape:window-height="855"
      id="namedview4519"
      showgrid="false"
      fit-margin-top="15"
@@ -47,9 +51,9 @@
      inkscape:zoom="1.3074792"
      inkscape:cx="193.94958"
      inkscape:cy="249.62823"
-     inkscape:window-x="1911"
-     inkscape:window-y="-9"
-     inkscape:window-maximized="1"
+     inkscape:window-x="0"
+     inkscape:window-y="45"
+     inkscape:window-maximized="0"
      inkscape:current-layer="svg3987" />
   <defs
      id="defs3989">
