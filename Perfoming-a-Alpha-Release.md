@@ -1,0 +1,60 @@
+# Docs
+
+## 1. Merge `camunda-docs-manual` `master` branch into `latest` branch (hard)
+```
+git checkout master
+git pull
+git checkout latest
+git reset --hard master
+```
+
+## 2. Edit `baseurl` and `params: section: version` `config.yaml`:
+```
+---
+baseurl: "/manual/develop/"       <==== CHANGE TO "/manual/latest/"
+languageCode: "en-us"
+title: "Camunda BPM documentation"
+theme: "camunda"
+
+blackfriday:
+  plainIdAnchors: true
+
+params:
+  sections:
+    - id: "get-started"
+      name: "Get Started"
+      url: "/get-started"
+    - id: "manual"
+      name: "Manual"
+      url: "/manual"
+    - id: "enterprise"
+      name: "Enterprise"
+      url: "/enterprise"
+  section:
+    id: "manual"
+    version: "develop"   <== CHANGE TO "latest"
+    versionAlias: "7.4"
+    versions:
+      - "latest"
+      - "7.3"
+      - "7.2"
+      - "7.1"
+      - "7.0"
+      - "develop"
+  github:
+    repositoryName: "camunda/camunda-docs-manual"
+    branch: "master"
+...
+```
+
+## 3. Run `hugo` and check result
+
+## 4. Commit changes
+```
+git commit -a -m "chore(release): release master as latest"
+```
+
+## 5. Force push to latest
+```
+git push -f origin latest
+```
