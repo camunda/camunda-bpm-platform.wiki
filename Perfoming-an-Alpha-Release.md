@@ -6,7 +6,7 @@ Steps:
 - [ ] Trigger the release build
 - [ ] Test Release
 - [ ] Release the documentation (manual)
-- [ ] Release Javadocs
+- [ ] [Release Javadocs](#release-javadocs)
 - [ ] Release Jira
 - [ ] Write a Blogpost 
 - [ ] Update the Enterprise Download Page
