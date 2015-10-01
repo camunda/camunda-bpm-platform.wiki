@@ -129,6 +129,34 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 # Update the Enterprise Download Page
 
+Add the latest release to the following page `camunda-docs-static/enterprise/content/download.md`.
+
+All releases are handled as HUGO page variables in the document header. Add the release in the following format:
+
+```
+  branches:
+  - branch: "X.Y"
+    releases:
+    - number: "X.Y.0-alphaZ"
+      note: "http://url-to-release-note.html"
+      date: "2015.09.30"
+```
+
+## Release the Enterprise Page
+
+Commit the changes and build the enterprise page:
+
+```
+git commit -m "chore(download): add 7.4.0-alpha2 to download page"
+
+git push origin master
+```
+
+Review your commit on http://stage.docs.camunda.org/enterprise/download/
+
+Once it is staged there, release it by triggering the following build:
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(enterprise)/
+
 # Update the Community Download Page
 
 Send Email to Neville:
