@@ -180,4 +180,15 @@ XX
 Title of the blogpost must be in the following format: Camunda 7.4.0-Alpha2 released
 
 
+# Inform EE Customer (Mailchimp)
+
+Copy an existing alpha release notes campaign (select campaign and click 'replicate'). Have a look at the EE-Customer folder in the campaigns overview.
+
+Adjust the version information. Check all links and adjust the urls.
+
+Finaly enter the Preview & Test mode and double-check all links. 
+
+At least publish the mail.
+
+
 # Make Noise
