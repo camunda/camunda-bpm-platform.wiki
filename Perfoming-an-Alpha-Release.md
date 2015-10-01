@@ -28,7 +28,7 @@ Click on the "Run" icon.
 
 As part of an alpha release, the current `master` content needs to be released as `latest`.
 
-## 1. Merge `camunda-docs-manual` `master` branch into `latest` branch (hard)
+#### 1. Merge `camunda-docs-manual` `master` branch into `latest` branch (hard)
 ```
 git checkout master
 git pull
@@ -36,7 +36,7 @@ git checkout latest
 git reset --hard master
 ```
 
-## 2. Edit `baseurl` and `params: section: version` `config.yaml`:
+#### 2. Edit `baseurl` and `params: section: version` `config.yaml`:
 ```
 ---
 baseurl: "/manual/develop/"       <==== CHANGE TO "/manual/latest/"
@@ -75,24 +75,26 @@ params:
 ...
 ```
 
-## 3. Run `hugo` and check result
+#### 3. Run `hugo` and check result
 
-## 4. Commit changes
+#### 4. Commit changes
 ```
 git commit -a -m "chore(release): release master as latest"
 ```
 
-## 5. Force push to latest
+#### 5. Force push to latest
 ```
 git push -f origin latest
 ```
 
-## 6. Release Stage
+#### 6. Release Stage
 
 The content will be published to http://stage.docs.camunda.org/manual/latest/
 
 Once it is staged there, release it by triggering the following build:
 https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/
+
+Now the new content is available in http://docs.camunda.org/manual/latest/
 
 # Test Release
 
