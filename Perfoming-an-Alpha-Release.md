@@ -1,4 +1,8 @@
-# Docs
+
+
+# Releasing the documentation
+
+As part of an alpha release, the current `master` content needs to be released as `latest`.
 
 ## 1. Merge `camunda-docs-manual` `master` branch into `latest` branch (hard)
 ```
