@@ -5,7 +5,7 @@ Steps:
 
 - [ ] Trigger the release build
 - [ ] Test Release
-- [ ] Release the documentation
+- [ ] Release the documentation (manual)
 - [ ] Release Jira
 - [ ] Write a Blogpost 
 - [ ] Update the Enterprise Download Page
@@ -23,7 +23,7 @@ https://app.camunda.com/jenkins-release/view/Release-Master/
 
 Click on the "Run" icon.
 
-# Release the Documentation
+# Release the Documentation (Manual)
 
 As part of an alpha release, the current `master` content needs to be released as `latest`.
 
