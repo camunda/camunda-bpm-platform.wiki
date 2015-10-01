@@ -85,6 +85,18 @@ git push -f origin latest
 
 # Update the Enterprise Download Page
 
+Send Email to Neville:
+
+```
+Hi Neville,
+
+we have staged a new Community Alpha release. The version is 7.4.0-alpha2.
+Could you please update the community download page accordingly?
+
+Thank you,
+XX
+```
+
 # Update the Community Download Page
 
 # Write a Blogpost
