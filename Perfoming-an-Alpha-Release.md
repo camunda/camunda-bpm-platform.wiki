@@ -1,4 +1,21 @@
+Steps:
 
+- [ ] Trigger the release build
+- [ ] Release the documentation
+- [ ] Release Jira
+- [ ] Update EE Download Page
+- [ ] Update Community Download Page
+- [ ] Write Blogpost 
+- [ ] Make Noise (Twitter)
+
+
+# Triggering the release Build
+
+Open the following URL in Jenkins:
+
+https://app.camunda.com/jenkins-release/view/Release-Master/
+
+Click on the "Run" icon.
 
 # Releasing the documentation
 
