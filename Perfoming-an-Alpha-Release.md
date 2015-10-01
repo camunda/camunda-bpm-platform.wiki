@@ -3,14 +3,14 @@ All tests run successfully in CI.
 
 Steps:
 
-- [ ] Trigger the release build
+- [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
-- [ ] Release the documentation (manual)
+- [ ] [Release the documentation (manual)](#release-the-documentation-manual)
 - [ ] [Release Javadocs](#release-javadocs)
-- [ ] Release Jira
-- [ ] Write a Blogpost 
-- [ ] Update the Enterprise Download Page
-- [ ] Update the Community Download Page
+- [ ] [Release Jira](#release-jira)
+- [ ] [Write a Blogpost](#write-a-blogpost)
+- [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
+- [ ] [Update the Community Download Page](#update-the-community-download-page)
 - [ ] Inform EE Customers (Mailchimp)
 - [ ] Make Noise (Twitter)
 - [ ] Drink Beer
@@ -130,6 +130,8 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 # Update the Enterprise Download Page
 
+# Update the Community Download Page
+
 Send Email to Neville:
 
 ```
@@ -141,8 +143,6 @@ Could you please update the community download page accordingly?
 Thank you,
 XX
 ```
-
-# Update the Community Download Page
 
 # Write a Blogpost
 
