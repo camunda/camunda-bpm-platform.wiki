@@ -6,6 +6,7 @@ Steps:
 - [ ] Trigger the release build
 - [ ] Test Release
 - [ ] Release the documentation (manual)
+- [ ] Release Javadocs
 - [ ] Release Jira
 - [ ] Write a Blogpost 
 - [ ] Update the Enterprise Download Page
@@ -86,6 +87,13 @@ git commit -a -m "chore(release): release master as latest"
 git push -f origin latest
 ```
 
+## 6. Release Stage
+
+The content will be published to http://stage.docs.camunda.org/manual/latest/
+
+Once it is staged there, release it by triggering the following build:
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/
+
 # Test Release
 
 Test the release. If you are satisfied with the release, send an email to camundabpm@camunda.com:
@@ -96,6 +104,27 @@ Hey,
 the release test passed, you can commit to master again :)
 
 ```
+
+# Release Javadocs
+
+First you need to stage a version of the javadocs. To do this, trigger the following build with the correct parameters:
+
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-javadoc-stage/
+
+Example for correct parameters:
+
+* VERSION: `7.4`
+* BRANCH_OR_TAG: `7.4.0-alpha2`
+
+Once the build is done, the javadocs are staged:
+
+http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/
+
+Verify that the folder where the name is the version you provided as parameter to the build contains the correct javadocs.
+
+After that, release the javadocs by triggering the following build:
+
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.4)/
 
 # Release Jira
 
