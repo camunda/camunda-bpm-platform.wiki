@@ -7,6 +7,7 @@ Steps:
 - [ ] Update the Community Download Page
 - [ ] Write a Blogpost 
 - [ ] Make Noise (Twitter)
+- [ ] Drink Beer
 
 
 # Trigger the Release Build
