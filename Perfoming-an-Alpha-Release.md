@@ -3,13 +3,13 @@ Steps:
 - [ ] Trigger the release build
 - [ ] Release the documentation
 - [ ] Release Jira
-- [ ] Update EE Download Page
-- [ ] Update Community Download Page
-- [ ] Write Blogpost 
+- [ ] Update the Enterprise Download Page
+- [ ] Update the Community Download Page
+- [ ] Write a Blogpost 
 - [ ] Make Noise (Twitter)
 
 
-# Triggering the release Build
+# Trigger the Release Build
 
 Open the following URL in Jenkins:
 
@@ -17,7 +17,7 @@ https://app.camunda.com/jenkins-release/view/Release-Master/
 
 Click on the "Run" icon.
 
-# Releasing the documentation
+# Release the Documentation
 
 As part of an alpha release, the current `master` content needs to be released as `latest`.
 
@@ -79,3 +79,13 @@ git commit -a -m "chore(release): release master as latest"
 ```
 git push -f origin latest
 ```
+
+# Release Jira
+
+# Update the Enterprise Download Page
+
+# Update the Community Download Page
+
+# Write a Blogpost
+
+# Make Noise
