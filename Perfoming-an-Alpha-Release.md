@@ -117,4 +117,7 @@ XX
 
 # Write a Blogpost
 
+Title of the blogpost must be in the following format: Camunda 7.4.0-Alpha2 released
+
+
 # Make Noise
