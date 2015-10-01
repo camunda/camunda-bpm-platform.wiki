@@ -1,6 +1,3 @@
-Preconditions:
-All tests run successfully in CI.
-
 Steps:
 
 - [ ] [Trigger the release build](#trigger-the-release-build)
