@@ -10,7 +10,7 @@ Steps:
 - [ ] [Update the Community Download Page](#update-the-community-download-page)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp)
 - [ ] [Make Noise (Twitter)](#make-noise)
-- [ ] Drink Beer
+- [ ] [Drink Beer](#drink-beer)
 
 
 # Trigger the Release Build
@@ -192,3 +192,7 @@ At least publish the mail.
 
 
 # Make Noise
+
+# Drink Beer
+
+**Heaps Up** before you treat your colleagues to a beer check the level of the fridge!!!
