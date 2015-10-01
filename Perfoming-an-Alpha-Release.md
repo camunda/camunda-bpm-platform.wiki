@@ -1,6 +1,10 @@
+Preconditions:
+All tests run successfully in CI.
+
 Steps:
 
 - [ ] Trigger the release build
+- [ ] Test Release
 - [ ] Release the documentation
 - [ ] Release Jira
 - [ ] Update the Enterprise Download Page
@@ -79,6 +83,17 @@ git commit -a -m "chore(release): release master as latest"
 ## 5. Force push to latest
 ```
 git push -f origin latest
+```
+
+# Test Release
+
+Test the release. If you are satisfied with the release, send an email to camundabpm@camunda.com:
+
+```
+Hey,
+
+the release test passed, you can commit to master again :)
+
 ```
 
 # Release Jira
