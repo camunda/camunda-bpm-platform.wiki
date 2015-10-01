@@ -8,8 +8,8 @@ Steps:
 - [ ] [Write a Blogpost](#write-a-blogpost)
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
 - [ ] [Update the Community Download Page](#update-the-community-download-page)
-- [ ] Inform EE Customers (Mailchimp)
-- [ ] Make Noise (Twitter)
+- [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp)
+- [ ] [Make Noise (Twitter)](#make-noise)
 - [ ] Drink Beer
 
 
