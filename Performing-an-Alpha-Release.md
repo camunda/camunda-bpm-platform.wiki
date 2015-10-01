@@ -139,7 +139,11 @@ Send Email to Neville:
 ```
 Hi Neville,
 
-we have staged a new Community Alpha release. The version is 7.4.0-alpha2.
+we have staged a new Community Alpha release.
+
+* The version is 7.4.0-alpha2.
+* The link to the blogpost will be http://blog.camunda.org/2015/10/camunda-740-alpha2-released.html
+
 Could you please update the community download page accordingly?
 
 Thank you,
