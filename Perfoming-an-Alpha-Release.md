@@ -10,6 +10,7 @@ Steps:
 - [ ] Update the Enterprise Download Page
 - [ ] Update the Community Download Page
 - [ ] Write a Blogpost 
+- [ ] Inform EE Customers (Mailchimp)
 - [ ] Make Noise (Twitter)
 - [ ] Drink Beer
 
