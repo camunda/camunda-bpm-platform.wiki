@@ -17,7 +17,7 @@ Steps:
 
 Open the following URL in Jenkins:
 
-https://app.camunda.com/jenkins-release/view/Release-Master/
+https://ci.camunda.com/jenkins/release/view/Release-Master/
 
 Click on the "Run" icon.
 
