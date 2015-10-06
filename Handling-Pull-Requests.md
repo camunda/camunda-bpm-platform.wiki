@@ -15,3 +15,6 @@ Problems from the past
 
 The following BPMN diagram shows the process of how we handle pull requests:
 
+[[img/pull-requests.png]]
+
+
