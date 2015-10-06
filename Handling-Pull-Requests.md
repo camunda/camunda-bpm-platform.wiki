@@ -5,7 +5,7 @@ Goals
 - All pull requests are worked on.
 - Provide fast and transparent feedback to the community.
 - We want to help people to write mergeable code.
-- A negative decision (will not merge) is better than no decision at all.
+- A negative decision ("will not merge") is better than no decision at all.
 
 Problems from the past
 
