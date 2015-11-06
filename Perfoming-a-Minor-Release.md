@@ -11,11 +11,10 @@ When the new version is 7.x, a new instance migration project that performs upgr
 
 * In the [instance-migration project][instance-migration] and its most recent `test-fixture` project, set the property `camunda.version.current` to `7.(x-1).0`
 * Add a new module called `test-fixture-7(x)`
-* Configure the new module such that it executes patch scripts and upgrade scripts from 7.(x-1).0 to 7.(x).0-SNAPSHOT (take a look at other `test-fixture` projects)
+* Configure the new module such that it executes patch scripts and upgrade scripts from `7.(x-1).0` to `7.(x).0-SNAPSHOT` (take a look at other `test-fixture` projects)
 * Add the module to the [instance migration pom][instance-migration-pom]
 
 [database-pom]: https://github.com/camunda/camunda-bpm-platform/blob/master/database/pom.xml
 [typed-values-pom]: https://github.com/camunda/camunda-commons/blob/master/typed-values/pom.xml
 [instance-migration]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration
 [instance-migration-pom]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration/pom.xml
-[instance-migration-test-pom]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration/test-migration/pom.xml
