@@ -7,7 +7,7 @@ If the minor release includes a new commons release, update the `version.old` pr
 
 # Add instance migration project
 
-When the new version is 7.x, a new instance migration project that performs upgrade logic from 7.(x-2) to 7.(x-1) has to be added. Perform the following steps:
+When the new version is 7.x, a new instance migration project that performs upgrade logic from 7.(x-1) to 7.(x) has to be added. Perform the following steps:
 
 * In the [instance-migration project][instance-migration] and its most recent `test-fixture` project, set the property `camunda.version.current` to `7.(x-1).0`
 * Add a new module called `test-fixture-7(x)`
