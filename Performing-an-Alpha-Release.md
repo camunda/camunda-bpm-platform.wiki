@@ -2,6 +2,7 @@ Steps:
 
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
+- [ ] [Release Maven Central](#release-maven-central)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual)
 - [ ] [Release Javadocs](#release-javadocs)
 - [ ] [Release Jira](#release-jira)
@@ -20,6 +21,10 @@ Open the following URL in Jenkins:
 https://ci.camunda.com/jenkins/release/view/Release-Master/
 
 Click on the "Run" icon.
+
+# Release Maven Central
+
+The artifacts are only staged in maven central. In order to make them publicly available, the stage has to be released. XXX
 
 # Release the Documentation (Manual)
 
