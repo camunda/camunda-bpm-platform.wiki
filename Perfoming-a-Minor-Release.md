@@ -9,10 +9,10 @@ If the minor release includes a new commons release, update the `version.old` pr
 
 When the new version is 7.x, a new instance migration project that performs upgrade logic from 7.(x-2) to 7.(x-1) has to be added. Perform the following steps:
 
-* In the [instance-migration project][instance-migration], add a new module called `test-fixture-7(x-1)`
-* Configure the module such that it executes patch scripts and upgrade scripts from 7.(x-2).0 to 7.(x-1).0 (take a look at other `test-fixture` projects and the SQL script execution configured in the `test-migration` project)
+* In the [instance-migration project][instance-migration] and its most recent `test-fixture` project, set the property `camunda.version.current` to `7.(x-1).0`
+* Add a new module called `test-fixture-7(x)`
+* Configure the new module such that it executes patch scripts and upgrade scripts from 7.(x-1).0 to 7.(x).0-SNAPSHOT (take a look at other `test-fixture` projects)
 * Add the module to the [instance migration pom][instance-migration-pom]
-* In the [instance migration test pom][instance-migration-test-pom], set the property `camunda.version.previous` to 7.(x-1).0. Clear the sections that execute upgrade SQL scripts
 
 [database-pom]: https://github.com/camunda/camunda-bpm-platform/blob/master/database/pom.xml
 [typed-values-pom]: https://github.com/camunda/camunda-commons/blob/master/typed-values/pom.xml
