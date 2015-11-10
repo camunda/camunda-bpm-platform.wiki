@@ -1,11 +1,12 @@
+# Product code changes
 
-# Update "old version" in maven
+## Update "old version" in maven
 
 Update the `camunda.version.old` properties in [camunda-bpm-platform][database-pom].
 
 If the minor release includes a new commons release, update the `version.old` properties in [camunda/camunda-commons][typed-values-pom].
 
-# Add instance migration project
+## Add instance migration project
 
 When the new version is 7.x, a new instance migration project that performs upgrade logic from 7.(x-1) to 7.(x) has to be added. Perform the following steps:
 
@@ -18,3 +19,25 @@ When the new version is 7.x, a new instance migration project that performs upgr
 [typed-values-pom]: https://github.com/camunda/camunda-commons/blob/master/typed-values/pom.xml
 [instance-migration]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration
 [instance-migration-pom]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration/pom.xml
+
+# CI tasks
+
+## [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
+- Branch _master_ and rename it to minor release version, eg. 7.4.
+- On _master_, change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
+- ...
+
+## [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
+- Branch _master_ Jenkins (or latest maintenance Jenkins?) // TODO clarify!!!
+- ...
+
+## [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
+- Add configuration for the new _branch_ Jenkins to the corresponding docker-compose file
+- Add healthcheck to consul config
+- Restart consul client on node where _branch_ Jenkins is running
+- ...
+
+## [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
+- Add URL for _branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
+- Add URL for _branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
+- ...
