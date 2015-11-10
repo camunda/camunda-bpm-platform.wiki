@@ -35,7 +35,7 @@ When the new version is 7.x, a new instance migration project that performs upgr
 ## [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
 - Add configuration for the new _branch_ Jenkins to the corresponding docker-compose file
 - Add healthcheck to consul config
-- Restart consul client on node where _branch_ Jenkins is running
+- Restart consul client on node where _branch_ Jenkins is running so the new healthcheck is picked up
 - ...
 
 ## [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
