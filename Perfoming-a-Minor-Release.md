@@ -43,7 +43,7 @@ When the new version is 7.x, a new instance migration project that performs upgr
 - On _master_, change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
 - On _maintenance_ branch, change return value of ```isMaintenance()``` in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) to true.
 - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
-- add entry to map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
+- On _master_ branch, add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
 - ...
 
 ### [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
