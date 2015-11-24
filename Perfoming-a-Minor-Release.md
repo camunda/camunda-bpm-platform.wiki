@@ -1,12 +1,15 @@
-# Product code changes
 
-## Update "old version" in maven
+# Post Release Steps
+
+## Product code changes
+
+### Update "old version" in maven
 
 Update the `camunda.version.old` properties in [camunda-bpm-platform][database-pom].
 
 If the minor release includes a new commons release, update the `version.old` properties in [camunda/camunda-commons][typed-values-pom].
 
-## Add instance migration project
+### Add instance migration project
 
 When the new version is 7.x, a new instance migration project that performs upgrade logic from 7.(x-1) to 7.(x) has to be added. Perform the following steps:
 
@@ -20,16 +23,16 @@ When the new version is 7.x, a new instance migration project that performs upgr
 [instance-migration]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration
 [instance-migration-pom]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration/pom.xml
 
-# CI tasks
+## CI tasks
 
-## [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
+### [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
 - Branch _master_ and rename it to minor release version, e.g. 7.4.
 - On _master_, change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
 - On _maintenance_ branch, change return value of ```isMaintenance()``` in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) to true.
 - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
 - ...
 
-## [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
+### [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
 - Branch _master_ Jenkins
 - Change the following files:
   - In ```Dockerfile``` adjust:
@@ -45,13 +48,13 @@ When the new version is 7.x, a new instance migration project that performs upgr
     - increase ```sshLaunchTimeoutSeconds``` to _300_ seconds
     - increase ```idleTerminationMinutes``` to 5 minutes
 
-## [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
+### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
 - Add configuration for the new _branch_ Jenkins to the corresponding docker-compose file
 - Add healthcheck to consul config
 - Restart consul client on node where _branch_ Jenkins is running so the new healthcheck is picked up
 - ...
 
-## [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
+### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
 - Add URL for _branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
 - Add URL for _branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
 - ...
