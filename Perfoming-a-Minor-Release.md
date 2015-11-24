@@ -43,20 +43,21 @@ When the new version is 7.x, a new instance migration project that performs upgr
 - On _master_, change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
 - On _maintenance_ branch, change return value of ```isMaintenance()``` in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) to true.
 - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
+- add entry to map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
 - ...
 
 ### [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
 - Branch _master_ Jenkins
 - Change the following files:
-  - In ```Dockerfile``` adjust:
+  - In [Dockerfile](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/Dockerfile) adjust:
     - ```JENKINS_PREFIX=/jenkins/ci```
     - ```NEW_RELIC_APP_NAME="Jenkins CI"```
-  - In ```Makefile``` change ```TAGS=ci latest``` to ```TAGS=maintenanceVersion```
-  - In ```bin/start-jenkins.sh``` change:
+  - In [Makefile](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/Makefile) change ```TAGS=ci latest``` to ```TAGS=maintenanceVersion```
+  - In [start-jenkins.sh](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/bin/start-jenkins.sh) change:
     - ```MAIL_SUBJECT=${MAIL_SUBJECT:-JENKINS}```
     - ```SEED_JOB_GIT_BRANCH=${SEED_JOB_GIT_BRANCH:-master}```
     - Replace ```SEED_JOBS=${SEED_JOBS:-jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}``` with ```SEED_JOBS=${SEED_JOBS:-jobs/distro/*.dsl,jobs/pipeline/*.dsl,jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}```
-  - In ```etc/jenkins/init.groovy.d/dockercloud.groovy``` change:
+  - In [dockercloud.groovy](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/etc/jenkins/init.groovy.d/dockercloud.groovy) change:
     - set container cap to ```def containerCap = '16'``` and ```def linuxInstanceCap = '10'```_
     - increase ```sshLaunchTimeoutSeconds``` to _300_ seconds
     - increase ```idleTerminationMinutes``` to 5 minutes
