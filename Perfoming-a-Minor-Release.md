@@ -31,6 +31,7 @@ When the new version is 7.x, a new instance migration project that performs upgr
 
 ## [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
 - Branch _master_ Jenkins (or latest maintenance Jenkins?) // TODO clarify!!!
+- Adjust Docker Cloud configuration, make it datacenter aware
 - ...
 
 ## [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
