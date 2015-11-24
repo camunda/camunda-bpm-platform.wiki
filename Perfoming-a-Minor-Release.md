@@ -1,3 +1,16 @@
+# How to Perform the Release
+
+Steps:
+
+- [ ] [Trigger the release build](#trigger-the-release-build)
+- [ ] Test Release
+- [ ] [Release Maven Central](#release-maven-central)
+- [ ] [Release the documentation (manual)](#release-the-documentation-manual)
+- [ ] [Release Javadocs](#release-javadocs)
+- [ ] [Release Jira](#release-jira)
+- [ ] [Write a Blogpost](#write-a-blogpost)
+- [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
+- [ ] [Update the Community Download Page](#update-the-community-download-page)
 
 # Post Release Steps
 
