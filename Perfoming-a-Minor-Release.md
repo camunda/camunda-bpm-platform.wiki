@@ -23,16 +23,27 @@ When the new version is 7.x, a new instance migration project that performs upgr
 # CI tasks
 
 ## [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
-- Branch _master_ and rename it to minor release version, eg. 7.4.
+- Branch _master_ and rename it to minor release version, e.g. 7.4.
 - On _master_, change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
 - On _maintenance_ branch, change return value of ```isMaintenance()``` in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) to true.
 - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
 - ...
 
 ## [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
-- Branch _master_ Jenkins (or latest maintenance Jenkins?) // TODO clarify!!!
-- Adjust Docker Cloud configuration, make it datacenter aware
-- ...
+- Branch _master_ Jenkins
+- Change the following files:
+  - In ```Dockerfile``` adjust:
+    - ```JENKINS_PREFIX=/jenkins/ci```
+    - ```NEW_RELIC_APP_NAME="Jenkins CI"```
+  - In ```Makefile``` change ```TAGS=ci latest``` to ```TAGS=maintenanceVersion```
+  - In ```bin/start-jenkins.sh``` change:
+    - ```MAIL_SUBJECT=${MAIL_SUBJECT:-JENKINS}```
+    - ```SEED_JOB_GIT_BRANCH=${SEED_JOB_GIT_BRANCH:-master}```
+    - Replace ```SEED_JOBS=${SEED_JOBS:-jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}``` with ```SEED_JOBS=${SEED_JOBS:-jobs/distro/*.dsl,jobs/pipeline/*.dsl,jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}```
+  - In ```etc/jenkins/init.groovy.d/dockercloud.groovy``` change:
+    - set container cap to ```def containerCap = '16'``` and ```def linuxInstanceCap = '10'```_
+    - increase ```sshLaunchTimeoutSeconds``` to _300_ seconds
+    - increase ```idleTerminationMinutes``` to 5 minutes
 
 ## [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
 - Add configuration for the new _branch_ Jenkins to the corresponding docker-compose file
