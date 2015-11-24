@@ -122,7 +122,9 @@ the release test passed, you can commit to master again :)
 # Release Javadocs
 
 The javadocs are staged automatically by the release build at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/%MINOR_VERSION%.
+
 Verify that the correct javadocs are present.
+
 After that, release the javadocs by triggering the following build:
 
 https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.4)/
