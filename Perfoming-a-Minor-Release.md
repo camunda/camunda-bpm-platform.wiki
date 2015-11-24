@@ -58,9 +58,9 @@ When the new version is 7.x, a new instance migration project that performs upgr
     - ```SEED_JOB_GIT_BRANCH=${SEED_JOB_GIT_BRANCH:-master}```
     - Replace ```SEED_JOBS=${SEED_JOBS:-jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}``` with ```SEED_JOBS=${SEED_JOBS:-jobs/distro/*.dsl,jobs/pipeline/*.dsl,jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}```
   - In [dockercloud.groovy](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/etc/jenkins/init.groovy.d/dockercloud.groovy) change:
-    - set container cap to ```def containerCap = '16'``` and ```def linuxInstanceCap = '10'```_
+    - set container cap to ```def containerCap = '16'``` and ```def linuxInstanceCap = '10'```
     - increase ```sshLaunchTimeoutSeconds``` to _300_ seconds
-    - increase ```idleTerminationMinutes``` to 5 minutes
+    - increase ```idleTerminationMinutes``` to _5_ minutes
 
 ### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
 - Add configuration for the new _branch_ Jenkins to the corresponding docker-compose file
