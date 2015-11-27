@@ -4,8 +4,10 @@ Steps:
 
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
+- [ ] [Stage new version of the docs manual](#stage-new-version-of-the-docs)
+
 - [ ] [Release Maven Central](#release-maven-central)
-- [ ] [Release the documentation (manual)](#release-the-documentation-manual)
+
 - [ ] [Release Javadocs](#release-javadocs)
 - [ ] [Release Jira](#release-jira)
 - [ ] [Write a Blogpost](#write-a-blogpost)
