@@ -1,20 +1,33 @@
-# How to Perform the Release
+# Release Procedure
+
+The release procedure has 3 phases:
+
+## Phase 1: Prepare the Release
+
+Before the release day we build the physical release, test it and stage all docs.
 
 Steps:
-
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
-- [ ] [Stage new version of the docs manual](#stage-new-version-of-the-docs)
+- [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
+- [ ] [Write a Blogpost](#write-a-blogpost)
+- [ ] [Prepare Enterprise Download Page]()
+- [ ] [Prepare Community Download Page]()
+- [ ] [Release Jira](#release-jira)
+
+## Phase 2: Publish the Release
 
 - [ ] [Release Maven Central](#release-maven-central)
+- [ ] Release the Staged Docs
+- [ ] Release the Enterprise Download Page
+- [ ] Release the Community Download Page
+- [ ] Tweet
 
-- [ ] [Release Javadocs](#release-javadocs)
-- [ ] [Release Jira](#release-jira)
-- [ ] [Write a Blogpost](#write-a-blogpost)
-- [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
-- [ ] [Update the Community Download Page](#update-the-community-download-page)
+## Phase 3: After the Release
 
-# Trigger the Release Build
+# Detailed Steps
+
+## Trigger the Release Build
 
 Open the following URL in Jenkins:
 
@@ -22,9 +35,9 @@ https://ci.camunda.com/jenkins/release/view/Release-Master/
 
 Set correct versions, select Release Type = "Final" and click on the "Run" icon.
 
-# Stage new version of the docs
+## Stage new version of the docs
 
-## Create new Manual Branch
+### Create new Manual Branch
 
 First a new branch needs to be created in the camunda-docs-manaual repository
 
@@ -32,7 +45,7 @@ First a new branch needs to be created in the camunda-docs-manaual repository
 git checkout -b 7.X
 ```
 
-## Adjust config on branch
+### Adjust config on branch
 
 On the new branch, adjust the configuration. Open the file `config.yaml` with an editor and edit it as follows:
 
@@ -82,7 +95,7 @@ git commit -a -m "chore(release): create 7.4 branch"
 git push origin 7.4
 ```
 
-## Create docs stage and release jobs for new branch
+### Create docs stage and release jobs for new branch
 
 Now you need to create new jobs for staging and releasing the new docs branch.
 
@@ -140,7 +153,7 @@ After drinking 1 espresso, the new jobs should now appear on https://app.camunda
 
 Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://stage.docs.camunda.org/manual/7.4/
 
-## Add new version of the manual to all other versions
+### Add new version of the manual to all other versions
 
 Next we need to make sure the user can select the new version in the version select boxes on all other branches.
 This procedure is different for hugo and docpad based branches.
@@ -195,7 +208,7 @@ For docpad based branches (7.0 - 7.3), this means:
            { id: '7.1', name: '7.1 (stable)' },
 ```
 
-## Adjust Redirects / URL rewrites
+### Adjust Redirects / URL rewrites
 
 Next we need to adjust the URL rewrites. First for stage. Go into the repository `camunda-docs-static`:
 
