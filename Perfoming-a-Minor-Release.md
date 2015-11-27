@@ -135,6 +135,50 @@ After drinking 1 espresso, the new jobs should now appear on https://app.camunda
 
 Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://stage.docs.camunda.org/manual/7.4/
 
+## Add new version of the manual to all other versions
+
+Next we need to make sure the user can select the new version in the version select boxes on all other branches.
+This procedure is different for hugo and docpad based branches.
+For hugo based branches (master, latest, 7.4+) this means:
+
+```diff
+--- a/config.yaml
++++ b/config.yaml
+@@ -21,9 +21,10 @@ params:
+   section:
+     id: "manual"
+     version: "develop"
+     versions:
+       - "latest"
++      - "7.4"
+       - "7.3"
+       - "7.2"
+       - "7.1"
+```
+
+On master, we bump the version alias to the next minor version:
+
+```diff
+--- a/config.yaml
++++ b/config.yaml
+@@ -21,9 +21,10 @@ params:
+   section:
+     id: "manual"
+     version: "develop"
+-    versionAlias: "7.4"
++    versionAlias: "7.5"
+     versions:
+       - "latest"
+       - "7.4"
+       - "7.3"
+       - "7.2"
+       - "7.1"
+```
+
+
+
+
+
 # Post Release Steps
 
 ## Product code changes
