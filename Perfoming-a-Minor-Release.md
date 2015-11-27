@@ -7,8 +7,8 @@ The release procedure has 3 phases:
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
+- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page)
 - [ ] [Write a Blogpost](#write-a-blogpost)
-- [ ] [Prepare Enterprise Download Page]()
 - [ ] [Prepare Community Download Page]()
 - [ ] [Release Jira](#release-jira)
 - [ ] Prepare Release Celebration
