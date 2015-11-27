@@ -160,7 +160,17 @@ Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://st
 
 Next we need to make sure the user can select the new version in the version select boxes on all other branches.
 This procedure is different for hugo and docpad based branches.
-For hugo based branches (master, 7.4+) this means:
+For hugo based branches (master, 7.4+) Hi Neville,
+
+we have staged a new Community Alpha release.
+
+* The version is 7.4.0-alpha2.
+* The link to the blogpost will be http://blog.camunda.org/2015/10/camunda-740-alpha2-released.html
+
+Could you please update the community download page accordingly?
+
+Thank you,
+XXthis means:
 
 ```diff
 --- a/config.yaml
@@ -310,7 +320,22 @@ git push origin master
 ```
 ### Stage Community Download Page
 
-Coordinate with Neville and provide him with the new Urls and Blog post links.
+Coordinate with Neville and provide him with the new Urls and Blog post links:
+
+```
+Hi Neville,
+
+we have staged a new Community *Minor* release.
+
+* The version is 7.4.0.
+* The link to the blogpost will be http://blog.camunda.org/post/2015/11/camunda-bpm-740-released.html
+
+Could you please prepare the updates to the community download page accordingly?
+Please do not release the download page yet, we will give you an heads-up on XX when everything is ready.
+
+Thanks!
+XX
+```
 
 # Post Release Steps
 
