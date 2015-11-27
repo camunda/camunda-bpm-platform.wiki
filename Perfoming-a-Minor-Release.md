@@ -4,9 +4,6 @@ The release procedure has 3 phases:
 
 ## Phase 1: Prepare the Release
 
-Before the release day we build the physical release, test it and stage all docs.
-
-Steps:
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
