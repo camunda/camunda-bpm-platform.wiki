@@ -412,6 +412,7 @@ When the new version is 7.x, a new instance migration project that performs upgr
 - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
 - On _master_ branch, add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
 - Regenerate the job names by issuing ```gradle clean test generateJobNames``` and committing the ```JobNames.groovy``` class
+- Add the 7.4 Jenkins to the Job DSL docker images to be built
 - ...
 
 ### [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
