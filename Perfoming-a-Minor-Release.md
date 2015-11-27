@@ -129,7 +129,9 @@ git commit -a -m "chore(release): create 7.4 docs jobs"
 git push origin master
 ```
 
-The new jobs should now appear on https://app.camunda.com/jenkins/view/camunda%20docs/
+After drinking 1 espresso, the new jobs should now appear on https://app.camunda.com/jenkins/view/camunda%20docs/
+
+Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://stage.docs.camunda.org/manual/7.4/
 
 # Post Release Steps
 
