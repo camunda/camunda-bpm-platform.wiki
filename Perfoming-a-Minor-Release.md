@@ -6,8 +6,8 @@ The release procedure has 3 phases:
 
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
-- [ ] Adjust and Migrate Getting Started guides
-- [ ] Adjust and Migrate Examples
+- [ ] Adjust and migrate Getting Started guides
+- [ ] Adjust and migrate Examples
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page)
 - [ ] [Stage Community Download Page](#stage-community-download-page)
