@@ -11,7 +11,7 @@ The release procedure has 3 phases:
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page)
 - [ ] [Stage Community Download Page](#stage-community-download-page)
-- [ ] Write a Blogpost
+- [ ] Stage a Blogpost
 - [ ] [Release Jira](#release-jira)
 - [ ] Prepare Release Celebration
 
