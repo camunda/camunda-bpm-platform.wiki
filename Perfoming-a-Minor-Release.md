@@ -337,7 +337,7 @@ Perform the following edits:
    - branch: "7.4"
      releases:
 +    - number: "7.4.0"
-+      note: "http://blog.camunda.org/post/2015/11/camunda-bpm-740-released.html/"
++      note: "http://blog.camunda.org/post/2015/11/camunda-bpm-740-released/"
 +      date: "2015.11.30"
 +
      - number: "7.4.0-alpha3"
@@ -361,7 +361,7 @@ Hi Neville,
 we have staged a new Community *Minor* release.
 
 * The version is 7.4.0.
-* The link to the blogpost will be http://blog.camunda.org/post/2015/11/camunda-bpm-740-released.html
+* The link to the blogpost will be http://blog.camunda.org/post/2015/11/camunda-bpm-740-released/
 
 Could you please prepare the updates to the community download page accordingly?
 Please do not release the download page yet, we will give you an heads-up on XX when everything is ready.
