@@ -16,9 +16,9 @@ Steps:
 
 Open the following URL in Jenkins:
 
-https://ci.camunda.com/jenkins/release/???
+https://ci.camunda.com/jenkins/release/view/Release-Master/
 
-Click on the "Run" icon.
+Set correct versions, select Release Type = "Final" and click on the "Run" icon.
 
 # Stage new version of the docs
 
