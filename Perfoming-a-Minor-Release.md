@@ -66,10 +66,61 @@ Test the changes by running
 hugo server -w
 ```
 
+and opening http://localhost:1313/manual/7.4/ uin the browser.
 
+Commit changes and push the branch:
 
+```sh
+git commit -a -m "chore(release): create 7.4 branch"
+git push origin 7.4
+```
 
+## Create docs stage and release jobs for new branch
 
+Now you need to create new jobs for staging and releasing the new docs branch.
+
+Edit the files as follows
+
+```diff
+diff --git a/jobs/docs/camunda-docs-manual-stage.dsl b/jobs/docs/camunda-docs-manual-stage.dsl
+index 532d856..f516472 100644
+--- a/jobs/docs/camunda-docs-manual-stage.dsl
++++ b/jobs/docs/camunda-docs-manual-stage.dsl
+@@ -29,6 +29,11 @@ branches = [
+     prefix: 'site/out/',
+     target: '7.3'
+   ],
++  '7.4': [
++    requiresDocpad: false,
++    prefix: 'public/',
++    target: '7.4'
++  ],
+   'latest': [
+     requiresDocpad: false,
+     prefix: 'public/',
+diff --git a/jobs/docs/camunda-docs-release.dsl b/jobs/docs/camunda-docs-release.dsl
+index 9ea9fa8..6e99a4e 100644
+--- a/jobs/docs/camunda-docs-release.dsl
++++ b/jobs/docs/camunda-docs-release.dsl
+@@ -7,6 +7,7 @@ folders = [
+   // manual
+   "manual/develop",
+   "manual/latest",
++  "manual/7.4",
+   "manual/7.3",
+   "manual/7.2",
+   "manual/7.1",
+@@ -20,7 +21,8 @@ folders = [
+   "javadoc/camunda-bpm-platform/7.2",
+   "javadoc/camunda-bpm-platform/7.3",
+   "javadoc/camunda-bpm-platform/7.4",
+-  "javadoc/camunda-bpm-platform/7.4-SNAPSHOT",
++  "javadoc/camunda-bpm-platform/7.5",
++  "javadoc/camunda-bpm-platform/7.5-SNAPSHOT",
+ ]
+ 
+ folders.each { folder ->
+```
 
 # Post Release Steps
 
