@@ -21,6 +21,7 @@ The release procedure has 3 phases:
 - [ ] Release the Staged Docs
 - [ ] Release the Enterprise Download Page
 - [ ] Release the Community Download Page
+- [ ] Release the Blog Post
 - [ ] Tweet
 - [ ] Drink Beer and celebrate
 
