@@ -195,7 +195,57 @@ For docpad based branches (7.0 - 7.3), this means:
            { id: '7.1', name: '7.1 (stable)' },
 ```
 
+## Adjust Redirects / URL rewrites
 
+Next we need to adjust the URL rewrites. First for stage. Go into the repository `camunda-docs-static`:
+
+```diff
+--- a/config/stage/.htaccess
++++ b/config/stage/.htaccess
+@@ -6,7 +6,7 @@ RewriteRule ^$ /manual/
+ RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
+ 
+ # Javadoc
+-RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4-SNAPSHOT [R=301,L]
++RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
+ RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
+ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
+```
+
+Commit & push to master
+
+```sh
+git commit -a -m "chore(release): set next javadocs redirect"
+git push origin master
+```
+
+This is all that needs to be done for stage. For live we need to set the new version as the default "stable version". However, we should not commit and push this directly to master since it will become visible right away. Instead we prepare a pull request:
+
+```sh
+git checkout -b 7.4-release
+```
+
+Perform the following edits:
+
+```diff
+--- a/config/live/.htaccess
++++ b/config/live/.htaccess
+@@ -11,12 +11,12 @@ RewriteRule ^$ /manual/
+ RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
+ 
+ # Javadoc
+-RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4-SNAPSHOT [R=301,L]
++RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
+ RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
+ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
+ 
+ # Manual without version
+-RewriteRule ^manual/$ /manual/7.3/ [R=301,L]
++RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
+ 
+ # Redirect /manual/X to /manual/7.3 if folder X does not exits
+ RewriteCond %{REQUEST_URI} ^/manual/([^/]+)
+```
 
 
 
