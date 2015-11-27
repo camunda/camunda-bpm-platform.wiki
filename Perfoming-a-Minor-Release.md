@@ -156,21 +156,53 @@ After drinking 1 espresso, the new jobs should now appear on https://app.camunda
 
 Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://stage.docs.camunda.org/manual/7.4/
 
+### Release new version as latest
+
+You also need to release the new version as "latest".
+
+Checkout the latest branch and set to new version
+
+```sh
+git checkout latest
+git reset 7.4 --hard
+```
+
+Next, adjust the configuration for the latest version
+
+```diff
+--- a/config.yaml
++++ b/config.yaml
+@@ -1,5 +1,5 @@
+ ---
+-baseurl: "/manual/7.4/"
++baseurl: "/manual/latest/"
+ languageCode: "en-us"
+ title: "Camunda BPM documentation"
+ theme: "camunda"
+@@ -20,7 +20,8 @@ params:
+       url: "/enterprise"
+   section:
+     id: "manual"
+-    version: "7.4"
++    version: "latest"
++    versionAlias: "7.4"
+     versions:
+       - "latest"
+       - "7.4"
+```
+
+Commit and force-push
+
+```sh
+git commit -a -m "chore(release): release 7.4 as latest"
+git push origin latest --force
+``` 
+
 ### Add new version of the manual to all other versions
 
 Next we need to make sure the user can select the new version in the version select boxes on all other branches.
 This procedure is different for hugo and docpad based branches.
-For hugo based branches (master, 7.4+) Hi Neville,
-
-we have staged a new Community Alpha release.
-
-* The version is 7.4.0-alpha2.
-* The link to the blogpost will be http://blog.camunda.org/2015/10/camunda-740-alpha2-released.html
-
-Could you please update the community download page accordingly?
-
-Thank you,
-XXthis means:
+For hugo based branches (master, 7.4+) this means:
 
 ```diff
 --- a/config.yaml
