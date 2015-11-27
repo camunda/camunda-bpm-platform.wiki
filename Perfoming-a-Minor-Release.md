@@ -45,7 +45,7 @@ Set correct versions, select Release Type = "Final" and click on the "Run" icon.
 First a new branch needs to be created in the camunda-docs-manaual repository
 
 ```sh
-git checkout -b 7.X
+git checkout -b 7.4
 ```
 
 ### Adjust config on branch
