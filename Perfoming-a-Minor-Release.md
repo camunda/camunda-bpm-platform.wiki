@@ -270,7 +270,35 @@ git push origin 7.4-release
 
 Merge this branch into master on the release day.
 
+### Stage Enterprise Download Page
 
+The new minor version needs to be added to the enterprise download page.
+Perform the following edits:
+
+```diff
+--- a/enterprise/content/download.md
++++ b/enterprise/content/download.md
+@@ -35,13 +35,17 @@ downloads:
+     - war
+ 
+   selected:
+-    branch: "7.3"
+-    version: "7.3.3"
++    branch: "7.4"
++    version: "7.4.0"
+     server: "tomcat"
+ 
+   branches:
+   - branch: "7.4"
+     releases:
++    - number: "7.4.0"
++      note: "http://blog.camunda.org/post/2015/11/camunda-bpm-740-released.html/"
++      date: "2015.11.30"
++
+     - number: "7.4.0-alpha3"
+       note: "http://blog.camunda.org/post/2015/11/ReleaseCandidateAvailable/"
+       date: "2015.11.20"
+```
 
 # Post Release Steps
 
