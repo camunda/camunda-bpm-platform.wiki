@@ -122,6 +122,13 @@ index 9ea9fa8..6e99a4e 100644
  folders.each { folder ->
 ```
 
+Commit and push the changes
+
+```sh
+git commit -a -m "chore(release): create 7.4 docs jobs"
+git push origin master
+```
+
 # Post Release Steps
 
 ## Product code changes
