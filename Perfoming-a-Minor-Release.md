@@ -12,6 +12,87 @@ Steps:
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
 - [ ] [Update the Community Download Page](#update-the-community-download-page)
 
+# Trigger the Release Build
+
+Open the following URL in Jenkins:
+
+https://ci.camunda.com/jenkins/release/???
+
+Click on the "Run" icon.
+
+# Stage new version of the docs
+
+## Create new Manual Branch
+
+First a new branch needs to be created in the camunda-docs-manaual repository
+
+```sh
+git checkout -b 7.X
+```
+
+## Adjust config on branch
+
+On the new branch, adjust the configuration. Open the file `config.yaml` with an editor and edit the "section configuration".
+
+Before the edits, the section looks like this:
+
+```yaml
+---
+baseurl: "/manual/develop/"  <<< --- change baseurl
+
+[...]
+
+  section:
+    id: "manual"
+    version: "develop"  <<< --- set new version
+    versionAlias: "7.4" <<< --- remove
+    versions:
+      - "latest"  <<< --- add new version
+      - "7.3"
+      - "7.2"
+      - "7.1"
+      - "7.0"
+      - "develop"
+  github:
+    repositoryName: "camunda/camunda-docs-manual"
+    branch: "master"
+
+```
+
+After the edits, it should look like this:
+
+```yaml
+baseurl: "/manual/7.4/"  <<< --- change baseurl
+
+[...]
+
+  section:
+    id: "manual"
+    version: "7.4"
+    versions:
+      - "latest"
+      - "7.4"
+      - "7.3"
+      - "7.2"
+      - "7.1"
+      - "7.0"
+      - "develop"
+  github:
+    repositoryName: "camunda/camunda-docs-manual"
+    branch: "master"
+```
+
+Test the changes by running
+
+```sh
+hugo server -w
+```
+
+
+
+
+
+
 # Post Release Steps
 
 ## Product code changes
