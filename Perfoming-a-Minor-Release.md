@@ -300,6 +300,13 @@ Perform the following edits:
        date: "2015.11.20"
 ```
 
+Commit and push to master:
+
+```sh
+git commit -a -m "chore(release): add 7.4.0 to download page"
+git push origin master
+```
+
 # Post Release Steps
 
 ## Product code changes
