@@ -247,6 +247,14 @@ Perform the following edits:
  RewriteCond %{REQUEST_URI} ^/manual/([^/]+)
 ```
 
+commit and push to branch:
+
+```sh
+git commit -a -m "chore(release): set 7.4 as default version"
+git push origin 7.4-release
+```
+
+Merge this branch into master on the release day.
 
 
 
