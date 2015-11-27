@@ -139,7 +139,7 @@ Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://st
 
 Next we need to make sure the user can select the new version in the version select boxes on all other branches.
 This procedure is different for hugo and docpad based branches.
-For hugo based branches (master, latest, 7.4+) this means:
+For hugo based branches (master, 7.4+) this means:
 
 ```diff
 --- a/config.yaml
@@ -156,7 +156,7 @@ For hugo based branches (master, latest, 7.4+) this means:
        - "7.1"
 ```
 
-On master, we bump the version alias to the next minor version:
+On master, we also bump the version alias to the next minor version:
 
 ```diff
 --- a/config.yaml
@@ -174,6 +174,22 @@ On master, we bump the version alias to the next minor version:
        - "7.2"
        - "7.1"
 ```
+
+For docpad based branches (7.0 - 7.3), this means:
+
+```diff
+--- a/site/docpad.conf.js
++++ b/site/docpad.conf.js
+@@ -40,6 +40,7 @@ module.exports = {
+         current: process.env.DOCS_VERSION || '7.3',
+         all: [
+           { id: 'latest', name: 'Latest' },
++          { id: '7.4', name: '7.4 (stable)' },
+           { id: '7.3', name: '7.3 (stable)' },
+           { id: '7.2', name: '7.2 (stable)' },
+           { id: '7.1', name: '7.1 (stable)' },
+```
+
 
 
 
