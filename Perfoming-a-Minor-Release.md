@@ -32,54 +32,32 @@ git checkout -b 7.X
 
 ## Adjust config on branch
 
-On the new branch, adjust the configuration. Open the file `config.yaml` with an editor and edit the "section configuration".
+On the new branch, adjust the configuration. Open the file `config.yaml` with an editor and edit it as follows:
 
-Before the edits, the section looks like this:
-
-```yaml
----
-baseurl: "/manual/develop/"  <<< --- change baseurl
-
-[...]
-
-  section:
-    id: "manual"
-    version: "develop"  <<< --- set new version
-    versionAlias: "7.4" <<< --- remove
-    versions:
-      - "latest"  <<< --- add new version
-      - "7.3"
-      - "7.2"
-      - "7.1"
-      - "7.0"
-      - "develop"
-  github:
-    repositoryName: "camunda/camunda-docs-manual"
-    branch: "master"
-
-```
-
-After the edits, it should look like this:
-
-```yaml
-baseurl: "/manual/7.4/"  <<< --- change baseurl
-
-[...]
-
-  section:
-    id: "manual"
-    version: "7.4"
-    versions:
-      - "latest"
-      - "7.4"
-      - "7.3"
-      - "7.2"
-      - "7.1"
-      - "7.0"
-      - "develop"
-  github:
-    repositoryName: "camunda/camunda-docs-manual"
-    branch: "master"
+```diff
+index 2ccd99e..16aa4bc 100644
+--- a/config.yaml
++++ b/config.yaml
+@@ -1,5 +1,5 @@
+ ---
+-baseurl: "/manual/develop/"
++baseurl: "/manual/7.4/"
+ languageCode: "en-us"
+ title: "Camunda BPM documentation"
+ theme: "camunda"
+@@ -20,10 +20,10 @@ params:
+       url: "/enterprise"
+   section:
+     id: "manual"
+-    version: "develop"
+-    versionAlias: "7.4"
++    version: "7.4"
+     versions:
+       - "latest"
++      - "7.4"
+       - "7.3"
+       - "7.2"
+       - "7.1"
 ```
 
 Test the changes by running
