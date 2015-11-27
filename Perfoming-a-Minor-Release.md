@@ -11,6 +11,7 @@ The release procedure has 3 phases:
 - [ ] [Prepare Enterprise Download Page]()
 - [ ] [Prepare Community Download Page]()
 - [ ] [Release Jira](#release-jira)
+- [ ] Prepare Release Celebration
 
 ## Phase 2: Publish the Release
 
@@ -19,8 +20,11 @@ The release procedure has 3 phases:
 - [ ] Release the Enterprise Download Page
 - [ ] Release the Community Download Page
 - [ ] Tweet
+- [ ] Drink Beer and celebrate
 
 ## Phase 3: After the Release
+
+- [ ]
 
 # Detailed Steps
 
