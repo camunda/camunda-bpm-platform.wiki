@@ -8,8 +8,8 @@ The release procedure has 3 phases:
 - [ ] Test Release
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page)
+- [ ] [Stage Community Download Page](#stage-community-download-page)
 - [ ] Write a Blogpost
-- [ ] [Prepare Community Download Page]()
 - [ ] [Release Jira](#release-jira)
 - [ ] Prepare Release Celebration
 
@@ -306,6 +306,9 @@ Commit and push to master:
 git commit -a -m "chore(release): add 7.4.0 to download page"
 git push origin master
 ```
+### Stage Community Download Page
+
+Coordinate with Neville and provide him with the new Urls and Blog post links.
 
 # Post Release Steps
 
