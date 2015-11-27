@@ -37,7 +37,6 @@ git checkout -b 7.X
 On the new branch, adjust the configuration. Open the file `config.yaml` with an editor and edit it as follows:
 
 ```diff
-index 2ccd99e..16aa4bc 100644
 --- a/config.yaml
 +++ b/config.yaml
 @@ -1,5 +1,5 @@
@@ -52,14 +51,20 @@ index 2ccd99e..16aa4bc 100644
    section:
      id: "manual"
 -    version: "develop"
--    versionAlias: "7.4"
-+    version: "7.4"
+     versionAlias: "7.4"
      versions:
        - "latest"
 +      - "7.4"
        - "7.3"
        - "7.2"
        - "7.1"
+@@ -31,5 +31,5 @@ params:
+       - "develop"
+   github:
+     repositoryName: "camunda/camunda-docs-manual"
+-    branch: "master"
++    branch: "7.4"
+ ...
 ```
 
 Test the changes by running
