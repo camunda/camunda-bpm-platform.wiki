@@ -271,14 +271,6 @@ Next we need to adjust the URL rewrites. First for stage. Go into the repository
  RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
  # Manual without version
  RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
-@@ -18,10 +18,10 @@ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1
--# Redirect /manual/X to /manual/7.3 if folder X does not exits
-+# Redirect /manual/X to /manual/7.4 if folder X does not exits
- RewriteCond %{REQUEST_URI} ^/manual/([^/]+)
- RewriteCond %{DOCUMENT_ROOT}/manual/%1 !-d
--RewriteRule ^manual/(.*) /manual/7.3/$1 [R=301,L]
-+RewriteRule ^manual/(.*) /manual/7.4/$1 [R=301,L]
-
 ```
 
 Commit & push to master
@@ -311,9 +303,13 @@ Perform the following edits:
  # Manual without version
 -RewriteRule ^manual/$ /manual/7.3/ [R=301,L]
 +RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
- 
- # Redirect /manual/X to /manual/7.3 if folder X does not exits
+
+-# Redirect /manual/X to /manual/7.3 if folder X does not exits
++# Redirect /manual/X to /manual/7.4 if folder X does not exits
  RewriteCond %{REQUEST_URI} ^/manual/([^/]+)
+ RewriteCond %{DOCUMENT_ROOT}/manual/%1 !-d
+-RewriteRule ^manual/(.*) /manual/7.3/$1 [R=301,L]
++RewriteRule ^manual/(.*) /manual/7.4/$1 [R=301,L]
 ```
 
 commit and push to branch:
