@@ -389,11 +389,20 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 
 Hint: It takes about two hours til the artifacts are searchable on Maven Central.
 
+## Camunda BPM Platform code changes
+
 ### Update "old version" in maven
 
 Update the `camunda.version.old` properties in [camunda-bpm-platform][database-pom].
 
 If the minor release includes a new commons release, update the `version.old` properties in [camunda/camunda-commons][typed-values-pom].
+
+### Create upgrade scripts
+
+In the [sql-scripts][sql-scripts] module of the [camunda/camunda-bpm-platform][camunda-bpm-platform], create an empty upgrade script for each supported database following the naming pattern ```${database}_engine_${previousVersion}_to_${currentVersion}```.
+
+[camunda-bpm-platform]: https://github.com/camunda/camunda-bpm-platform/tree/master
+[sql-scripts]: https://github.com/camunda/camunda-bpm-platform/tree/master/distro/sql-script/upgrade
 
 ### Add instance migration project
 
