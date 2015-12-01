@@ -418,6 +418,10 @@ When the new version is 7.x, a new instance migration project that performs upgr
 [instance-migration]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration
 [instance-migration-pom]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration/pom.xml
 
+### Example commit for above code changes
+
+See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df1688e7582eb89ade6a1fc004505501822b8)
+
 ## CI tasks
 
 ### [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
