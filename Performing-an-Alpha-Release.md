@@ -40,12 +40,19 @@ Hint: It takes about two hours til the artifacts are searchable on Maven Central
 
 As part of an alpha release, the current `master` content needs to be released as `latest`.
 
-#### 1. Merge `camunda-docs-manual` `master` branch into `latest` branch (hard)
+#### 1. Tag the docs
+
 ```
 git checkout master
 git pull
+git tag -a 7.5.0-alpha1
+git push origin 7.5.0-alpha1
+```
+
+#### 2. Release the tag as latest
+```
 git checkout latest
-git reset --hard master
+git reset --hard 7.5.0-alpha1
 ```
 
 #### 2. Edit `baseurl` and `params: section: version` `config.yaml`:
