@@ -50,48 +50,35 @@ git push origin 7.5.0-alpha1
 ```
 
 #### 2. Release the tag as latest
+
+Set the branch `latest` to the tag
+
 ```
 git checkout latest
 git reset --hard 7.5.0-alpha1
 ```
 
-#### 2. Edit `baseurl` and `params: section: version` `config.yaml`:
-```
----
-baseurl: "/manual/develop/"       <==== CHANGE TO "/manual/latest/"
-languageCode: "en-us"
-title: "Camunda BPM documentation"
-theme: "camunda"
+Edit the config file on the branch
 
-blackfriday:
-  plainIdAnchors: true
-
-params:
-  sections:
-    - id: "get-started"
-      name: "Get Started"
-      url: "/get-started"
-    - id: "manual"
-      name: "Manual"
-      url: "/manual"
-    - id: "enterprise"
-      name: "Enterprise"
-      url: "/enterprise"
-  section:
-    id: "manual"
-    version: "develop"   <== CHANGE TO "latest"
-    versionAlias: "7.4"
-    versions:
-      - "latest"
-      - "7.3"
-      - "7.2"
-      - "7.1"
-      - "7.0"
-      - "develop"
-  github:
-    repositoryName: "camunda/camunda-docs-manual"
-    branch: "master"
-...
+```diff
+--- a/config.yaml
++++ b/config.yaml
+@@ -1,5 +1,5 @@
+ ---
+-baseurl: "/manual/develop/"
++baseurl: "/manual/latest/"
+ languageCode: "en-us"
+ title: "Camunda BPM documentation"
+ theme: "camunda"
+@@ -20,7 +20,7 @@ params:
+       url: "/enterprise"
+   section:
+     id: "manual"
+-    version: "develop"
++    version: "latest"
+     versionAlias: "7.5"
+     versions:
+       - "latest"
 ```
 
 #### 3. Run `hugo` and check result
