@@ -102,6 +102,49 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 Now the new content is available in http://docs.camunda.org/manual/latest/
 
+#### 7. Update redirects
+
+**Only do this for alpha1 (ie. the first alpha after a minor release)**
+
+In `camunda-docs-static`, edit the redirects
+
+```diff
+--- a/config/live/.htaccess
++++ b/config/live/.htaccess
+@@ -12,7 +12,7 @@ RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
+ 
+ # Javadoc
+ RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
+-RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
++RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5 [R=301,L]
+ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
+ 
+ # Manual without version
+diff --git a/config/stage/.htaccess b/config/stage/.htaccess
+index 972f0b6..e35ffde 100644
+--- a/config/stage/.htaccess
++++ b/config/stage/.htaccess
+@@ -7,7 +7,7 @@ RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
+ 
+ # Javadoc
+ RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
+-RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
++RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5 [R=301,L]
+ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
+ 
+ # Manual without version
+```
+
+Commit and push
+
+```bash
+git add -A
+git commit -m "release 7.5.0-alpha1"
+git push origin master
+```
+
+
+
 # Test Release
 
 Test the release. If you are satisfied with the release, send an email to camundabpm@camunda.com:
