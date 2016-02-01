@@ -207,8 +207,8 @@ Hi Neville,
 
 we have staged a new Community Alpha release.
 
-* The version is 7.4.0-alpha2.
-* The link to the blogpost will be http://blog.camunda.org/2015/10/camunda-740-alpha2-released.html
+* The version is 7.5.0-alpha1.
+* The link to the blogpost will be http://blog.camunda.org/post/2016/01/camunda-bpm-750-alpha1-released/
 
 Could you please update the community download page accordingly?
 
