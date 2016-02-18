@@ -171,6 +171,8 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 # Release Jira
 
+Make sure Robert releases the Jira. If Robert is not available, coordinate with Michael and/or Daniel.
+
 # Update the Enterprise Download Page
 
 Add the latest release to the following page `camunda-docs-static/enterprise/content/download.md`.
