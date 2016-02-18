@@ -1,5 +1,5 @@
 Steps:
-
+- [ ] [Check Preconditions](#check-preconditions)
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] Test Release
 - [ ] [Release Maven Central](#release-maven-central)
@@ -13,6 +13,9 @@ Steps:
 - [ ] [Make Noise (Twitter)](#make-noise)
 - [ ] [Drink Beer](#drink-beer)
 
+# Check Preconditions
+
+- There are no Snapshot dependencies to secondary projects like Spin Connect (check [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) for snapshot dependencies)
 
 # Trigger the Release Build
 
