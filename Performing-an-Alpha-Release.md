@@ -27,6 +27,17 @@ https://ci.camunda.com/jenkins/release/view/Release-Master/
 
 Click on the "Run" icon.
 
+# Test Release
+
+Test the release. If you are satisfied with the release, send an email to camundabpm@camunda.com:
+
+```
+Hey,
+
+the release test passed, you can commit to master again :)
+
+```
+
 # Release Maven Central
 
 We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
@@ -146,19 +157,6 @@ Commit and push
 git add -A
 git commit -m "release 7.5.0-alpha1"
 git push origin master
-```
-
-
-
-# Test Release
-
-Test the release. If you are satisfied with the release, send an email to camundabpm@camunda.com:
-
-```
-Hey,
-
-the release test passed, you can commit to master again :)
-
 ```
 
 # Release Javadocs
