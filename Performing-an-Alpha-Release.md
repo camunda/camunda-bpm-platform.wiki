@@ -6,14 +6,14 @@ Steps:
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release Jira](#release-jira) (RG,*)
-- [ ] [Write a Blogpost](#write-a-blogpost) (DM,*)
+- [ ] [Write a Blogpost](#write-a-blogpost) (*)
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
 - [ ] [Make Noise (Twitter)](#make-noise) (*)
 - [ ] [Drink Beer](#drink-beer) (*)
 
-Steps marked with (*) can be performed by anyone.
+Steps marked with (*) are be performed by the "Release Steward".
 
 # Check Preconditions
 
