@@ -231,24 +231,7 @@ Before you publish it ensure that the camunda.org download page is up to date.
 
 # Inform EE Customer (Mailchimp)
 
-Therefor use our Mailchimp account and follow the steps below  
-1. Create a new _regular_ campaign  
-2. Select the EE-Customer list and send the campaign to the entire list  
-3. Enter the following data:  
-Name of the campaign is: **[ee-customer] ALPHA release notes 7.X.X-alphaX**  
-Email Subject is: **Camunda BPM 7.X.X-alphaX - Check out and give feedback**  
-From Name: Camunda BPM  
-From Email: info@camunda.com  
-4. Select a saved template out of the EE-Customer folder. The template is _ee-customer camunda BPM ALPHA release notification_  
-5. Use the correct version in the first paragraph  
-6. Adjust all links in the text:  
-Download button --> http://camunda.org/enterprise-release/camunda-bpm/tomcat/7.X/7.X.X/camunda-bpm-ee-tomcat-7.X.X-ee.zip
-platform release notes --> URL of the blog post  
-JIRA ticket overview --> https://app.camunda.com/jira/browse/CAM/?selectedTab=com.atlassian.jira.jira-projects-plugin:versions-panel --> select the corresponding version and open the release notes. Copy the URL.  
-known issues --> create a JIRA filter with the release version as affectedVersion --> _project = "camunda BPM" and affectedVersion = 7.5.0-alpha2_ --> you can share the search and copy the url.  
-6. Enter preview mode and double check the links, the layout and your wording.  
-7. Send a test mail to a colleague and ask for feedback.  
-8. At least publish the mail.  
+Find a detailed instruction in confluence: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
 
 # Make Noise
 
