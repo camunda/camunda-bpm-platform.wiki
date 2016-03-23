@@ -237,4 +237,6 @@ Find a detailed instruction in confluence: https://app.camunda.com/confluence/di
 
 # Drink Beer
 
+Create a Release Celebration Calendar invitation for everybody. The date should start at 4PM
+
 **Heaps Up** before you treat your colleagues to a beer check the level of the fridge!!!
