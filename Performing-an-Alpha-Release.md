@@ -13,7 +13,7 @@ Steps:
 - [ ] [Make Noise (Twitter)](#make-noise) (*)
 - [ ] [Drink Beer](#drink-beer) (*)
 
-Steps marked with (*) are be performed by the "Release Steward".
+Steps marked with (*) are be performed by the "Release Steward / Stewardess".
 
 # Check Preconditions
 
