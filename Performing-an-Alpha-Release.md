@@ -34,7 +34,20 @@ Open the following URL in Jenkins:
 
 https://ci.camunda.com/jenkins/release/view/Release-Master/
 
-Click on the "Run" icon. Make sure to set the release version to something like 7.5.0-alpha3 and the snapshot version to something like 7.5.0-SNAPSHOT. Click Build. Wait for the 7.5/7.5-RELEASE-upload-artifacts-EE and the 7.5/7.5-RELEASE-upload-artifacts jobs to turn green before continuing with the next step.
+Click on the "Run" icon. Make sure to set the configuration to something like:
+
+```
+DEVELOPMENT_VERSION: 7.5.0-SNAPSHOT
+RELEASE_VERSION:     7.5.0-alpha3
+PUSH_REMOTE:         true
+RELEASE_TYPE:        ALPHA
+OVERRIDE_TAG:        false
+SKIP_TESTS:          true
+SKIP_DEPLOY:         false
+BRANCH:              master
+```
+
+Click Build. Wait for the 7.5/7.5-RELEASE-upload-artifacts-EE and the 7.5/7.5-RELEASE-upload-artifacts jobs to turn green before continuing with the next step.
 
 # Test Release
 
