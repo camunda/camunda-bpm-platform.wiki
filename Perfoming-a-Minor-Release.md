@@ -439,9 +439,8 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
     - BRANCH
     - volume directory
     - ports
-- Add configuration for the new _maintenance branch_ Jenkins to the corresponding docker-compose file
 - Add [healthcheck](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/consul/ci2/jenkins.json#L16-L26) for the new Jenkins to consul config
-- Restart consul client on node where the new Jenkins is running so the new healthcheck is picked up
+- Deploy new healthcheck by updating the healthcheck file on the node where the new Jenkins is running. Restart Consul on node so new healthcheck is picked up.
 
 ### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
 - Add URL for _maintenance branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
