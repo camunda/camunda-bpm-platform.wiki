@@ -27,7 +27,8 @@ The release procedure has 3 phases:
 
 ## Phase 3: After the Release
 
-- [ ]
+- [ ] Camunda BPM Platform code changes (#Camunda-BPM-Platform-code-changes)
+- [ ] Camunda CI tasks (#CI-tasks)
 
 # Detailed Steps
 
