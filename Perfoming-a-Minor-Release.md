@@ -421,7 +421,7 @@ When the new version is 7.x, a new instance migration project that performs upgr
 
 ### Example commit for above code changes
 
-See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df1688e7582eb89ade6a1fc004505501822b8) for [camunda-bpm-platform][camunda-bpm-platform] and this one for [camunda-commons](https://github.com/camunda/camunda-commons/commit/1e4b32952eb01fa1e6108a766cd978cc3ed9571b).
+See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df1688e7582eb89ade6a1fc004505501822b8) for [camunda-bpm-platform][camunda-bpm-platform] and [this one](https://github.com/camunda/camunda-commons/commit/1e4b32952eb01fa1e6108a766cd978cc3ed9571b) for [camunda-commons](https://github.com/camunda/camunda-commons/tree/master).
 
 ## CI tasks
 
