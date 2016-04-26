@@ -431,32 +431,19 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
 - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
 - On _master_ branch, add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
 - Regenerate the job names by issuing ```gradle clean test generateJobNames``` and committing the ```JobNames.groovy``` class
-- Add the 7.4 Jenkins to the Job DSL docker images to be built
-- ...
-
-### [Camunda Jenkins](https://github.com/camunda-ci/camunda-docker-jenkins)
-- Branch _master_ Jenkins
-- Change the following files:
-  - In [Dockerfile](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/Dockerfile) adjust:
-    - ```JENKINS_PREFIX=/jenkins/ci```
-    - ```NEW_RELIC_APP_NAME="Jenkins CI"```
-  - In [Makefile](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/Makefile) change ```TAGS=ci latest``` to ```TAGS=maintenanceVersion```
-  - In [start-jenkins.sh](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/bin/start-jenkins.sh) change:
-    - ```MAIL_SUBJECT=${MAIL_SUBJECT:-JENKINS}```
-    - ```SEED_JOB_GIT_BRANCH=${SEED_JOB_GIT_BRANCH:-master}```
-    - Replace ```SEED_JOBS=${SEED_JOBS:-jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}``` with ```SEED_JOBS=${SEED_JOBS:-jobs/distro/*.dsl,jobs/pipeline/*.dsl,jobs/ci/**/*.dsl,views/ci/*.dsl,views/common/*}```
-  - In [dockercloud.groovy](https://github.com/camunda-ci/camunda-docker-jenkins/blob/master/etc/jenkins/init.groovy.d/dockercloud.groovy) change:
-    - set container cap to ```def containerCap = '16'``` and ```def linuxInstanceCap = '10'```
-    - increase ```sshLaunchTimeoutSeconds``` to _300_ seconds
-    - increase ```idleTerminationMinutes``` to _5_ minutes
 
 ### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
-- Add configuration for the new _branch_ Jenkins to the corresponding docker-compose file
-- Add healthcheck to consul config
-- Restart consul client on node where _branch_ Jenkins is running so the new healthcheck is picked up
-- ...
+- In [docker-compose.yml](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/service/ci2/docker-compose.yml#L73-L95), add a new entry for the new _maintenance branch_ Jenkins.
+  - Adjust the values for
+    - container_name
+    - BRANCH
+    - volume directory
+    - ports
+- Add configuration for the new _maintenance branch_ Jenkins to the corresponding docker-compose file
+- Add [healthcheck](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/consul/ci2/jenkins.json#L16-L26) for the new Jenkins to consul config
+- Restart consul client on node where the new Jenkins is running so the new healthcheck is picked up
 
 ### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
-- Add URL for _branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
-- Add URL for _branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
-- ...
+- Add URL for _maintenance branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
+- Add URL for _maintenance branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
+- Wait for Infrastructure Jenkins to build Nginx-Datacenter image and redeploy it
