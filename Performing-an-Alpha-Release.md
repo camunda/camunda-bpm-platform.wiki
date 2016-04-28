@@ -259,11 +259,21 @@ Find a detailed instruction in confluence: https://app.camunda.com/confluence/di
 # Twitter
 
 Annonce the release on twitter linking to the blogpost.
-Either use your own email account or use the camunda bpm twitter account
+Either use your own twitter account or use the camunda bpm twitter account
 
 # Forum
 
-Announce the release in https://forum.camunda.org by positing in the Announcements category linking to the blogpost.
+Announce the release in https://forum.camunda.org by positing in the Announcements category linking to the blogpost:
+
+```
+Title: Camunda BPM 7.5.0-alpha4 released
+Category: Announcements
+Text:
+Hi all,
+
+Camunda BPM 7.5.0-alpha4 has been released today.
+Read all about it on our blog: http://blog.camunda.org/post/2016/01/camunda-bpm-750-alpha1-released/.
+```
 
 # Drink Beer
 
