@@ -10,10 +10,11 @@ Steps:
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
-- [ ] [Make Noise (Twitter)](#make-noise) (*)
+- [ ] [Twitter](#twitter) (*)
+- [ ] [Forum Announcement](#forum) (*)
 - [ ] [Drink Beer](#drink-beer) (*)
 
-Steps marked with (*) are be performed by the "Release Steward / Stewardess".
+Steps marked with (*) are be performed by the "Release Manager".
 
 # Check Preconditions
 
@@ -255,7 +256,14 @@ Before you publish it ensure that the camunda.org download page is up to date.
 
 Find a detailed instruction in confluence: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
 
-# Make Noise
+# Twitter
+
+Annonce the release on twitter linking to the blogpost.
+Either use your own email account or use the camunda bpm twitter account
+
+# Forum
+
+Announce the release in https://forum.camunda.org by positing in the Announcements category linking to the blogpost.
 
 # Drink Beer
 
