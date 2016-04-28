@@ -62,6 +62,8 @@ the release test passed, you can commit to master again :)
 
 # Release Maven Central
 
+> Precondition release tests are passed.
+
 We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
 
 1. Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
