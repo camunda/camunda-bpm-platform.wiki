@@ -412,7 +412,7 @@ Either use your own twitter account or use the camunda bpm twitter account
 
 # Forum
 
-Announce the release in https://forum.camunda.org by positing in the Announcements category linking to the blogpost:
+Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost:
 
 ```
 Title: Camunda BPM 7.5.0-alpha4 released
