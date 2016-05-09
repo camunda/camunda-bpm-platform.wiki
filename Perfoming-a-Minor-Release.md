@@ -1,29 +1,28 @@
 # Release Procedure
 
+Steps with (*) are performed by the release manager.
+
 The release procedure has 3 phases:
 
 ## Phase 1: Prepare the Release
 
-- [ ] [Trigger the release build](#trigger-the-release-build)
-- [ ] Test Release
+- [ ] [Trigger the release build](#trigger-the-release-build) (*)
+- [ ] Test Release (MS, MB)
 - [ ] Adjust and migrate Getting Started guides
 - [ ] Adjust and migrate Examples
-- [ ] [Stage new version of the docs](#stage-new-version-of-the-docs)
-- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page)
-- [ ] [Stage Community Download Page](#stage-community-download-page)
+- [ ] [Stage new version of the docs](#stage-new-version-of-the-docs) (*)
+- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
+- [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 - [ ] Stage a Blogpost
 - [ ] [Release Jira](#release-jira)
-- [ ] Prepare Release Celebration
 
 ## Phase 2: Publish the Release
 
-- [ ] [Release Maven Central](#release-maven-central)
-- [ ] Release the Staged Docs
-- [ ] Release the Enterprise Download Page
-- [ ] Release the Community Download Page
-- [ ] Release the Blog Post
-- [ ] Tweet
-- [ ] Drink Beer and celebrate
+- [ ] [Release Maven Central](#release-maven-central) (*)
+- [ ] Release the Staged Docs (*)
+- [ ] Release the Enterprise Download Page (*)
+- [ ] Release the Community Download Page (*)
+- [ ] Release the Blog Post (*)
 
 ## Phase 3: After the Release
 
