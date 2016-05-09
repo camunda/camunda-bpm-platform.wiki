@@ -2,14 +2,18 @@
 
 Steps with (*) are performed by the release manager.
 
-The release procedure has 3 phases:
+## Tasks
+
+- [ ] Adjust and migrate Getting Started guides
+- [ ] Adjust and migrate Examples
+- [ ] Write Update Guide
+
+The release itself procedure has 3 phases:
 
 ## Phase 1: Prepare the Release
 
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
 - [ ] Test Release (MS, MB)
-- [ ] Adjust and migrate Getting Started guides
-- [ ] Adjust and migrate Examples
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs) (*)
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
