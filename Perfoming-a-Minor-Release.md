@@ -18,7 +18,7 @@ The release itself procedure has 3 phases:
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 - [ ] Stage a Blogpost
-- [ ] [Release Jira](#release-jira)
+- [ ] [Release Jira](#release-jira) (*)
 
 ## Phase 2: Publish the Release
 
