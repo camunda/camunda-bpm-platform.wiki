@@ -7,6 +7,7 @@ Steps with (*) are performed by the release manager.
 - [ ] Adjust and migrate Getting Started guides
 - [ ] Adjust and migrate Examples
 - [ ] Write Update Guide
+- [ ] Test standalone webapps
 
 The release itself procedure has 3 phases:
 
