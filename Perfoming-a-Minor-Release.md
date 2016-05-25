@@ -4,7 +4,7 @@ Steps with (*) are performed by the release manager.
 
 ## Tasks
 
-- [ ] Adjust and migrate Getting Started guides
+- [ ] [Adjust and migrate Getting Started guides](adjust-and-migrate-getting-started-guides)
 - [ ] Adjust and migrate Examples
 - [ ] Write Update Guide
 - [ ] Test standalone webapps
