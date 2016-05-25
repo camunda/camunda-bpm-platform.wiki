@@ -87,7 +87,7 @@ The release itself procedure has 3 phases:
 
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] Release the Staged Docs (*)
-- [ ] Release the Enterprise Download Page (*)
+- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
 - [ ] Release the Community Download Page (*)
 - [ ] Release the Blog Post (*)
 
@@ -454,7 +454,10 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
 6. Done.
 
-Hint: It takes about two hours til the artifacts are searchable on Maven Central.
+### Release the Entrprise Download Page
+
+1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+2. Start job `camunda-docs-release (enterprise)`
 
 ## Camunda BPM Platform code changes
 
