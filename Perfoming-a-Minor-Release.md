@@ -454,7 +454,7 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
 6. Done.
 
-### Release the Entrprise Download Page
+### Release the Enterprise Download Page
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (enterprise)`
