@@ -173,10 +173,10 @@ Now you need to create new jobs for staging and releasing the new docs branch.
 Edit the files as follows
 
 ```diff
-diff --git a/jobs/docs/camunda-docs-manual-stage.dsl b/jobs/docs/camunda-docs-manual-stage.dsl
+diff --git a/jobs/master/docs/camunda-docs-manual-stage.dsl b/jobs/master/docs/camunda-docs-manual-stage.dsl
 index 532d856..f516472 100644
---- a/jobs/docs/camunda-docs-manual-stage.dsl
-+++ b/jobs/docs/camunda-docs-manual-stage.dsl
+--- a/jobs/master/docs/camunda-docs-manual-stage.dsl
++++ b/jobs/master/docs/camunda-docs-manual-stage.dsl
 @@ -29,6 +29,11 @@ branches = [
      prefix: 'site/out/',
      target: '7.3'
@@ -189,10 +189,10 @@ index 532d856..f516472 100644
    'latest': [
      requiresDocpad: false,
      prefix: 'public/',
-diff --git a/jobs/docs/camunda-docs-release.dsl b/jobs/docs/camunda-docs-release.dsl
+diff --git a/jobs/master/docs/camunda-docs-release.dsl b/jobs/master/docs/camunda-docs-release.dsl
 index 9ea9fa8..6e99a4e 100644
---- a/jobs/docs/camunda-docs-release.dsl
-+++ b/jobs/docs/camunda-docs-release.dsl
+--- a/jobs/master/docs/camunda-docs-release.dsl
++++ b/jobs/master/docs/camunda-docs-release.dsl
 @@ -7,6 +7,7 @@ folders = [
    // manual
    "manual/develop",
