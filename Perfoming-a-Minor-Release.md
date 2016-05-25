@@ -495,12 +495,16 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
 ## CI tasks
 
 ### [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
-- Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.4.
-- On _master_, change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
-- On _maintenance_ branch, change return value of ```isMaintenance()``` in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) to true.
-- Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
-- On _master_ branch, add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
-- Regenerate the job names by issuing ```gradle clean test generateJobNames``` and committing the ```JobNames.groovy``` class
+* Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.4.
+* On _master_:
+ * change versions in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) class to new versions. (7.4 -> 7.5 etc.)
+ * add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
+ * regenerate the job names by issuing ```gradle clean test generateJobNames``` and committing the ```JobNames.groovy``` class
+
+* On _maintenance_ branch:
+ * change return value of ```isMaintenance()``` in [util.Version](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/Version.groovy) to true.
+ * Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
+ * regenerate the job names by issuing ```gradle clean test generateJobNames``` and committing the ```JobNames.groovy``` class
 
 ### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
 - In [docker-compose.yml](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/service/ci2/docker-compose.yml#L73-L95), add a new entry for the new _maintenance branch_ Jenkins.
