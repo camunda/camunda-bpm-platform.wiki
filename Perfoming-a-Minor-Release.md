@@ -6,7 +6,7 @@ Steps with (*) are performed by the release manager.
 
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides)
 - [ ] Adjust and migrate Examples
-- [ ] Write Update Guide
+- [ ] [Write Update Guide](write-update-guide)
 - [ ] Test standalone webapps
 
 ### Adjust and migrate Getting Started guides
@@ -68,6 +68,13 @@ $ git ll
 $ ./tag.sh
 $ git push --tags --force origin master
 ```
+
+### Write Update Guide
+
+Document the steps which are necessary to update from Camunda BPM 7.4.x to 7.5.0 for the different application server.
+* Go into the cloned Git repository `camunda-docs-manual`
+* Create a new folder `74-to-75` under `content/minor`
+* Describe the different steps for the current application server in an own file.
 
 -----
 
