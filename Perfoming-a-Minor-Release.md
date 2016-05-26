@@ -131,7 +131,7 @@ Set correct versions, select Release Type = "Final" and click on the "Run" icon.
 
 ### Create new Manual Branch
 
-First a new branch needs to be created in the camunda-docs-manaual repository
+First a new branch needs to be created in the camunda-docs-manual repository
 
 ```sh
 git checkout -b 7.4
@@ -178,7 +178,7 @@ Test the changes by running
 hugo server -w
 ```
 
-and opening http://localhost:1313/manual/7.4/ uin the browser.
+and opening http://localhost:1313/manual/7.4/ in the browser.
 
 Commit changes and push the branch:
 
@@ -188,6 +188,8 @@ git push origin 7.4
 ```
 
 ### Create docs stage and release jobs for new branch
+
+Clone the camunda-ci/jenkins-job-dsl-seed-jobs repository and go into it.
 
 Now you need to create new jobs for staging and releasing the new docs branch.
 
