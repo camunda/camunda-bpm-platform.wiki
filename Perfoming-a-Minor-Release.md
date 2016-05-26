@@ -358,6 +358,11 @@ For hugo based branches (master, 7.4+) this means:
        - "7.1"
 ```
 
+```sh
+git commit -a -m "chore(release): add 7.4"
+git push origin 7.4
+```
+
 On master, we also bump the version alias to the next minor version:
 
 ```diff
@@ -377,6 +382,11 @@ On master, we also bump the version alias to the next minor version:
        - "7.1"
 ```
 
+```sh
+git commit -a -m "chore(release): add 7.4, bump to 7.5 "
+git push origin master
+```
+
 For docpad based branches (7.0 - 7.3), this means:
 
 ```diff
@@ -390,6 +400,11 @@ For docpad based branches (7.0 - 7.3), this means:
            { id: '7.3', name: '7.3 (stable)' },
            { id: '7.2', name: '7.2 (stable)' },
            { id: '7.1', name: '7.1 (stable)' },
+```
+
+```sh
+git commit -a -m "chore(release): add 7.4"
+git push origin <branch-name>
 ```
 
 ### Adjust Redirects / URL rewrites
