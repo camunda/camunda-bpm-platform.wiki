@@ -7,10 +7,10 @@ Steps with (*) are performed by the release manager.
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides)
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples)
 - [ ] [Write Update Guide](#write-update-guide)
-- [ ] Test standalone webapps
+- [ ] [Test standalone webapps](#test-standalone-webapps)
 
 ### Adjust and migrate Getting Started guides
-Before updating the get started guides make sure the following 
+Before updating the get started guides make sure the following
 settings are present in your `.gitconfig`:
 
 ```
@@ -22,14 +22,14 @@ settings are present in your `.gitconfig`:
     autosquash = true
 ```
 
-The following steps to update the get started guides must be done for each repository. Like bpmn20, dmn11 and so on. 
+The following steps to update the get started guides must be done for each repository. Like bpmn20, dmn11 and so on.
 
 - At first clone the corresponding get started repository which should be updated.
 - Fix the minor camunda bpmn version in the `pom.xml`.
 - Check out on which commit the pom.xml was first created. We use the corresponding commit hash
-for the next steps as `HASH`. 
+for the next steps as `HASH`.
 - Commit the changes as fixup for the commit on which the `pom.xml` was added.
-In most cases it will be the commit which is tagged as `Step-1`. 
+In most cases it will be the commit which is tagged as `Step-1`.
 - Rebase the commit in interactive mode.
 The `HASH~1` should be the commit hash which was before the commit, on which the pom.xml was added.
 If the autosquash is present in the `.gitconfig` the rebase orders the commits in the opened editor.
@@ -40,7 +40,7 @@ The editor can simply be closed. The changes are now propagated to the other com
   $ git commit -a --fixup=HASH
   $ git rebase -i HASH~1
 ```
-- Overwrite the exsting tags with the new commit hashs. Since the commits are rebased the commit hashes are changed, too. So use for the next step `git ll` to 
+- Overwrite the exsting tags with the new commit hashs. Since the commits are rebased the commit hashes are changed, too. So use for the next step `git ll` to
 get the actual hashes. The tags must be overridden with the new commits and changes.
 For this you can use the following script:
 ```sh
@@ -89,6 +89,54 @@ Document the steps which are necessary to update from Camunda BPM 7.4.x to 7.5.0
 * Go into the cloned Git repository `camunda-docs-manual`
 * Create a new folder `74-to-75` under `content/minor`
 * Describe the different steps for the current application server in an own file.
+
+
+### Test standalone webapps
+
+You have to download the CE standalone webapps
+([`camunda-webapp-SERVER-standalone-VERSION.war`](https://camunda.org/release/camunda-bpm/))
+and the EE standalone webapps
+([`camunda-webapp-ee-SERVER-standalone-VERSION-ee.war`](https://camunda.org/enterprise-release/camunda-bpm/)).
+
+**Note:** There is no separate standalone webapp for wildfly, use the jboss one
+for testing.
+
+To test the standalone webapp you need a vanilla version of the application
+servers (without camunda installed). You can download the vanilla distros
+from our nexus:
+
+- [Tomcat](https://app.camunda.com/nexus/content/groups/public/org/apache/tomcat/tomcat/)
+- [JBoss](https://app.camunda.com/nexus/content/groups/public/org/jboss/as/jboss-as-dist/)
+- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-dist/)
+- [Glassfish](https://app.camunda.com/nexus/content/groups/public/org/glassfish/main/distributions/glassfish/)
+
+The versions to use can be found in the current [parent
+pom.xml](https://github.com/camunda/camunda-bpm-platform/blob/master/parent/pom.xml#L31-L37).
+
+To test websphere and weblogic I would suggest to ask Christian Lipphardt or
+Sebastian Menski to spin up a docker image in the HQ for testing. An
+alternative would be the developer VM.
+
+To deploy the standalone webapp follow the [installation
+guide](http://stage.docs.camunda.org/manual/develop/installation/standalone-webapplication/#deploy). Normally
+you have to copy the war file to the corresponding webapps folder of the
+application server or use the web console for websphere and weblogic.
+
+You can configure the process engine and database by editing the
+`WEB-INF/applicationContext.xml` in the war file, if you want to test something
+special.
+
+After starting the standalone webapp test the webapps by starting some
+processes, completing task, adding users and so one. Also focus on new
+features introduced in the upcoming release.
+
+**Note:** The job executor is disabled in the standalone webapps, which means
+no jobs will be executed. So for example batches will not be executed either.
+
+After finishing the test compare the process engine configuration in
+`WEB-INF/applicationContext.xml` of the war file with the configuration
+of the process engine shipped with the distribution. In general the engines
+should be configure identical.
 
 -----
 
@@ -232,7 +280,7 @@ index 9ea9fa8..6e99a4e 100644
 +  "javadoc/camunda-bpm-platform/7.5",
 +  "javadoc/camunda-bpm-platform/7.5-SNAPSHOT",
  ]
- 
+
  folders.each { folder ->
 ```
 
@@ -287,7 +335,7 @@ Commit and force-push
 ```sh
 git commit -a -m "chore(release): release 7.4 as latest"
 git push origin latest --force
-``` 
+```
 
 ### Add new version of the manual to all other versions
 
@@ -353,7 +401,7 @@ Next we need to adjust the URL rewrites. First for stage. Go into the repository
 +++ b/config/stage/.htaccess
 @@ -6,7 +6,7 @@ RewriteRule ^$ /manual/
  RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
- 
+
  # Javadoc
 -RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4-SNAPSHOT [R=301,L]
 +RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
@@ -383,13 +431,13 @@ Perform the following edits:
 +++ b/config/live/.htaccess
 @@ -11,12 +11,12 @@ RewriteRule ^$ /manual/
  RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
- 
+
  # Javadoc
 -RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4-SNAPSHOT [R=301,L]
 +RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
  RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
  RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
- 
+
  # Manual without version
 -RewriteRule ^manual/$ /manual/7.3/ [R=301,L]
 +RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
@@ -421,14 +469,14 @@ Perform the following edits:
 +++ b/enterprise/content/download.md
 @@ -35,13 +35,17 @@ downloads:
      - war
- 
+
    selected:
 -    branch: "7.3"
 -    version: "7.3.3"
 +    branch: "7.4"
 +    version: "7.4.0"
      server: "tomcat"
- 
+
    branches:
    - branch: "7.4"
      releases:
