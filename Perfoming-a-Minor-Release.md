@@ -77,7 +77,7 @@ Test and adjust the existing Camunda BPM Examples for the new minor release. Do 
 * Follow the README of the current example to test it
 * Push the changes to the master branch
 * Do the steps before for all examples
-* Add the new tag to the [README](https://github.com/camunda/camunda-bpm-examples/blob/master/README.md) and push it to master
+* Add the new tag to the overview [README](https://github.com/camunda/camunda-bpm-examples/blob/master/README.md) and push it to master
 * Create a tag for the minor release version
 
 Optional: Create a new branch for the minor release to push all the changes to the branch and merge it to master when the new minor release exists. This allow to have the examples runnable until the release is finished.
