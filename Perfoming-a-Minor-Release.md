@@ -6,7 +6,7 @@ Steps with (*) are performed by the release manager.
 
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides)
 - [ ] Adjust and migrate Examples
-- [ ] [Write Update Guide](write-update-guide)
+- [ ] [Write Update Guide](#write-update-guide)
 - [ ] Test standalone webapps
 
 ### Adjust and migrate Getting Started guides
