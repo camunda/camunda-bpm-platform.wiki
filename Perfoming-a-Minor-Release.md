@@ -5,7 +5,7 @@ Steps with (*) are performed by the release manager.
 ## Tasks
 
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides)
-- [ ] Adjust and migrate Examples
+- [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples)
 - [ ] [Write Update Guide](#write-update-guide)
 - [ ] Test standalone webapps
 
@@ -68,10 +68,23 @@ $ git ll
 $ ./tag.sh
 $ git push --tags --force origin master
 ```
+### Adjust and migrate Examples
+
+Test and adjust the existing Camunda BPM Examples for the new minor release. Do the following steps for this.
+
+* Clone the Git Repository https://github.com/camunda/camunda-bpm-examples
+* Adjust the `camunda-version` in the Maven `pom.xml` of the current example
+* Follow the README of the current example to test it
+* Push the changes to the master branch
+* Do the steps before for all examples
+* Create a tag for the minor release version
+
+Optional: Create a new branch for the minor release to push all the changes to the branch and merge it to master when the new minor release exists. This allow to have the examples runnable until the release is finished.
 
 ### Write Update Guide
 
 Document the steps which are necessary to update from Camunda BPM 7.4.x to 7.5.0 for the different application server.
+
 * Go into the cloned Git repository `camunda-docs-manual`
 * Create a new folder `74-to-75` under `content/minor`
 * Describe the different steps for the current application server in an own file.
