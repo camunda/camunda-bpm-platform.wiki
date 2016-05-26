@@ -204,7 +204,8 @@ On the new branch, adjust the configuration. Open the file `config.yaml` with an
    section:
      id: "manual"
 -    version: "develop"
-     versionAlias: "7.4"
++    version: "7.4"
+-    versionAlias: "7.4"
      versions:
        - "latest"
 +      - "7.4"
