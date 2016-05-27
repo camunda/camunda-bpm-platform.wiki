@@ -315,7 +315,7 @@ Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://st
 
 You also need to release the new version as "latest".
 
-Checkout the latest branch and set to new version
+Checkout the latest branch of the camunda-docs-manual repository and set to new version
 
 ```sh
 git checkout latest
