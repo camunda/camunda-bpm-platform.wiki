@@ -245,6 +245,21 @@ Now you need to create new jobs for staging and releasing the new docs branch.
 Edit the files as follows
 
 ```diff
+diff --git a/jobs/master/docs/camunda-bpm-javadocs.dsl b/jobs/master/docs/camunda-bpm-javadocs.dsl
+index 01718b2..70eedd4 100644
+--- a/jobs/master/docs/camunda-bpm-javadocs.dsl
++++ b/jobs/master/docs/camunda-bpm-javadocs.dsl
+@@ -14,6 +14,10 @@ def nightlyBuilds = [
+     "BRANCH_OR_TAG": Repository.MASTER_BRANCH
+   ],
+   [
++    "VERSION": "7.4-SNAPSHOT",
++    "BRANCH_OR_TAG": "7.4"
++  ],
++  [
+     "VERSION": "7.3-SNAPSHOT",
+     "BRANCH_OR_TAG": "7.3"
+   ],
 diff --git a/jobs/master/docs/camunda-docs-manual-stage.dsl b/jobs/master/docs/camunda-docs-manual-stage.dsl
 index 532d856..f516472 100644
 --- a/jobs/master/docs/camunda-docs-manual-stage.dsl
