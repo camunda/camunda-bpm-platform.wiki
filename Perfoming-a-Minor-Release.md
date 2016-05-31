@@ -158,8 +158,11 @@ The release itself procedure has 3 phases:
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
+- [ ] [Release the Getting Started](#release-the-getting-started) (*)
+- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (*)
 - [ ] Release the Community Download Page (*)
 - [ ] Release the Blog Post (*)
+- [ ] [Mailings and Twitter](#mailings-and-twitter) (*)
 
 ## Phase 3: After the Release
 
@@ -574,7 +577,23 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 ### Release the Staged Docs
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
-2. Start job `camunda-docs-release (manual-7.5)`
+2. Start job `camunda-docs-release (manual-7.4)` 
+3. Start all other `camunda-docs-release (manual-x)` jobs
+4. Start job `camunda-docs-release (javadoc-camunda-bpm-platform-7.4)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.5-SNAPSHOT)`
+5. Send an email to `camundabpm@camunda.com`
+
+```
+Hi all,
+
+I have now released the current version of the docs as 7.5 and latest. Master has been bumped to 7.6.
+If you are still documenting things that are relevant for 7.5, you need to
+
+- commit to master
+- cherry-pick to 7.5 branch
+- cherry-pick to latest branch
+
+Thanks
+```
 
 ### Adjust Google Custom Search Engine
 
@@ -585,6 +604,15 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (enterprise)`
+
+### Release the Getting Started
+
+1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+2. Start job `camunda-docs-release (get-started)`
+
+### Mailings and Twitter
+
+Talk to Daniel or Robert to Twitter the new release. Talk to Michael Schoettes or Jakob Freund to send the mailings.
 
 ## Camunda BPM Platform code changes
 
