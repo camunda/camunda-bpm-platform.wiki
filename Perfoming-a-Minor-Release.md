@@ -576,6 +576,11 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (manual-7.5)`
 
+### Adjust Google Custom Search Engine
+
+Talk to Robert or Daniel
+https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
+
 ### Release the Enterprise Download Page
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
