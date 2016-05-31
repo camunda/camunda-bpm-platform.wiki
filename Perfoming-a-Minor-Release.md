@@ -151,10 +151,10 @@ The release itself procedure has 3 phases:
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 - [ ] Stage a Blogpost
-- [ ] [Release Jira](#release-jira) (*)
 
 ## Phase 2: Publish the Release
 
+- [ ] [Release Jira](#release-jira) (*)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
@@ -563,6 +563,10 @@ Thanks!
 XX
 ```
 
+### Release Jira
+
+Talk to Robert or Daniel.
+
 ### Release Maven Central
 
 We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
@@ -612,7 +616,8 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ### Mailings and Twitter
 
-Talk to Daniel or Robert to Twitter the new release. Talk to Michael Schoettes or Jakob Freund to send the mailings.
+Talk to Daniel or Robert to Twitter the new release. 
+Talk to Michael or Jakob to send the mailings.
 
 ## Camunda BPM Platform code changes
 
