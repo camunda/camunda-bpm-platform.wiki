@@ -406,6 +406,7 @@ On master, we also bump the version alias to the next minor version:
 +    versionAlias: "7.5"
      versions:
        - "latest"
+       - "7.5"
        - "7.4"
        - "7.3"
        - "7.2"
