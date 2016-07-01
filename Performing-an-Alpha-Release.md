@@ -12,7 +12,7 @@ Steps:
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
 - [ ] [Twitter](#twitter) (*)
 - [ ] [Forum Announcement](#forum) (*)
-- [ ] [Drink Beer](#drink-beer) (*)
+- [ ] [Celebrate the release](#celebrate-the-release) (*)
 
 Steps marked with (*) are be performed by the "Release Manager".
 
@@ -424,8 +424,9 @@ Camunda BPM 7.5.0-alpha4 has been released today.
 Read all about it on our blog: http://blog.camunda.org/post/2016/01/camunda-bpm-750-alpha1-released/.
 ```
 
-# Drink Beer
+# Celebrate the Release
 
-Create a Release Celebration Calendar invitation for everybody. The date should start at 4PM
+Invite `alle@` to pool for the release celebration.
+The product team shows to everyone what is inside the release.
 
 **Heaps Up** before you treat your colleagues to a beer check the level of the fridge!!!
