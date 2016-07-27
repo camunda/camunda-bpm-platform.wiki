@@ -19,7 +19,11 @@ The following is a list of **changes I can do** to the schema because these chan
     * Add index on existing column(s) (non-unique)
     * Add index on new columns (unique and non-unique)
 
+The following is an incomplete list of **changes I cannot do** to the schema because these changes would break backwards compatibility:
 
+* Delete or rename a Table
+* Delete or rename a Column
+* Add a non-nullable column without a default value.
 
 # Create and Drop Scripts
 
