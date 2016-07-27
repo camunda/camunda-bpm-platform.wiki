@@ -5,6 +5,22 @@ After reading this guide, the developer will have some knowledge about what is r
 
 * Use standard SQL when writing the SQL whenever possible. Use of database specific functions can be necessary sometimes, but it is **NOT** recommended.
 
+# Maintaining Backwards Compatibility
+
+Sql Scripts need to be backwards compatible. When the Database schema is changed from one version of the process engine to the next version, it must be ensured that the old version of the process engine can work on the new schema. This situation intermittierend while a user performs a rolling upgrade.
+
+The following is a list of **changes I can do** to the schema because these changes maintain  backwards compatibility:
+
+* Create New Table
+* Alter Table: 
+    * Add column (nullable)
+    * Add column (not null but with default value)
+    * Add column with foreign key constraint
+    * Add index on existing column(s) (non-unique)
+    * Add index on new columns (unique and non-unique)
+
+
+
 # Create and Drop Scripts
 
 The Camunda Engine uses SQL databases as storage backend so it is necessary to develop the data definition language (DDL) for each supported database type like DB2 etc.
