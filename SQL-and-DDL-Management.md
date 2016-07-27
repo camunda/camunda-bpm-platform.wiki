@@ -7,7 +7,7 @@ After reading this guide, the developer will have some knowledge about what is r
 
 # Maintaining Backwards Compatibility
 
-Sql Scripts need to be backwards compatible. When the Database schema is changed from one version of the process engine to the next version, it must be ensured that the old version of the process engine can work on the new schema. This situation intermittierend while a user performs a rolling upgrade.
+Sql Scripts need to be backwards compatible. When the Database schema is changed from one version of the process engine to the next version, it must be ensured that the old version of the process engine can work on the new schema. This situation intermittierend exists while a user performs a rolling upgrade.
 
 The following is a list of **changes I can do** to the schema because these changes maintain  backwards compatibility:
 
