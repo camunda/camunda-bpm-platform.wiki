@@ -75,6 +75,8 @@ The following is an incomplete list of **changes I cannot do** to the schema bec
 
 * Delete or rename a Table
 * Delete or rename a Column
+* Changing the type of a Column
+* Make a column non-nullable
 * Add a non-nullable column without a default value.
 
 We have a testsuite which runs Engine UNIT old on the new schema.
