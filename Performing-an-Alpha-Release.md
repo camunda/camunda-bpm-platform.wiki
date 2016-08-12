@@ -80,6 +80,7 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
     >org.camunda.bpm.model:camunda-dmn-model:7.5.0-alpha4  
     >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.5.0-alpha4  
     >org.camunda.bpm.model:camunda-xml-model:7.5.0-alpha4  
+    >org.camunda.bpm.webapp:camunda-webapp:7.6.0-alpha3
 
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
 6. Done.
@@ -426,7 +427,15 @@ Read all about it on our blog: http://blog.camunda.org/post/2016/01/camunda-bpm-
 
 # Celebrate the Release
 
-Invite `alle@` to pool for the release celebration.
+Make an appointment for 'alle@' which takes place 'In Front of the TV' at 10:15 am.
 The product team shows to everyone what is inside the release.
 
+**Requirements:**
+
+ * post the blog post till then
+ * have an laptop, to show the cockpit and the blog post
+ * talk **before** with the guys, which can talk about the new features
+
+
+If you want you can also create an appointment for 4 pm to drink a beer.
 **Heaps Up** before you treat your colleagues to a beer check the level of the fridge!!!
