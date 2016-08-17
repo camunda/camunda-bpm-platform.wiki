@@ -17,3 +17,26 @@ The release procedure has 2 phases:
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page)
 - [ ] [Inform EE Customer (Mailchimp)](#inform-enterprise-customer)
 - [ ] [Close JIRA Tickets in Backlog](#close-jira-tickets-in-backlog)
+
+# Trigger the Release Build
+
+Open the following URL in Jenkins:
+
+https://ci.camunda.com/jenkins/release/view/RELEASE-%MINOR_VERSION%/ (replace %MINOR_VERSION% with eg. 7.5)
+
+Click on the "Run" icon. Make sure to set the configuration to something like:
+
+```
+BRANCH:              7.5
+DEVELOPMENT_VERSION: 7.5.6-SNAPSHOT
+RELEASE_VERSION:     7.5.5
+PUSH_REMOTE:         true
+SKIP_TESTS:          true
+SKIP_DEPLOY:         false
+OVERRIDE_TAG:        false
+```
+
+Click Build. 
+Wait for the following jobs to turn green before continuing with the next step:
+* %MINOR_VERSION%/%MINOR_VERSION%-upload-artifacts
+* %MINOR_VERSION%/%MINOR_VERSION%-RELEASE-virus-scan-camunda-bpm-artifacts
