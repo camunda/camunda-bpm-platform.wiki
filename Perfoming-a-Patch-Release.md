@@ -38,5 +38,5 @@ OVERRIDE_TAG:        false
 
 Click Build. 
 Wait for the following jobs to turn green before continuing with the next step:
-* 7.5/7.5-upload-artifacts
+* 7.5/7.5-RELEASE-upload-artifacts
 * 7.5/7.5-RELEASE-virus-scan-camunda-bpm-artifacts
