@@ -38,8 +38,8 @@ https://ci.camunda.com/jenkins/release/view/Release-Master/
 Click on the "Run" icon. Make sure to set the configuration to something like:
 
 ```
-DEVELOPMENT_VERSION: 7.5.0-SNAPSHOT
-RELEASE_VERSION:     7.5.0-alpha3
+DEVELOPMENT_VERSION: 7.6.0-SNAPSHOT
+RELEASE_VERSION:     7.6.0-alpha3
 PUSH_REMOTE:         true
 RELEASE_TYPE:        ALPHA
 OVERRIDE_TAG:        false
@@ -48,7 +48,12 @@ SKIP_DEPLOY:         false
 BRANCH:              master
 ```
 
-Click Build. Wait for the 7.5/7.5-RELEASE-upload-artifacts-EE and the 7.5/7.5-RELEASE-upload-artifacts jobs to turn green before continuing with the next step.
+Click Build. 
+Wait for the following jobs to turn green before continuing with the next step:
+* 7.6/MASTER-RELEASE-upload-artifacts
+* 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
+* 7.6/MASTER-RELEASE-upload-artifacts-EE
+* 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
 
 # Test Release
 
@@ -74,12 +79,12 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
     
     *For Example:*  
 
-    >org.camunda.bpm.model:camunda-cmmn-model:7.5.0-alpha4  
-    >org.camunda.bpm:camunda-bom:7.5.0-alpha4  
-    >org.camunda.bpm.model:camunda-bpmn-model:7.5.0-alpha4  
-    >org.camunda.bpm.model:camunda-dmn-model:7.5.0-alpha4  
-    >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.5.0-alpha4  
-    >org.camunda.bpm.model:camunda-xml-model:7.5.0-alpha4  
+    >org.camunda.bpm.model:camunda-cmmn-model:7.6.0-alpha3  
+    >org.camunda.bpm:camunda-bom:7.6.0-alpha3  
+    >org.camunda.bpm.model:camunda-bpmn-model:7.6.0-alpha3  
+    >org.camunda.bpm.model:camunda-dmn-model:7.6.0-alpha3  
+    >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.6.0-alpha3  
+    >org.camunda.bpm.model:camunda-xml-model:7.6.0-alpha3  
     >org.camunda.bpm.webapp:camunda-webapp:7.6.0-alpha3
 
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
