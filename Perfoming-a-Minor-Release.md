@@ -192,6 +192,12 @@ https://ci.camunda.com/jenkins/release/view/Release-Master/
 
 Set correct versions, select Release Type = "Final" and click on the "Run" icon.
 
+Wait for the following jobs to turn green before continuing with the next step:
+* 7.6/MASTER-RELEASE-upload-artifacts
+* 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
+* 7.6/MASTER-RELEASE-upload-artifacts-EE
+* 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
+
 ## Stage new version of the docs
 
 ### Create new Manual Branch
