@@ -22,7 +22,7 @@ The release procedure has 2 phases:
 
 Open the following URL in Jenkins:
 
-https://ci.camunda.com/jenkins/release/view/RELEASE-%MINOR_VERSION%/ (replace %MINOR_VERSION% with eg. 7.5)
+https://ci.camunda.com/jenkins/release/view/RELEASE-7.5/
 
 Click on the "Run" icon. Make sure to set the configuration to something like:
 
@@ -38,5 +38,5 @@ OVERRIDE_TAG:        false
 
 Click Build. 
 Wait for the following jobs to turn green before continuing with the next step:
-* %MINOR_VERSION%/%MINOR_VERSION%-upload-artifacts
-* %MINOR_VERSION%/%MINOR_VERSION%-RELEASE-virus-scan-camunda-bpm-artifacts
+* 7.5/7.5-upload-artifacts
+* 7.5/7.5-RELEASE-virus-scan-camunda-bpm-artifacts
