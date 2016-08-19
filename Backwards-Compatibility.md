@@ -85,6 +85,8 @@ Disadvantages:
 * Writing `ExecutionEntity execution = runtimeService.startProcessInstanceByKey("foo");` would not result in a compilation error
 * Since the erased type is `ProcessInstance`, IDE auto-completion tools are going to generate `ProcessInstance processInstance = runtimeService.startProcessInstanceByKey("foo");` when assigning the result to a variable
 * Users may be confused by the rare syntax
+* Implementing the method requires to cast to the unknown type `T`
+* Apparently, the compiler does not detect a problem with for example `Job job = runtimeService.startProcessInstanceByKey("foo")` and this only fails at runtime
 
 ## Behavioral backwards compatibility
 
