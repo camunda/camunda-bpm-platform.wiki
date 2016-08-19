@@ -2,6 +2,7 @@
 
 * [PVM Execution Tree](/camunda/camunda-bpm-platform/wiki/PVM-Execution-Tree)
 * [SQL and DDL Management](/camunda/camunda-bpm-platform/wiki/SQL-and-DDL-Management)
+* [Backwards Compatibility](/camunda/camunda-bpm-platform/wiki/Backwards-Compatibility)
 
 # Meta
 
