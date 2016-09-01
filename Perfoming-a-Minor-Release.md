@@ -629,9 +629,19 @@ Talk to Michael or Jakob to send the mailings.
 
 ### Update "old version" in maven
 
-Update the `camunda.version.old` properties in [camunda-bpm-platform][database-pom].
+Update the `camunda.version.old` property in:
+* [camunda-bpm-platform][database-pom]
+* [camunda-engine-dmn][engine-dmn-pom]
+* [camunda-bpmn-model][bpmn-model-pom]
+* [camunda-cmmn-model][cmmn-model-pom]
+* [camunda-dmn-model][dmn-model-pom]
+* [camunda-xml-model][xml-model-pom]
 
-If the minor release includes a new commons release, update the `version.old` properties in [camunda/camunda-commons][typed-values-pom].
+to the previous minor version.
+
+If the minor release includes a new commons release, update the `version.old` properties in [camunda/camunda-commons][typed-values-pom].  
+If the minor release includes a new spin release, update the `spin.version.old` properties in [camunda/camunda-spin][spin-pom].  
+If the minor release includes a new connect release, update the `connect.version.old` properties in [camunda/camunda-connect][connect-pom].
 
 ### Create upgrade scripts
 
@@ -653,6 +663,13 @@ When the new version is 7.x, a new instance migration project that performs upgr
 [typed-values-pom]: https://github.com/camunda/camunda-commons/blob/master/typed-values/pom.xml
 [instance-migration]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration
 [instance-migration-pom]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration/pom.xml
+[engine-dmn-pom]: https://github.com/camunda/camunda-engine-dmn/blob/master/pom.xml
+[bpmn-model-pom]: https://github.com/camunda/camunda-bpmn-model/blob/master/pom.xml
+[cmmn-model-pom]: https://github.com/camunda/camunda-cmmn-model/blob/master/pom.xml
+[dmn-model-pom]: https://github.com/camunda/camunda-dmn-model/blob/master/pom.xml
+[xml-model-pom]: https://github.com/camunda/camunda-xml-model/blob/master/pom.xml
+[spin-pom]: https://github.com/camunda/camunda-connect/blob/master/pom.xml
+[connect-pom]: https://github.com/camunda/camunda-spin/blob/master/pom.xml
 
 ### Example commit for above code changes
 
