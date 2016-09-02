@@ -118,7 +118,7 @@ The following is an incomplete list of **changes I cannot do** to the schema bec
 
 ### Restrictions on Data Evolution
 
-This section covers restrictions changes that can be made to the way data is stored in the database.
+This section covers restrictions on changes that can be made to the way data is stored in the database.
 
 #### Structured Data
 
