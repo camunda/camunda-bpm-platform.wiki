@@ -94,6 +94,8 @@ Make this guide better by filling this section!
 
 ## Database schema backwards compatibility
 
+### Restrictions on Schema Evolution
+
 Sql Scripts need to be backwards compatible. When the Database schema is changed from one version of the process engine to the next version, it must be ensured that the old version of the process engine can work on the new schema. This situation intermittierend exists while a user performs a rolling upgrade.
 
 The following is a list of **changes I can do** to the schema because these changes maintain  backwards compatibility:
@@ -113,4 +115,24 @@ The following is an incomplete list of **changes I cannot do** to the schema bec
 * Changing the type of a Column
 * Make a column non-nullable
 * Add a non-nullable column without a default value.
+
+### Restrictions on Data Evolution
+
+This section covers restrictions changes that can be made to the way data is stored in the database.
+
+#### Structured Data
+
+Structured data is when a data-structure (like the execution tree) is stored in a structured way from the point of view of the database.
+
+Restrictions on Data Evolution
+
+* An update of the process engine **must not structuraly change the data**. Example: if the previous version of the process engine used to create a dedicated execution for activities with an i/o mapping, the new version of the process engine must also create a dedicated execution. Other example: IS_SCOPE / IS_CONCURRENT / IS_ACTIVE ... must have same values in the same situations.
+
+#### Unstructured Data
+
+Unstructured data is when a data-structure (like a map) is stored in an unstructured way from the point of view of the database. Example is the storing of filter data as a JSON object.
+
+Restrictions on Data Evolution
+
+* An update of the process engine **must not remove required fieds** from the data. When a new version of the process engine writes unstructured data, it must not ommit fields in the serialized data which the previous version of the process engine requires to be present. This would break rolling upgrade scenarios.
 
