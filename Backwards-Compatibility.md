@@ -112,8 +112,8 @@ The following is an incomplete list of **changes I cannot do** to the schema bec
 * Delete or rename a Table
 * Delete or rename a Column
 * Changing the type of a Column
-* Make a column non-nullable
 * Add a new non-nullable column without a default value.
+* Add constraint like foreign key, unique, check or not null without default to existing column 
 * Add new column with foreign key constraint
 
 
