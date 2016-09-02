@@ -59,27 +59,7 @@ Example: `db2_engine_7.2_to_7.3.sql` or `mysql_engine_7.1_to_7.2.sql`.
 
 # Maintaining Backwards Compatibility
 
-Sql Scripts need to be backwards compatible. When the Database schema is changed from one version of the process engine to the next version, it must be ensured that the old version of the process engine can work on the new schema. This situation intermittierend exists while a user performs a rolling upgrade.
-
-The following is a list of **changes I can do** to the schema because these changes maintain  backwards compatibility:
-
-* Create New Table
-* Alter Table: 
-    * Add column (nullable)
-    * Add column (not null but with default value)
-    * Add column with foreign key constraint
-    * Add index on existing column(s) (non-unique)
-    * Add index on new columns (unique and non-unique)
-
-The following is an incomplete list of **changes I cannot do** to the schema because these changes would break backwards compatibility:
-
-* Delete or rename a Table
-* Delete or rename a Column
-* Changing the type of a Column
-* Make a column non-nullable
-* Add a non-nullable column without a default value.
-
-We have a testsuite which runs Engine UNIT old on the new schema.
+See Section on [Backwards Compatibility](https://github.com/camunda/camunda-bpm-platform/wiki/Backwards-Compatibility)
 
 ## Testing
 The upgrade scripts are tested using the [database upgrade](https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-upgrade) project.
