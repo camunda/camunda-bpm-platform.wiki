@@ -102,9 +102,9 @@ The following is a list of **changes I can do** to the schema because these chan
 
 * Create New Table
 * Alter Table: 
-    * Add column (nullable)
-    * Add column (not null but with default value)
-    * Add column with foreign key constraint
+    * Add new column (nullable)
+    * Add new  column (not null but with default value)
+    * Add new  column with foreign key constraint
     * Add index on existing column(s) (non-unique)
     * Add index on new columns (unique and non-unique)
 
@@ -114,7 +114,7 @@ The following is an incomplete list of **changes I cannot do** to the schema bec
 * Delete or rename a Column
 * Changing the type of a Column
 * Make a column non-nullable
-* Add a non-nullable column without a default value.
+* Add a new non-nullable column without a default value.
 
 ### Restrictions on Data Evolution
 
