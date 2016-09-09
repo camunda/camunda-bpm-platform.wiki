@@ -1,5 +1,14 @@
+# Always
+
 * Is [Backwards Compatibility](https://github.com/camunda/camunda-bpm-platform/wiki/Backwards-Compatibility) maintained?
 * Are relevant Test Cases provided?
 * Does the Commit introduce Resource Leaks?
 * Is the code Thread-Safe?
 * Do the changes adhere to Coding Style?
+
+# If the code introduces new API
+
+* Is an authorization check in place?
+* Is a tenant check in place?
+* Should the API write a [user operation log entry](https://docs.camunda.org/manual/latest/user-guide/process-engine/history/#glossary-of-operations-logged-in-the-user-operation-log)? This is not required for every API. If in doubt, ask another dev.
+* Is there documentation (depending on the feature: Javadoc, User Guide, REST API)? Is it comprehensible to an average (forum/support) user?
