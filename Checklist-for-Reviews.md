@@ -5,6 +5,7 @@
 * Does the Commit introduce Resource Leaks?
 * Is the code Thread-Safe?
 * Do the changes adhere to Coding Style?
+* Is the code ported to all branches listed in the *Fix Version* field of the JIRA ticket?
 
 # If the code introduces new API
 
