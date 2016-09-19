@@ -13,7 +13,7 @@ Hints:
   * sql-scripts
   * test-db-upgrade
   * test-db-rolling-update
-  * No Engine-IT** tests!
+  * **No Engine-IT** tests!
 * Broken builds won't be visible on the broken board, you either have to **check them manually** or (in case you do not have blocked the Jenkins mails) an email will be send just to the person who started the build in case of any failure / fixed.
 
  
