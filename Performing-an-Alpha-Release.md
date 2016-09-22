@@ -15,6 +15,9 @@ Steps:
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
 
 Steps marked with (*) are be performed by the "Release Manager".
+DM = Daniel Meyer
+MS = Michael Schöttes
+RG = Robert Gimbel
 
 # Check Preconditions
 
