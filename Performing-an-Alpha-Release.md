@@ -49,7 +49,9 @@ BRANCH:              master
 ```
 
 Click Build. 
-Wait for the following jobs to turn green before continuing with the next step:
+Wait for the following jobs to turn green before continuing with the next step (check e.g. [here](https://ci.camunda.com/jenkins/release/view/Release-Master/builds)):
+
+
 * 7.6/MASTER-RELEASE-upload-artifacts
 * 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
 * 7.6/MASTER-RELEASE-upload-artifacts-EE
