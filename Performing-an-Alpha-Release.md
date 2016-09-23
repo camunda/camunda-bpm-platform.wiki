@@ -102,15 +102,15 @@ Hint: It takes about two hours til the artifacts are searchable on Maven Central
 
 # Release the Documentation (Manual)
 
-As part of an alpha release, the current `master` content needs to be released as `latest`.
+As part of an alpha release, the current `master` content needs to be released as `latest` at [docs repository](https://github.com/camunda/camunda-docs-manual).
 
 #### 1. Tag the docs
 
 ```
 git checkout master
 git pull
-git tag -a 7.5.0-alpha1
-git push origin 7.5.0-alpha1
+git tag -a 7.6.0-alpha3 # the comment should be '7.6.0-alpha3'
+git push origin 7.6.0-alpha3
 ```
 
 #### 2. Release the tag as latest
@@ -119,7 +119,7 @@ Set the branch `latest` to the tag
 
 ```
 git checkout latest
-git reset --hard 7.5.0-alpha1
+git reset --hard 7.6.0-alpha3
 ```
 
 Edit the config file on the branch
@@ -205,7 +205,7 @@ Commit and push
 
 ```bash
 git add -A
-git commit -m "release 7.5.0-alpha1"
+git commit -m "release 7.6.0-alpha3"
 git push origin master
 ```
 
@@ -217,7 +217,7 @@ Verify that the correct javadocs are present.
 
 After that, release the javadocs by triggering the following build:
 
-https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.4)/
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.6)/
 
 # Release Jira
 
@@ -225,7 +225,7 @@ Make sure Robert releases the Jira. If Robert is not available, coordinate with 
 
 # Update the Enterprise Download Page
 
-Add the latest release to the following page `camunda-docs-static/enterprise/content/download.md`.
+Add the latest release to the following page [`camunda-docs-static/enterprise/content/download.md`](https://github.com/camunda/camunda-docs-static/blob/master/enterprise/content/download.md).
 
 All releases are handled as HUGO page variables in the document header. Add the release in the following format:
 
@@ -243,7 +243,7 @@ All releases are handled as HUGO page variables in the document header. Add the 
 Commit the changes and build the enterprise page:
 
 ```
-git commit -m "chore(download): add 7.4.0-alpha2 to download page"
+git commit -m "chore(download): add 7.6.0-alpha3 to download page"
 
 git push origin master
 ```
@@ -262,8 +262,8 @@ Hi Neville,
 
 we have staged a new Community Alpha release.
 
-* The version is 7.5.0-alpha1.
-* The link to the blogpost will be http://blog.camunda.org/post/2016/01/camunda-bpm-750-alpha1-released/
+* The version is 7.6.0-alpha3.
+* The link to the blogpost will be https://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha3-released
 
 Could you please update the community download page accordingly?
 
@@ -328,7 +328,7 @@ XX
 
 #### 2. Push it on `master`
 ```
-git commit -am ":beer:(download) release version 7.5.0-alpha4"
+git commit -am ":beer:(download) release version 7.6.0-alpha3"
 git push origin master
 ```
 #### 3. Cherry-pick on `live`
@@ -340,9 +340,40 @@ git push origin live
 
 # Write a Blogpost
 
-Title of the blogpost must be in the following format: Camunda 7.4.0-Alpha2 released
+#### 1. Update the 'master' and create a branch 7.6.0-alpha3 on the [blog repository](https://github.com/camunda/blog.camunda.org)
 
-Before you publish it ensure that the camunda.org download page is up to date.
+git checkout master
+git pull origin master
+git checkout -b 7.6.0-alpha3
+
+#### 2. Create a file 'camunda-bpm-760-alpha3-released.md' at /content/post/2016/08/ and push it to the repo.
+
+git add /content/post/2016/08/camunda-bpm-760-alpha3-released.md
+git commit
+git push origin 7.6.0-alpha3
+
+#### 3. Ask everyone that created important features for that release to add to the blog post.
+
+#### 4. Squash all the commits to one single commit
+
+git rebase -i master
+
+Replace all 'pick' words with 's' except the first one, e.g.:
+
+pick fda59df commit 1
+s x536897 commit 2
+s c01a668 commit 3
+
+#### 5. Before you publish it ensure that the camunda.org download page is up to date.
+
+Note: The title of the blogpost must be in the following format: Camunda 7.6.0-Alpha3 released.
+
+#### 6. Publish the blog post by merging the branch with the master:
+
+git checkout master
+git merge 7.6.0-alpha3
+
+### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
 
 # Inform EE Customer (Mailchimp)
 
@@ -380,4 +411,4 @@ The product team shows to everyone what is inside the release.
 
 
 If you want you can also create an appointment for 4 pm to drink a beer.
-**Heaps Up** before you treat your colleagues to a beer check the level of the fridge!!!
+**Heaps Up**! Before you treat your colleagues to a beer check the level of the fridge (at least two hours beforehand)!!!
