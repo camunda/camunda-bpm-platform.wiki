@@ -159,12 +159,14 @@ git push -f origin latest
 
 #### 6. Release Stage
 
-The content will be published to http://stage.docs.camunda.org/manual/latest/
+* The content will be published to http://stage.docs.camunda.org/manual/latest/
 
-Once it is staged there, release it by triggering the following build:
-https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/
+* Make sure, that [this](https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
 
-Now the new content is available in http://docs.camunda.org/manual/latest/
+* Once the release is staged there, release it by triggering the following build:
+[camunda docs release](https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/)   
+
+* Now the new content is available in http://docs.camunda.org/manual/latest/
 
 #### 7. Update redirects
 
@@ -277,131 +279,59 @@ XX
 ```diff
 --- a/download/index.php
 +++ b/download/index.php
-@@ -118,22 +118,22 @@
-        </div>
+@@ -124,10 +124,10 @@
  
- <hr class="half-rule">
--       <h2 id="latest">Latest: 7.5.0-alpha3</h2>
-+       <h2 id="latest">Latest: 7.5.0-alpha4</h2>
-        <p>
--               Current alpha version, released on March 31, 2016 - <a target="_blank" href="http://blog.camunda.org/post/2016/03/camunda-bpm-750-alpha3-released/">Release Notes</a>
-+               Current alpha version, released on April 29, 2016 - <a target="_blank" href="http://blog.camunda.org/post/2016/04/camunda-bpm-750-alpha4-released/">Release Notes</a>
-        </p>
-        <div class="row">
--               <div class="col-md-3">
-+               <div class="col-md-4">
-                        <div class="panel panel-default">
-                                <div class="panel-heading">
-                                        Download Tomcat Distribution
-                                </div>
-                                <div class="panel-body">
-                                        <p>
-                                                This distribution includes Camunda BPM as part of <strong>Apache Tomcat 8</strong>
-                                        </p>
--                                       <a href="//camunda.org/release/camunda-bpm/tomcat/7.5/camunda-bpm-tomcat-7.5.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--                                       <a href="//camunda.org/release/camunda-bpm/tomcat/7.5/camunda-bpm-tomcat-7.5.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+                                       <a href="//camunda.org/release/camunda-bpm/tomcat/7.5/camunda-bpm-tomcat-7.5.0-alpha4.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+                                       <a href="//camunda.org/release/camunda-bpm/tomcat/7.5/camunda-bpm-tomcat-7.5.0-alpha4.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-                                </div>
-                                <div class="panel-footer">
-                                        Alternative: <a href="http://docs.camunda.org/latest/guides/installation-guide/tomcat/">Install in Vanilla Tomcat</a>
-@@ -142,7 +142,7 @@
-                        </div>
-                </div>
+ <div class="page-section">
+   <div class="container">
+-    <h2 id="latest">Latest: 7.6.0-alpha2</h2>
++    <h2 id="latest">Latest: 7.6.0-alpha3</h2>
  
--               <div class="col-md-3">
-+               <div class="col-md-4">
-                        <div class="panel panel-default">
-                                <div class="panel-heading">
-                                        Download JBoss AS 7 Distribution
-@@ -151,8 +151,8 @@
-                                        <p>
-                                                This distribution includes Camunda BPM as part of <strong>JBoss AS 7</strong>
-                                        </p>
--                                       <a href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-bpm-jboss-7.5.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--                                       <a href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-bpm-jboss-7.5.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+                                       <a href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-bpm-jboss-7.5.0-alpha4.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+                                       <a href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-bpm-jboss-7.5.0-alpha4.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-                                </div>
-                                <div class="panel-footer">
-                                        Alternative: <a href="http://docs.camunda.org/latest/guides/installation-guide/jboss/">Install in Vanilla JBoss 7</a>
-@@ -161,17 +161,17 @@
-                        </div>
-                </div>
+     <p>
+-      Current alpha version, released on July 06, 2016 - <a target="_blank" href="http://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha2-released/">Release Notes</a>
++      Current alpha version, released on July 06, 2016 - <a target="_blank" href="https://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha3-released/">Release Notes</a>
+     </p>
  
--               <div class="col-md-3">
-+               <div class="col-md-4">
-                        <div class="panel panel-default">
-                                <div class="panel-heading">
-                                        Download WildFly Distribution
-                                </div>
-                                <div class="panel-body">
-                                        <p>
-                                                This distribution includes Camunda BPM as part of <strong>WildFly 10</strong>
-                                        </p>
--                                       <a href="//camunda.org/release/camunda-bpm/wildfly/7.5/camunda-bpm-wildfly-7.5.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--                                       <a href="//camunda.org/release/camunda-bpm/wildfly/7.5/camunda-bpm-wildfly-7.5.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+                                       <a href="//camunda.org/release/camunda-bpm/wildfly10/7.5/camunda-bpm-wildfly-7.5.0-alpha4.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+                                       <a href="//camunda.org/release/camunda-bpm/wildfly10/7.5/camunda-bpm-wildfly-7.5.0-alpha4.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-                                </div>
-                                <div class="panel-footer">
-                                        Alternative: <a href="http://docs.camunda.org/latest/guides/installation-guide/jboss/">Install in Vanilla WildFly</a>
-
-@@ -221,11 +204,11 @@
-                        <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/glassfish/7.4/camunda-webapp-glassfish-standalone-7.4.0.war">war</a></td>
-                </tr>
-                <tr>
--                       <td>7.5.0-alpha3</td>
--                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/tomcat/7.5/camunda-webapp-tomcat-standalone-7.5.0-alpha3.war">war</a></td>
--                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-webapp-jboss-standalone-7.5.0-alpha3.war">war</a></td>
--                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-webapp-jboss-standalone-7.5.0-alpha3.war">war</a></td>
--                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/glassfish/7.5/camunda-webapp-glassfish-standalone-7.5.0-alpha3.war">war</a></td>
-+                       <td>7.5.0-alpha4</td>
-+                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/tomcat/7.5/camunda-webapp-tomcat-standalone-7.5.0-alpha4.war">war</a></td>
-+                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-webapp-jboss-standalone-7.5.0-alpha4.war">war</a></td>
-+                       <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.5/camunda-webapp-jboss-standalone-7.5.0-alpha4.war">war</a></td>
-+                       <td class="text-center">-</td>
-                </tr>
-        </table>
+     <div class="row">
+@@ -142,8 +142,8 @@
+               This distribution includes Camunda BPM as part of <strong>Apache Tomcat 8</strong>
+             </p>
+             <div class="text-center">
+-              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
+-              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
++              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
++              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
+             </div>
+           </div>
+ 
+@@ -164,8 +164,8 @@
+               This distribution includes Camunda BPM as part of <strong>JBoss AS 7</strong>
+             </p>
+             <div class="text-center">
+-              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
+-              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
++              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
++              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
+             </div>
+           </div>
+ 
+@@ -186,8 +186,8 @@
+               This distribution includes Camunda BPM as part of <strong>WildFly 10</strong>
+             </p>
+             <div class="text-center">
+-              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
+-              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
++              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
++              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
+             </div>
+           </div>
 ```
 
-#### 2. Change the previous download page (`download/previous/index.php`):
-
-```diff
---- a/download/previous/index.php
-+++ b/download/previous/index.php
-@@ -22,14 +22,23 @@ include ('../../inc/header.php');
-                                <th> Version </th>
-                                <th> License* </th>
-                                <th> Release Date </th>
-                                <th class="text-center">Apache Tomcat 8</th>
-                                <th class="text-center">JBoss AS 7</th>
-                                <th class="text-center">WildFly 8</th>
-                                <th class="text-center">GlassFish 3.1.x</th>
-                        </tr>
-                </thead>
-                <tbody>
-                        <tr>
-+                               <td>7.5.0-alpha3 (<a target="_blank" href="http://blog.camunda.org/post/2016/03/camunda-bpm-750-alpha3-released/">Release Notes</a>)</td>
-+                               <td><a href="http://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache License 2.0</a></td>
-+                               <td>31.03.2016</td>
-+                               <td class="text-center"><a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/tomcat/7.5/camunda-bpm-tomcat-7.5.0-alpha3.zip">zip</a>&nbsp; <a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/tomcat/7.5/camunda-bpm-tomcat-7.5.0-alpha3.tar.gz">tar.gz</a></td>
-+                               <td class="text-center"><a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/jboss/7.5/camunda-bpm-jboss-7.5.0-alpha3.zip">zip</a>&nbsp; <a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/jboss/7.5/camunda-bpm-jboss-7.5.0-alpha3.tar.gz">tar.gz</a></td>
-+                               <td class="text-center"><a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/wildfly/7.5/camunda-bpm-wildfly-7.5.0-alpha3.zip">zip</a>&nbsp; <a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/wildfly/7.5/camunda-bpm-wildfly-7.5.0-alpha3.tar.gz">tar.gz</a></td>
-+                               <td class="text-center"><a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/glassfish/7.5/camunda-bpm-glassfish-7.5.0-alpha3.zip">zip</a>&nbsp; <a class="btn btn-sm btn-default download-bpm" href="http://www.camunda.org/release/camunda-bpm/glassfish/7.5/camunda-bpm-glassfish-7.5.0-alpha3.tar.gz">tar.gz</a></td>
-+                       </tr>
-+                       <tr>
-                                <td>7.5.0-alpha2 (<a target="_blank" href="http://blog.camunda.org/post/2016/02/camunda-bpm-750-alpha2-released/">Release Notes</a>)</td>
-                                <td><a href="http://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache License 2.0</a></td>
-                                <td>25.02.2016</td>
-```
-
-#### 3. Push it on `master`
+#### 2. Push it on `master`
 ```
 git commit -am ":beer:(download) release version 7.5.0-alpha4"
 git push origin master
 ```
-#### 4. Cherry-pick on `live`
+#### 3. Cherry-pick on `live`
 ```
 git checkout -b live origin/live
 git cherry-pick master
