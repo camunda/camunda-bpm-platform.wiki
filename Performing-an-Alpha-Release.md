@@ -394,6 +394,11 @@ Find a detailed instruction in confluence: https://app.camunda.com/confluence/di
 Annonce the release on twitter linking to the blogpost.
 Either use your own twitter account or use the camunda bpm twitter account
 
+You could write something like this:
+```
+Released #Camunda  7.6.0-alpha3: CMMN Monitoring, Batch Cancellation, Improvements and more  https://blog.camunda.org/post/2016/08/camunda-bpm-760-alpha3-released/ … #BPMN
+```
+
 # Forum
 
 Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost:
