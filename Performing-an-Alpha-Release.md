@@ -102,7 +102,7 @@ Hint: It takes about two hours til the artifacts are searchable on Maven Central
 
 # Release the Documentation (Manual)
 
-As part of an alpha release, the current `master` content needs to be released as `latest` at [docs repository](https://github.com/camunda/camunda-docs-manual).
+As part of an alpha release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
 
 #### 1. Tag the docs
 
@@ -340,38 +340,48 @@ git push origin live
 
 # Write a Blogpost
 
-#### 1. Update the 'master' and create a branch 7.6.0-alpha3 on the [blog repository](https://github.com/camunda/blog.camunda.org)
+#### 1. Update the 'master' and create a branch 7.6.0-alpha3 on the [blog repository](https://github.com/camunda/blog.camunda.org).
 
+```
 git checkout master
 git pull origin master
 git checkout -b 7.6.0-alpha3
+```
 
 #### 2. Create a file 'camunda-bpm-760-alpha3-released.md' at /content/post/2016/08/ and push it to the repo.
 
+```
 git add /content/post/2016/08/camunda-bpm-760-alpha3-released.md
 git commit
 git push origin 7.6.0-alpha3
+```
 
 #### 3. Ask everyone that created important features for that release to add to the blog post.
 
 #### 4. Squash all the commits to one single commit
 
+```
 git rebase -i master
+```
 
 Replace all 'pick' words with 's' except the first one, e.g.:
 
+```
 pick fda59df commit 1
 s x536897 commit 2
 s c01a668 commit 3
+```
 
-#### 5. Before you publish it ensure that the camunda.org download page is up to date.
+#### 5. Before you publish it ensure that the camunda.org download page is up to date.   
 
-Note: The title of the blogpost must be in the following format: Camunda 7.6.0-Alpha3 released.
+Note: The title of the blogpost must be in the following format: Camunda 7.6.0-Alpha3 released.   
 
 #### 6. Publish the blog post by merging the branch with the master:
 
+```
 git checkout master
 git merge 7.6.0-alpha3
+```
 
 ### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
 
