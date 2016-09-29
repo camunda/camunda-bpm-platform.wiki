@@ -9,6 +9,7 @@
 * Contains the code commented out code snippets?
 * Contains the code remaining TODO's (in the comments)?
 * Is the code ported to all branches listed in the *Fix Version* field of the JIRA ticket?
+* Is a licence header included in the newly created source files?
 
 # If the code introduces new API
 
