@@ -404,13 +404,13 @@ Released #Camunda  7.6.0-alpha3: CMMN Monitoring, Batch Cancellation, Improvemen
 Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost:
 
 ```
-Title: Camunda BPM 7.5.0-alpha4 released
+Title: Camunda BPM 7.6.0-alpha3 released
 Category: Announcements
 Text:
 Hi all,
 
-Camunda BPM 7.5.0-alpha4 has been released today.
-Read all about it on our blog: http://blog.camunda.org/post/2016/01/camunda-bpm-750-alpha1-released/.
+Camunda BPM 7.6.0-alpha3 has been released today.
+Read all about it on our blog: https://blog.camunda.org/post/2016/08/camunda-bpm-760-alpha3-released/.
 ```
 
 # Celebrate the Release
