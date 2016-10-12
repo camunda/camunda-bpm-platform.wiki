@@ -1,7 +1,7 @@
 Steps:
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
-- [ ] Test Release (MS,MB)
+- [ ] [Test Release](#test-release) (MS,MB)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
