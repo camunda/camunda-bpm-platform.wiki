@@ -205,7 +205,7 @@ Commit and push
 
 ```bash
 git add -A
-git commit -m "release 7.6.0-alpha3"
+git commit -m "release 7.6.0-alpha1"
 git push origin master
 ```
 
