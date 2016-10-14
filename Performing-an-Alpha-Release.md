@@ -1,3 +1,7 @@
+Process:
+
+<img src="https://raw.githubusercontent.com/wiki/camunda/camunda-bpm-platform/img/releases/alphaRelease..png" align="left" height="480" width="640" >
+
 Steps:
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
