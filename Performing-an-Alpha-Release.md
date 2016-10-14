@@ -404,6 +404,8 @@ You could write something like this:
 Released #Camunda  7.6.0-alpha3: CMMN Monitoring, Batch Cancellation, Improvements and more  https://blog.camunda.org/post/2016/08/camunda-bpm-760-alpha3-released/ … #BPMN
 ```
 
+Include image
+
 # Forum
 
 Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost (adapt elements in bold):
