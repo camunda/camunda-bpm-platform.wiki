@@ -1,6 +1,7 @@
 Process:
 
-<img src="https://raw.githubusercontent.com/wiki/camunda/camunda-bpm-platform/img/releases/alphaRelease..png" align="left" height="480" width="640" >
+<img src="https://raw.githubusercontent.com/wiki/camunda/camunda-bpm-platform/img/releases/alphaRelease.png" align="left" >
+
 
 Steps:
 - [ ] [Check Preconditions](#check-preconditions) (*)
