@@ -260,7 +260,7 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 # Update the Community Download Page
 
-Send Email to Neville:
+Send Email to Neville & **CC Daniel**:
 
 ```
 Hi Neville,
@@ -271,6 +271,7 @@ we have staged a new Community Alpha release.
 * The link to the blogpost will be https://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha3-released
 
 Could you please update the community download page accordingly?
+If you do not have time to do this today, no biggie let me know.
 
 Thank you,
 XX
