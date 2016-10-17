@@ -141,7 +141,7 @@ Above, we have considered the static execution tree at a specific point in time.
 
 Since the PVM execute executions instead of activity instances, each execution must provide a reference of the activity instance that is currently executed by this execution. The reference is set as property *activityInstanceId* at the execution and is used to create the activity instance tree of the execution.
 
-When an execution starts an activity, the activity instance id is generated of the id of the activity and is set as property of the execution. When the execution leaf the activity, the property of the activity instance id is cleared.
+When an execution starts an activity, the activity instance id of the activity is generated and is set as property of the execution. When the execution leaves the activity, the property of the activity instance id is cleared.
 
 The activity instance id is set on an execution following the first matching rule:
 
