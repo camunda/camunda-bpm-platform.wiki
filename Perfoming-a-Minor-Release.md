@@ -107,8 +107,7 @@ from our nexus:
 
 - [Tomcat](https://app.camunda.com/nexus/content/groups/public/org/apache/tomcat/tomcat/)
 - [JBoss](https://app.camunda.com/nexus/content/groups/public/org/jboss/as/jboss-as-dist/)
-- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-dist/)
-- [Glassfish](https://app.camunda.com/nexus/content/groups/public/org/glassfish/main/distributions/glassfish/)
+- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-
 
 The versions to use can be found in the current [parent
 pom.xml](https://github.com/camunda/camunda-bpm-platform/blob/master/parent/pom.xml#L31-L37).
