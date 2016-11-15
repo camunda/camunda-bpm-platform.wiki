@@ -107,7 +107,7 @@ from our nexus:
 
 - [Tomcat](https://app.camunda.com/nexus/content/groups/public/org/apache/tomcat/tomcat/)
 - [JBoss](https://app.camunda.com/nexus/content/groups/public/org/jboss/as/jboss-as-dist/)
-- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-
+- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-as-dist/)
 
 The versions to use can be found in the current [parent
 pom.xml](https://github.com/camunda/camunda-bpm-platform/blob/master/parent/pom.xml#L31-L37).
