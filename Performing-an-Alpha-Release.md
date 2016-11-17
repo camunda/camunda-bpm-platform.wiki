@@ -412,6 +412,7 @@ we have published a new alpha release:
 Best,
 XX
 ```
+(Also See: https://app.camunda.com/confluence/display/MAR/Internal+Social+Media+Posting+Process)
 
 If you get an out of office reply, tweet yourself by logging into the Camunda BPM Twitter account.
 
