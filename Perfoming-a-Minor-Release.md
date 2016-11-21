@@ -267,10 +267,10 @@ Now you need to create new jobs for staging and releasing the new docs branch.
 Edit the files as follows
 
 ```diff
-diff --git a/jobs/master/docs/camunda-bpm-javadocs.dsl b/jobs/master/docs/camunda-bpm-javadocs.dsl
+diff --git a/jobs/master/docs/camunda_bpm_javadocs.dsl b/jobs/master/docs/camunda_bpm_javadocs.dsl
 index 01718b2..70eedd4 100644
---- a/jobs/master/docs/camunda-bpm-javadocs.dsl
-+++ b/jobs/master/docs/camunda-bpm-javadocs.dsl
+--- a/jobs/master/docs/camunda_bpm_javadocs.dsl
++++ b/jobs/master/docs/camunda_bpm_javadocs.dsl
 @@ -14,6 +14,10 @@ def nightlyBuilds = [
      "BRANCH_OR_TAG": Repository.MASTER_BRANCH
    ],
@@ -282,10 +282,10 @@ index 01718b2..70eedd4 100644
      "VERSION": "7.3-SNAPSHOT",
      "BRANCH_OR_TAG": "7.3"
    ],
-diff --git a/jobs/master/docs/camunda-docs-manual-stage.dsl b/jobs/master/docs/camunda-docs-manual-stage.dsl
+diff --git a/jobs/master/docs/camunda_docs_manual_stage.dsl b/jobs/master/docs/camunda_docs_manual_stage.dsl
 index 532d856..f516472 100644
---- a/jobs/master/docs/camunda-docs-manual-stage.dsl
-+++ b/jobs/master/docs/camunda-docs-manual-stage.dsl
+--- a/jobs/master/docs/camunda_docs_manual_stage.dsl
++++ b/jobs/master/docs/camunda_docs_manual_stage.dsl
 @@ -29,6 +29,11 @@ branches = [
      prefix: 'site/out/',
      target: '7.3'
@@ -298,10 +298,10 @@ index 532d856..f516472 100644
    'latest': [
      requiresDocpad: false,
      prefix: 'public/',
-diff --git a/jobs/master/docs/camunda-docs-release.dsl b/jobs/master/docs/camunda-docs-release.dsl
+diff --git a/jobs/master/docs/camunda_docs_release.dsl b/jobs/master/docs/camunda_docs_release.dsl
 index 9ea9fa8..6e99a4e 100644
---- a/jobs/master/docs/camunda-docs-release.dsl
-+++ b/jobs/master/docs/camunda-docs-release.dsl
+--- a/jobs/master/docs/camunda_docs_release.dsl
++++ b/jobs/master/docs/camunda_docs_release.dsl
 @@ -7,6 +7,7 @@ folders = [
    // manual
    "manual/develop",
