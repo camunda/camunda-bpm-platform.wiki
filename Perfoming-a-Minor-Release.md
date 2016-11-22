@@ -107,7 +107,7 @@ from our nexus:
 
 - [Tomcat](https://app.camunda.com/nexus/content/groups/public/org/apache/tomcat/tomcat/)
 - [JBoss](https://app.camunda.com/nexus/content/groups/public/org/jboss/as/jboss-as-dist/)
-- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-as-dist/)
+- [Widlfly](https://app.camunda.com/nexus/content/groups/public/org/wildfly/wildfly-dist/)
 
 The versions to use can be found in the current [parent
 pom.xml](https://github.com/camunda/camunda-bpm-platform/blob/master/parent/pom.xml#L31-L37).
@@ -586,7 +586,7 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 ### Release the Staged Docs
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
-2. Start job `camunda-docs-release (manual-7.4)` 
+2. Start job `camunda-docs-release (manual-7.4)`
 3. Start all other `camunda-docs-release (manual-x)` jobs
 4. Start job `camunda-docs-release (javadoc-camunda-bpm-platform-7.4)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.5-SNAPSHOT)`
 5. Send an email to `camundabpm@camunda.com`
@@ -621,7 +621,7 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ### Mailings and Twitter
 
-Talk to Daniel or Robert to Twitter the new release. 
+Talk to Daniel or Robert to Twitter the new release.
 Talk to Michael or Jakob to send the mailings.
 
 ## Camunda BPM Platform code changes
