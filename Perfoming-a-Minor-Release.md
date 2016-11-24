@@ -1,14 +1,51 @@
 # Release Procedure
 
-Steps with (*) are performed by the release manager.
+Steps marked with (*) are be performed by the "Release Manager".
+DM = Daniel Meyer
+MS = Michael Schöttes
+RG = Robert Gimbel 
 
-## Tasks
+The release itself procedure has 4 phases:
+
+## Phase 1: 
+
+These tasks can be done within the two weeks before the release:
 
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides)
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples)
 - [ ] [Write Update Guide](#write-update-guide)
 - [ ] [Test standalone webapps](#test-standalone-webapps)
-- [ ] [Adjust CI](#ci-tasks)
+- [ ] Create docs stage and release jobs for new branch
+- [ ] Stage a Blogpost
+
+## Phase 2: Prepare the Release
+
+- [ ] [Check Preconditions](#check-preconditions) (*)
+- [ ] [Trigger the release build](#trigger-the-release-build) (*)
+- [ ] Test Release (MS, MB)
+- [ ] [Stage new version of the docs](#stage-new-version-of-the-docs) (*)
+- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
+- [ ] [Stage Community Download Page](#stage-community-download-page) (*)
+
+## Phase 3: Publish the Release
+
+- [ ] [Release Jira](#release-jira) (*)
+- [ ] [Release Maven Central](#release-maven-central) (*)
+- [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
+- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
+- [ ] [Release the Getting Started](#release-the-getting-started) (*)
+- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (*)
+- [ ] Release the Community Download Page (*)
+- [ ] Release the Blog Post (*)
+- [ ] [Mailings and Twitter](#mailings-and-twitter) (*)
+- [ ] Make a Forum Announcement (*)
+
+## Phase 4: After the Release
+
+- [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes)
+- [ ] [Camunda CI tasks](#ci-tasks)
+
+# Detailed Steps
 
 ### Adjust and migrate Getting Started guides
 Before updating the get started guides make sure the following
@@ -140,34 +177,7 @@ should be configure identical.
 
 -----
 
-The release itself procedure has 3 phases:
 
-## Phase 1: Prepare the Release
-
-- [ ] [Check Preconditions](#check-preconditions) (*)
-- [ ] [Trigger the release build](#trigger-the-release-build) (*)
-- [ ] Test Release (MS, MB)
-- [ ] [Stage new version of the docs](#stage-new-version-of-the-docs) (*)
-- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
-- [ ] [Stage Community Download Page](#stage-community-download-page) (*)
-- [ ] Stage a Blogpost
-
-## Phase 2: Publish the Release
-
-- [ ] [Release Jira](#release-jira) (*)
-- [ ] [Release Maven Central](#release-maven-central) (*)
-- [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
-- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
-- [ ] [Release the Getting Started](#release-the-getting-started) (*)
-- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (*)
-- [ ] Release the Community Download Page (*)
-- [ ] Release the Blog Post (*)
-- [ ] [Mailings and Twitter](#mailings-and-twitter) (*)
-
-## Phase 3: After the Release
-
-- [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes)
-- [ ] [Camunda CI tasks](#ci-tasks)
 
 # Detailed Steps
 
