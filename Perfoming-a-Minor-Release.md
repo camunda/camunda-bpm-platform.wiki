@@ -8,6 +8,7 @@ Steps with (*) are performed by the release manager.
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples)
 - [ ] [Write Update Guide](#write-update-guide)
 - [ ] [Test standalone webapps](#test-standalone-webapps)
+- [ ] [Adjust CI](#ci-tasks)
 
 ### Adjust and migrate Getting Started guides
 Before updating the get started guides make sure the following
@@ -676,17 +677,29 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
 
 ## CI tasks
 
+To provide support for the new minor version, following steps have to be completed:
+
+- [ ] Adjust [JobDSL](#jobdsl) for Jenkins
+- [ ] [Create new Jenkins for maintenance branch](#create-new-jenkins-for-maintenance-branch)
+
 ### [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
-* Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.6.
-* On _master_:
- * change properties in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file to new versions. (7.6 -> 7.7 etc.)
- * add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
 
-* On _maintenance_ branch:
- * change the value of the property ```maintenance``` to ```true``` in file [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/src/main/resources/jobdsl.config).
- * Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
+#### Create maintenance branch
 
-### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
+- Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.6.
+- On _maintenance_ branch:
+ - change the value of the property ```maintenance``` to ```true``` in file [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/src/main/resources/jobdsl.config).
+ - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
+
+#### Update master branch
+
+- On _master_:
+ - change properties in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file to new versions. (7.6 -> 7.7 etc.)
+ - add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
+
+### Create new Jenkins for maintenance branch
+
+#### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
 - In [docker-compose.yml](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/service/ci2/docker-compose.yml#L73-L95), add a new entry for the new _maintenance branch_ Jenkins.
   - Adjust the values for
     - container_name
@@ -696,7 +709,7 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
 - Add [healthcheck](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/consul/ci2/jenkins.json#L16-L26) for the new Jenkins to consul config
 - Deploy new healthcheck by updating the healthcheck file on the node where the new Jenkins is running. Restart Consul on node so new healthcheck is picked up.
 
-### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
+#### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
 - Add URL for _maintenance branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
 - Add URL for _maintenance branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
 - Wait for Infrastructure Jenkins to build Nginx-Datacenter image and redeploy it
