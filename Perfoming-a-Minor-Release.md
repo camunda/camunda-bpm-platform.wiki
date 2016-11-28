@@ -52,7 +52,7 @@ These tasks can be done within the two weeks before the release:
 
 # Phase 1
 
-### Adjust and migrate Getting Started guides
+## Adjust and migrate Getting Started guides
       
 Before updating the get started guides make sure the following
 settings are present in your `.gitconfig`:
@@ -113,7 +113,7 @@ $ ./tag.sh
 $ git push --tags --force origin master
 ```
 
-### Adjust and migrate Examples
+## Adjust and migrate Examples
 
 Test and adjust the existing Camunda BPM Examples for the new minor release. Do the following steps for this.
 
@@ -127,7 +127,7 @@ Test and adjust the existing Camunda BPM Examples for the new minor release. Do 
 
 Optional: Create a new branch for the minor release to push all the changes to the branch and merge it to master when the new minor release exists. This allow to have the examples runnable until the release is finished.
 
-### Write Update Guide
+## Write Update Guide
 
 Document the steps which are necessary to update from Camunda BPM 7.4.x to 7.5.0 for the different application server.
 
@@ -136,7 +136,7 @@ Document the steps which are necessary to update from Camunda BPM 7.4.x to 7.5.0
 * Describe the different steps for the current application server in an own file.
 
 
-### Test standalone webapps
+## Test standalone webapps
 
 You have to download the CE standalone webapps
 ([`camunda-webapp-SERVER-standalone-VERSION.war`](https://camunda.org/release/camunda-bpm/))
@@ -212,6 +212,17 @@ Wait for the following jobs to turn green before continuing with the next step:
 * 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
 * 7.6/MASTER-RELEASE-upload-artifacts-EE
 * 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
+
+## Test Release
+
+Let Michael test the release. If everything is satisfying with the release, send an email to camundabpm@camunda.com:
+
+```
+Hey,
+
+the release test passed, you can commit to master again :)
+
+```
 
 ## Stage new version of the docs
 
@@ -588,11 +599,11 @@ XX
 
 # Phase 3
 
-### Release Jira
+## Release Jira
 
 Talk to Robert or Daniel.
 
-### Release Maven Central
+## Release Maven Central
 
 We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
 
@@ -603,7 +614,7 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
 6. Done.
 
-### Release the Staged Docs
+## Release the Staged Docs
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (manual-7.4)`
@@ -624,22 +635,22 @@ If you are still documenting things that are relevant for 7.5, you need to
 Thanks
 ```
 
-### Adjust Google Custom Search Engine
+## Adjust Google Custom Search Engine
 
 Talk to Robert or Daniel
 https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
-### Release the Getting Started
+## Release the Getting Started
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (get-started)`
 
-### Release the Enterprise Download Page
+## Release the Enterprise Download Page
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (enterprise)`
 
-### Release the Community Download Page
+## Release the Community Download Page
 
 Send an email to Neville:
 
@@ -655,7 +666,7 @@ Thank you,
 XX
 ```
 
-### Release the Blog Post
+## Release the Blog Post
 
 1. Before you publish it ensure that the `camunda.org` [download page](https://camunda.org/download/) is up to date. Note: The title of the blogpost must be in the following format: Camunda 7.6.0 released.   
 2. Publish the blog post by merging the branch with the master:
@@ -665,12 +676,12 @@ git checkout master
 git merge 7.6.0-alpha3
 ```
 
-### Mailings and Twitter
+## Mailings and Twitter
 
 Talk to Daniel or Robert to Twitter the new release.
 Talk to Michael or Jakob to send the mailings.
 
-### Forum Announcement
+## Forum Announcement
 
 Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost (adapt elements in bold):
 
