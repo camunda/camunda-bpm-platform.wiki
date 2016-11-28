@@ -219,6 +219,7 @@ USE_LOCAL_CHECKOUT: false
 SKIP_DEPLOY_TO_MAVEN_CENTRAL: false
 SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false
 ```
+4. Release the new version on Maven central as described [here](#release-maven-central).
 
 Release the camunda cammons version 1.4.0 and update all cross reference in other projects.
 
