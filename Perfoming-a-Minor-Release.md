@@ -8,7 +8,7 @@ CL = Christian Lipphardt
 
 The release itself procedure has 4 phases:
 
-## [Phase 1: Setup Tasks](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-1)
+## [Phase 1: Setup Tasks](#phase-1)
 
 These tasks can be done within the two weeks before the release:
 
@@ -21,7 +21,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] Release all secondary Camunda projects (*)
 - [ ] Update the Entity Relationship Diagrams (*)
 
-## [Phase 2: Prepare the Release](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-2)
+## [Phase 2: Prepare the Release](#phase-2)
 
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
@@ -30,7 +30,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 
-## [Phase 3: Publish the Release](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-3)
+## [Phase 3: Publish the Release](phase-3)
 
 - [ ] [Release Jira](#release-jira) (DM, RG)
 - [ ] [Release Maven Central](#release-maven-central) (*)
@@ -43,7 +43,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Mailings and Twitter](#mailings-and-twitter) (*, MS)
 - [ ] Make a Forum Announcement (*)
 
-## [Phase 4: After the Release](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-4)
+## [Phase 4: After the Release](#phase-4)
 
 - [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (CL)
 - [ ] [Camunda CI tasks](#ci-tasks) (CL)
@@ -639,10 +639,49 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (get-started)`
 
+### Release the Community Download Page
+
+Send an email to Neville:
+
+```
+Hi Neville,
+
+we have now released the Community minor version.
+
+Could you please update the community download page accordingly?
+If you do not have time to do this today, no biggie let me know.
+
+Thank you,
+XX
+```
+
+### Release the Blog Post
+
+1. Before you publish it ensure that the `camunda.org` [download page](https://camunda.org/download/) is up to date. Note: The title of the blogpost must be in the following format: Camunda 7.6.0 released.   
+2. Publish the blog post by merging the branch with the master:
+
+```
+git checkout master
+git merge 7.6.0-alpha3
+```
+
 ### Mailings and Twitter
 
 Talk to Daniel or Robert to Twitter the new release.
 Talk to Michael or Jakob to send the mailings.
+
+### Forum Announcement
+
+Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost (adapt elements in bold):
+
+> Title: Camunda BPM **7.6.0** released   
+> Category: Announcements   
+> Text:   
+> Hi all,
+>   
+> Camunda BPM **7.6.0** has been released today.   
+> Read all about it on our blog: **https://blog.camunda.org/post/2016/11/camunda-bpm-760-released/**.
+
 
 -----
 
