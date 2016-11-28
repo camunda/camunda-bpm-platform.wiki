@@ -1,9 +1,10 @@
 # Release Procedure
 
-Steps marked with (*) are be performed by the "Release Manager".
-DM = Daniel Meyer
-MS = Michael Schöttes
-RG = Robert Gimbel 
+Steps marked with (*) are be performed by the "Release Manager".  
+DM = Daniel Meyer  
+MS = Michael Schöttes  
+RG = Robert Gimbel   
+CL = Christian Lipphardt
 
 The release itself procedure has 4 phases:
 
@@ -11,12 +12,12 @@ The release itself procedure has 4 phases:
 
 These tasks can be done within the two weeks before the release:
 
-- [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides)
-- [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples)
-- [ ] [Write Update Guide](#write-update-guide)
-- [ ] [Test standalone webapps](#test-standalone-webapps)
-- [ ] Create docs stage and release jobs for new branch
-- [ ] Stage a Blogpost
+- [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides) (*)
+- [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples) (*)
+- [ ] [Write Update Guide](#write-update-guide) (*)
+- [ ] [Test standalone webapps](#test-standalone-webapps) (*)
+- [ ] Create docs stage and release jobs for new branch (*)
+- [ ] Stage and write a Blogpost (*, DM)
 
 ## Phase 2: Prepare the Release
 
@@ -29,25 +30,30 @@ These tasks can be done within the two weeks before the release:
 
 ## Phase 3: Publish the Release
 
-- [ ] [Release Jira](#release-jira) (*)
+- [ ] [Release Jira](#release-jira) (DM, RG)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
-- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
+- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (MS)
 - [ ] [Release the Getting Started](#release-the-getting-started) (*)
-- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (*)
+- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM, RG)
 - [ ] Release the Community Download Page (*)
 - [ ] Release the Blog Post (*)
-- [ ] [Mailings and Twitter](#mailings-and-twitter) (*)
+- [ ] [Mailings and Twitter](#mailings-and-twitter) (*, MS)
 - [ ] Make a Forum Announcement (*)
 
 ## Phase 4: After the Release
 
-- [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes)
-- [ ] [Camunda CI tasks](#ci-tasks)
+- [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (CL)
+- [ ] [Camunda CI tasks](#ci-tasks) (CL)
 
 # Detailed Steps
 
 ### Adjust and migrate Getting Started guides
+
+<details>
+  <summary>*Details*  </summary>
+<p>       
+        
 Before updating the get started guides make sure the following
 settings are present in your `.gitconfig`:
 
@@ -106,6 +112,9 @@ $ git ll
 $ ./tag.sh
 $ git push --tags --force origin master
 ```
+
+</details>
+
 ### Adjust and migrate Examples
 
 Test and adjust the existing Camunda BPM Examples for the new minor release. Do the following steps for this.
@@ -723,3 +732,4 @@ To provide support for the new minor version, following steps have to be complet
 - Add URL for _maintenance branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
 - Add URL for _maintenance branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
 - Wait for Infrastructure Jenkins to build Nginx-Datacenter image and redeploy it
+
