@@ -23,6 +23,8 @@ These tasks can be done within the two weeks before the release:
 
 ## [Phase 2: Prepare the Release](#phase-2)
 
+These can be done a couple of days before the release:
+
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
 - [ ] [Test Release](#test-release) (MS)
