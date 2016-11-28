@@ -38,10 +38,10 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (MS)
 - [ ] [Release the Getting Started](#release-the-getting-started) (*)
 - [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM, RG)
-- [ ] Release the Community Download Page (*)
-- [ ] Release the Blog Post (*)
+- [ ] [Release the Community Download Page](#release-the-community-download-page) (*)
+- [ ] [Release the Blog Post](#release-the-blog-post) (*)
 - [ ] [Mailings and Twitter](#mailings-and-twitter) (*, MS)
-- [ ] Make a Forum Announcement (*)
+- [ ] [Make a Forum Announcement](#forum-announcement) (*)
 
 ## [Phase 4: After the Release](#phase-4)
 
