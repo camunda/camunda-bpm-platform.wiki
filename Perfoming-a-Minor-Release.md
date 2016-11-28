@@ -27,7 +27,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
 - [ ] Test Release (MS, MB)
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs) (*)
-- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
+- [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*, MS)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 
 ## [Phase 3: Publish the Release](phase-3)
@@ -35,9 +35,9 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Release Jira](#release-jira) (DM, RG)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
-- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (MS)
-- [ ] [Release the Getting Started](#release-the-getting-started) (*)
 - [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM, RG)
+- [ ] [Release the Getting Started](#release-the-getting-started) (*)
+- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
 - [ ] [Release the Community Download Page](#release-the-community-download-page) (*)
 - [ ] [Release the Blog Post](#release-the-blog-post) (*)
 - [ ] [Mailings and Twitter](#mailings-and-twitter) (*, MS)
@@ -629,15 +629,15 @@ Thanks
 Talk to Robert or Daniel
 https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
-### Release the Enterprise Download Page
-
-1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
-2. Start job `camunda-docs-release (enterprise)`
-
 ### Release the Getting Started
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
 2. Start job `camunda-docs-release (get-started)`
+
+### Release the Enterprise Download Page
+
+1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+2. Start job `camunda-docs-release (enterprise)`
 
 ### Release the Community Download Page
 
