@@ -21,7 +21,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] Release all secondary Camunda projects (*)
 - [ ] Update the Entity Relationship Diagrams (*)
 
-## Phase 2: Prepare the Release
+## [Phase 2: Prepare the Release](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-2)
 
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
@@ -30,7 +30,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 
-## Phase 3: Publish the Release
+## [Phase 3: Publish the Release](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-3)
 
 - [ ] [Release Jira](#release-jira) (DM, RG)
 - [ ] [Release Maven Central](#release-maven-central) (*)
@@ -43,7 +43,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Mailings and Twitter](#mailings-and-twitter) (*, MS)
 - [ ] Make a Forum Announcement (*)
 
-## Phase 4: After the Release
+## [Phase 4: After the Release](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-4)
 
 - [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (CL)
 - [ ] [Camunda CI tasks](#ci-tasks) (CL)
@@ -184,9 +184,7 @@ should be configure identical.
 
 -----
 
-
-
-# Detailed Steps
+# Phase 2
 
 ## Check Preconditions
 
@@ -586,6 +584,10 @@ Thanks!
 XX
 ```
 
+-----
+
+# Phase 3
+
 ### Release Jira
 
 Talk to Robert or Daniel.
@@ -641,6 +643,10 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 Talk to Daniel or Robert to Twitter the new release.
 Talk to Michael or Jakob to send the mailings.
+
+-----
+
+# Phase 4
 
 ## Camunda BPM Platform code changes
 
