@@ -186,7 +186,25 @@ After finishing the test compare the process engine configuration in
 of the process engine shipped with the distribution. In general the engines
 should be configure identical.
 
-## 
+## Stage the blog post
+
+### 1. Update the 'master' and create a branch 7.6.0 on the [blog repository](https://github.com/camunda/blog.camunda.org).
+
+```
+git checkout master
+git pull origin master
+git checkout -b 7.6.0
+```
+
+### 2. Create a file 'camunda-bpm-760-released.md' at /content/post/2016/11/ and push it to the repo.
+
+```
+git add /content/post/2016/11/camunda-bpm-760-released.md
+git commit
+git push origin 7.6.0
+```
+
+### 3. Ask Daniel write the blog post.
 
 -----
 
