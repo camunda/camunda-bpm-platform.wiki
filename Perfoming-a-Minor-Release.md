@@ -48,7 +48,9 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (CL)
 - [ ] [Camunda CI tasks](#ci-tasks) (CL)
 
-# Phase 1: 
+***
+
+## Phase 1: 
 
 ### Adjust and migrate Getting Started guides
       
