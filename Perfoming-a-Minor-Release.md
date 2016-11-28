@@ -49,11 +49,7 @@ These tasks can be done within the two weeks before the release:
 # Detailed Steps
 
 ### Adjust and migrate Getting Started guides
-
-<details>
-  <summary>*Details*  </summary>
-<p>       
-        
+      
 Before updating the get started guides make sure the following
 settings are present in your `.gitconfig`:
 
@@ -112,8 +108,6 @@ $ git ll
 $ ./tag.sh
 $ git push --tags --force origin master
 ```
-
-</details>
 
 ### Adjust and migrate Examples
 
