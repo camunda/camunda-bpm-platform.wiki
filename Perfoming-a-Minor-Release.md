@@ -18,6 +18,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Test standalone webapps](#test-standalone-webapps) (*)
 - [ ] Create docs stage and release jobs for new branch (*)
 - [ ] Stage and write a Blogpost (*, DM)
+- [ ] Release all secondary Camunda projects
 
 ## Phase 2: Prepare the Release
 
