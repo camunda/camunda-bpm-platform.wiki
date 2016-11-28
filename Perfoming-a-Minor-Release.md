@@ -664,8 +664,8 @@ If the minor release includes a new connect release, update the `connect.version
 Update the `camunda.version` property in:
 
 * camunda-bpm-platform:
-  * [qa/create old engine (here: all `version` properties)](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-db-rolling-update/create-old-engine/pom.xml)
-  * [rolling update util (here: all `version` properties)](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-db-rolling-update/rolling-update-util/pom.xml)
+  * [qa/test-db-rolling-update/create-old-engine](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-db-rolling-update/create-old-engine/pom.xml)
+  * [qa/test-db-rolling-update/rolling-update-util](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-db-rolling-update/rolling-update-util/pom.xml)
   * [qa/test-db-rolling-update/test-old-engine](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-db-rolling-update/test-old-engine/pom.xml)
   * [ qa/test-old-engine/](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-old-engine/pom.xml)
 
