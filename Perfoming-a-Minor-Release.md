@@ -8,7 +8,7 @@ CL = Christian Lipphardt
 
 The release itself procedure has 4 phases:
 
-## Phase 1: 
+## [Phase 1: Setup Tasks](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#phase-1)
 
 These tasks can be done within the two weeks before the release:
 
@@ -48,7 +48,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (CL)
 - [ ] [Camunda CI tasks](#ci-tasks) (CL)
 
-# Detailed Steps
+# Phase 1: 
 
 ### Adjust and migrate Getting Started guides
       
