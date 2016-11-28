@@ -229,6 +229,10 @@ When releasing a secondary project, other secondary projects might have cross re
 * connect
 * engine
 
+## Update the Entity Relationship Diagrams
+
+1. Go the [database upgrade scripts](https://github.com/camunda/camunda-bpm-platform/tree/master/engine/src/main/resources/org/camunda/bpm/engine/db/create) and check what change in the database structure.
+2. Update the ERD's accrodingly in the [documentation](https://docs.camunda.org/manual/7.5/user-guide/process-engine/database/#entity-relationship-diagrams).
 
 -----
 
