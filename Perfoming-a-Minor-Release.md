@@ -50,7 +50,9 @@ These tasks can be done within the two weeks before the release:
 
 ***
 
-## Phase 1: 
+# Details
+
+## Phase 1
 
 ### Adjust and migrate Getting Started guides
       
