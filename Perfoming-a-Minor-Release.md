@@ -16,7 +16,6 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples) (*)
 - [ ] [Write Update Guide](#write-update-guide) (*)
 - [ ] [Test standalone webapps](#test-standalone-webapps) (*)
-- [ ] Create docs stage and release jobs for new branch (*)
 - [ ] Stage and write a Blogpost (*, DM)
 - [ ] Release all secondary Camunda projects (*)
 - [ ] Update the Entity Relationship Diagrams (*)
@@ -34,9 +33,12 @@ These can be done a couple of days before the release:
 
 ## [Phase 3: Publish the Release](phase-3)
 
+This is done on the release day:
+
 - [ ] [Release Jira](#release-jira) (DM, RG)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
+- [ ] Adjust Redirects / URL rewrites (*)
 - [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM, RG)
 - [ ] [Release the Getting Started](#release-the-getting-started) (*)
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
@@ -183,6 +185,8 @@ After finishing the test compare the process engine configuration in
 `WEB-INF/applicationContext.xml` of the war file with the configuration
 of the process engine shipped with the distribution. In general the engines
 should be configure identical.
+
+## 
 
 -----
 
@@ -635,6 +639,16 @@ If you are still documenting things that are relevant for 7.5, you need to
 - cherry-pick to latest branch
 
 Thanks
+```
+
+## Push Redirects / URL rewrites adjustments
+
+1. Go the [camunda-docs-static](https://github.com/camunda/camunda-docs-static) repository, check that the branch `7.4-release` is available and [these steps][#adjust-redirects--url-rewrites] were performed.
+2. Merge the `7.4-release` branch into master:
+```
+git checkout master
+git merge 7.4-release
+git push origin master
 ```
 
 ## Adjust Google Custom Search Engine
