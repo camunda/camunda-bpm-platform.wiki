@@ -25,7 +25,7 @@ These tasks can be done within the two weeks before the release:
 
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
-- [ ] Test Release (MS, MB)
+- [ ] [Test Release](#test-release) (MS)
 - [ ] [Stage new version of the docs](#stage-new-version-of-the-docs) (*)
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*, MS)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
