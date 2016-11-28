@@ -16,7 +16,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples) (*)
 - [ ] [Write Update Guide](#write-update-guide) (*)
 - [ ] [Test standalone webapps](#test-standalone-webapps) (*)
-- [ ] [Stage a Blogpost][#stage-the-blog-post] (*)
+- [ ] [Stage a Blogpost](#stage-the-blog-post) (*)
 - [ ] Release all secondary Camunda projects (*)
 - [ ] Update the Entity Relationship Diagrams (*)
 
