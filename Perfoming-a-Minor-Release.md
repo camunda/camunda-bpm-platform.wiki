@@ -720,9 +720,9 @@ Send an email to Neville:
 ```
 Hi Neville,
 
-we have now released the Community minor version.
+we have now released the community minor version.
 
-Could you please update the community download page accordingly?
+Could you please release the community download page?
 If you do not have time to do this today, no biggie let me know.
 
 Thank you,
