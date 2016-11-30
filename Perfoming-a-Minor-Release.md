@@ -45,7 +45,8 @@ This is done on the release day:
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
 - [ ] [Release the Community Download Page](#release-the-community-download-page) (*)
 - [ ] [Release the Blog Post](#release-the-blog-post) (*)
-- [ ] [Mailings and Twitter](#mailings-and-twitter) (*, MS)
+- [ ] [Publish the release on Twitter](#publish-the-release-on-twitter) (*+DM)
+- [ ] [Send Mailings](#send-mailings) (MS)
 - [ ] [Make a Forum Announcement](#forum-announcement) (*)
 
 ## [Phase 4: After the Release](#phase-4)
