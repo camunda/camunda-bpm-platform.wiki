@@ -37,6 +37,7 @@ This is done on the release day:
 
 - [ ] [Release Jira](#release-jira) (DM, RG)
 - [ ] [Release Maven Central](#release-maven-central) (*)
+- [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
 - [ ] [Push Redirects / URL rewrites adjustments](#push-redirects--url-rewrites-adjustments) (*)
 - [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM, RG)
