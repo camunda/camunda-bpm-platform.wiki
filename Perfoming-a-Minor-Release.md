@@ -678,6 +678,15 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
 6. Done.
 
+## Release Javadocs
+
+1. The javadocs are staged automatically by the release build. Checkout if the javadocs are available at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.6 (you need to adapt the version in the link to the release version).
+2. Verify that the correct javadocs are present.
+3. After that, release the javadocs by triggering the following build (adapt version):
+
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.6)/
+
+
 ## Release the Staged Docs
 
 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
