@@ -701,7 +701,7 @@ Thanks
 
 ## Push Redirects / URL rewrites adjustments
 
-1. Go the [camunda-docs-static](https://github.com/camunda/camunda-docs-static) repository, check that the branch `7.4-release` is available and [these steps][#adjust-redirects--url-rewrites] were performed.
+1. Go the [camunda-docs-static](https://github.com/camunda/camunda-docs-static) repository, check that the branch `7.4-release` is available and [these steps](#adjust-redirects--url-rewrites) were performed.
 2. Merge the `7.4-release` branch into master:
 ```
 git checkout master
