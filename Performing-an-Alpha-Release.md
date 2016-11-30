@@ -407,7 +407,7 @@ we have published a new alpha release:
 * The version is 7.6.0-alpha3.
 * The link to the blogpost is https://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha3-released
 * The most noteworthy thing about this release is "Support for BPMN Conditional Events"
-* We propose to inculde the following image (XX Link) in the tweeet.
+* We propose to include the following image (XX Link) in the tweet.
 
 Best,
 XX
