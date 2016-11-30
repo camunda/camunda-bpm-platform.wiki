@@ -757,9 +757,29 @@ git checkout master
 git merge 7.6.0-alpha3
 ```
 
-## Mailings and Twitter
+## Publish the release on Twitter
 
-Talk to Daniel or Robert to Twitter the new release.
+Let Darya know that a new release is available by sending her the following email (Please **CC Daniel**):
+
+```
+Hi Darya,
+
+we have published a new alpha release:
+
+* The version is 7.6.0.
+* The link to the blogpost is https://blog.camunda.org/post/2016/11/camunda-bpm-760-released
+* The most noteworthy thing about this release is "Support for BPMN Conditional Events"
+* We propose to include the following image (XX Link) in the tweet.
+
+Best,
+XX
+```
+(Also See: https://app.camunda.com/confluence/display/MAR/Internal+Social+Media+Posting+Process)
+
+If you get an out of office reply, tweet yourself by logging into the Camunda BPM Twitter account.
+
+## Send mailings
+
 Talk to Michael or Jakob to send the mailings.
 
 ## Forum Announcement
