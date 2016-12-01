@@ -684,18 +684,80 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 
 1. The javadocs are staged automatically by the release build. Checkout if the javadocs are available at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.6 (you need to adapt the version in the link to the release version).
 2. Verify that the correct javadocs are present.
-3. After that, release the javadocs by triggering the following build (adapt version):
-
-https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.6)/
+3. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.5-SNAPSHOT)` (adapt versions).
 
 
 ## Release the Staged Docs
 
-1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
-2. Start job `camunda-docs-release (manual-7.4)`
-3. Start all other `camunda-docs-release (manual-x)` jobs
-4. Start job `camunda-docs-release (javadoc-camunda-bpm-platform-7.4)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.5-SNAPSHOT)`
-5. Send an email to `camundabpm@camunda.com`
+#### 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+#### 2. Start job `camunda-docs-release (manual-7.4)`
+#### 3. Start all other `camunda-docs-release (manual-7.X)` jobs
+#### 4. Start the `camunda-docs-release (manual-develop)` job
+#### 5. As part of an alpha release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
+##### 5.1 Tag the docs
+```
+git checkout master
+git pull
+git tag -a 7.6.0 # the comment should be '7.6.0'
+git push origin 7.6.0
+```
+
+##### 5.2 Release the tag as latest
+
+Set the branch `latest` to the tag
+
+```
+git checkout latest
+git reset --hard 7.6.0
+```
+
+Edit the config file on the branch
+
+```diff
+--- a/config.yaml
++++ b/config.yaml
+@@ -1,5 +1,5 @@
+ ---
+-baseurl: "/manual/develop/"
++baseurl: "/manual/latest/"
+ languageCode: "en-us"
+ title: "Camunda BPM documentation"
+ theme: "camunda"
+@@ -20,7 +20,7 @@ params:
+       url: "/enterprise"
+   section:
+     id: "manual"
+-    version: "develop"
++    version: "latest"
+     versionAlias: "7.6"
+     versions:
+       - "latest"
+```
+
+##### 5.3 Run `hugo` and check result
+
+##### 5.4 Commit changes
+```
+git commit -a -m "chore(release): release master as latest"
+```
+
+##### 5.5 Force push to latest
+```
+git push -f origin latest
+```
+
+##### 5.6 Release Stage
+
+* The content will be published to http://stage.docs.camunda.org/manual/latest/
+
+* Make sure, that [this](https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
+
+* Once the release is staged there, release it by triggering the following build:
+[camunda docs release](https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/)   
+
+* Now the new content is available in http://docs.camunda.org/manual/latest/
+
+#### 6. Send an email to `camundabpm@camunda.com`
 
 ```
 Hi all,
