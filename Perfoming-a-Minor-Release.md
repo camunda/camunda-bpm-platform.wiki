@@ -946,21 +946,21 @@ See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32
 
 - Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.6.
 - On _maintenance_ branch:
- - change the value of the property ```maintenance``` to ```true``` in file [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/src/main/resources/jobdsl.config).
- - remove all jobs not related to maintenance, that includes everything from:
-   - jobs/master
-   - jobs/hq
-   - jobs/infrastructure
-   - jobs/release/ -> everything except [test_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/test_release.dsl) and [maintenance_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/maintenance_release.dsl)
- - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/job-dsl-generator/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class. _HINT:_ This must only be done when there are new branches created for the different projects like Spin, Connect, Commons.
+  - change the value of the property ```maintenance``` to ```true``` in file [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/src/main/resources/jobdsl.config).
+  - remove all jobs not related to maintenance, that includes everything from:
+    - jobs/master
+    - jobs/hq
+    - jobs/infrastructure
+    - jobs/release/ -> everything except [test_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/test_release.dsl) and [maintenance_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/maintenance_release.dsl)
+  - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/job-dsl-generator/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class. _HINT:_ This must only be done when there are new branches created for the different projects like Spin, Connect, Commons.
 
 #### Update master branch
 
 - On _master_:
- - Increase versions in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file.
-   - current=current+1
-   - previous=previous+1
- - add the new maintenance version to [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy) if not already present.
+  - Increase versions in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file.
+    - current=current+1
+    - previous=previous+1
+  - add the new maintenance version to [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy) if not already present.
 
 ### Create new Jenkins for maintenance branch
 
