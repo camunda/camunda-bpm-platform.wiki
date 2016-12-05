@@ -944,7 +944,7 @@ To provide support for the new minor version, following steps have to be complet
 
 - On _master_:
  - change properties in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file to new versions. (7.6 -> 7.7 etc.)
- - add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda-bpm-javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/docs/camunda-bpm-javadocs.dsl)
+ - add entry to ```nightlyBuilds``` map for maintenance version in [jobs/docs/camunda_bpm_javadocs.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/jobs/master/docs/camunda_bpm_javadocs.dsl)
 
 ### Create new Jenkins for maintenance branch
 
