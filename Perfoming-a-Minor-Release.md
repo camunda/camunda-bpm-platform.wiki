@@ -836,6 +836,15 @@ Update the `camunda.version` property in:
   * [ qa/test-old-engine/](https://github.com/camunda/camunda-bpm-platform/blob/master/qa/test-old-engine/pom.xml)
 
 
+Update test fixture:
+  * add ``qa/test-db-instance-migration/test-fixture-XX/pom.xml`` and replace ``XX`` with new version
+  * add the new module to [qa/test-db-instance-migration/pom.xml](https://github.com/camunda/camunda-bpm-platform/blob/cb86cadd332cd97b486c9c8efe7420110000764c/qa/test-db-instance-migration/pom.xml):
+```diff
+     <module>test-fixture-76</module>
++    <module>test-fixture-77</module>
+     <module>test-migration</module>
+```
+
 ### Create upgrade scripts
 
 In the [sql-scripts][sql-scripts] module of the [camunda/camunda-bpm-platform][camunda-bpm-platform], create an empty upgrade script for each supported database following the naming pattern ```${database}_engine_${previousVersion}_to_${currentVersion}```.
