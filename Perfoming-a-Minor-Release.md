@@ -938,7 +938,7 @@ To provide support for the new minor version, following steps have to be complet
 - Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.6.
 - On _maintenance_ branch:
  - change the value of the property ```maintenance``` to ```true``` in file [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/src/main/resources/jobdsl.config).
- - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
+ - Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/job-dsl-generator/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class accordingly to the branches used by the different projects
 
 #### Update master branch
 
