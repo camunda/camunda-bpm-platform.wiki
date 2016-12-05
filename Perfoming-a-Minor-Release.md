@@ -934,6 +934,12 @@ To provide support for the new minor version, following steps have to be complet
 
 ### [Job DSL Generator](https://github.com/camunda-ci/job-dsl-generator)
 
+- Create the necessary maintenance configurations for the Job DSL Generator. This includes:
+  - supported databases
+  - supported servers
+
+See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32106d6ba4bd425e8413e12195be860a63a) for 7.6 for example.
+
 ### [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
 
 #### Create maintenance branch
@@ -954,7 +960,7 @@ To provide support for the new minor version, following steps have to be complet
  - Increase versions in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file.
    - current=current+1
    - previous=previous+1
- - add the new minor version to [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy)
+ - add the new maintenance version to [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy) if not already present.
 
 ### Create new Jenkins for maintenance branch
 
