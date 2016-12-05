@@ -346,74 +346,18 @@ Clone the camunda-ci/jenkins-job-dsl-seed-jobs repository and go into it.
 
 Now you need to create new jobs for staging and releasing the new docs branch.
 
-Edit the files as follows
-
-```diff
-diff --git a/jobs/master/docs/camunda_bpm_javadocs.dsl b/jobs/master/docs/camunda_bpm_javadocs.dsl
-index 01718b2..70eedd4 100644
---- a/jobs/master/docs/camunda_bpm_javadocs.dsl
-+++ b/jobs/master/docs/camunda_bpm_javadocs.dsl
-@@ -14,6 +14,10 @@ def nightlyBuilds = [
-     "BRANCH_OR_TAG": Repository.MASTER_BRANCH
-   ],
-   [
-+    "VERSION": "7.4-SNAPSHOT",
-+    "BRANCH_OR_TAG": "7.4"
-+  ],
-+  [
-     "VERSION": "7.3-SNAPSHOT",
-     "BRANCH_OR_TAG": "7.3"
-   ],
-diff --git a/jobs/master/docs/camunda_docs_manual_stage.dsl b/jobs/master/docs/camunda_docs_manual_stage.dsl
-index 532d856..f516472 100644
---- a/jobs/master/docs/camunda_docs_manual_stage.dsl
-+++ b/jobs/master/docs/camunda_docs_manual_stage.dsl
-@@ -29,6 +29,11 @@ branches = [
-     prefix: 'site/out/',
-     target: '7.3'
-   ],
-+  '7.4': [
-+    requiresDocpad: false,
-+    prefix: 'public/',
-+    target: '7.4'
-+  ],
-   'latest': [
-     requiresDocpad: false,
-     prefix: 'public/',
-diff --git a/jobs/master/docs/camunda_docs_release.dsl b/jobs/master/docs/camunda_docs_release.dsl
-index 9ea9fa8..6e99a4e 100644
---- a/jobs/master/docs/camunda_docs_release.dsl
-+++ b/jobs/master/docs/camunda_docs_release.dsl
-@@ -7,6 +7,7 @@ folders = [
-   // manual
-   "manual/develop",
-   "manual/latest",
-+  "manual/7.4",
-   "manual/7.3",
-   "manual/7.2",
-   "manual/7.1",
-@@ -20,7 +21,8 @@ folders = [
-   "javadoc/camunda-bpm-platform/7.2",
-   "javadoc/camunda-bpm-platform/7.3",
-   "javadoc/camunda-bpm-platform/7.4",
--  "javadoc/camunda-bpm-platform/7.4-SNAPSHOT",
-+  "javadoc/camunda-bpm-platform/7.5",
-+  "javadoc/camunda-bpm-platform/7.5-SNAPSHOT",
- ]
-
- folders.each { folder ->
-```
+This is easily be done by adding the new maintenance version to the [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy) file.
 
 Commit and push the changes
 
 ```sh
-git commit -a -m "chore(release): create 7.4 docs jobs"
+git commit -a -m "chore(release): create 7.6 docs jobs"
 git push origin master
 ```
 
 After drinking 1 espresso, the new jobs should now appear on https://app.camunda.com/jenkins/view/camunda%20docs/
 
-Trigger `camunda-docs-manual-stage (7.4, 7.4)` and check the result at http://stage.docs.camunda.org/manual/7.4/
+Trigger `camunda-docs-manual-stage (7.6, 7.6)` and check the result at http://stage.docs.camunda.org/manual/7.6/
 
 ### Release new version as latest
 
