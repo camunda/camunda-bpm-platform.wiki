@@ -9,7 +9,7 @@ The release procedure has 2 phases:
 - [ ] [Update the Enterprise Download Page](#update-enterprose-download-page)
 - [ ] [Test the Release Build](#patch-release-test)
 - [ ] [Unblock the Branch](#send-testing-done-notification)
-- [ ] [Release Javadocs](#release-javadocs)
+- [ ] [Release Javadocs](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#release-javadocs)
 
 ## Phase 2: Publish the Release
 
