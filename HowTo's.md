@@ -171,27 +171,44 @@ mvn -v
 
 # HowTo setup WildFly with MariaDB
 
-
-Copy from bpm platform qa wildfly folder the mariadb modules.	
-`cp -r camunda-bpm-platform/qa/wildfly-runtime/src/main/common/modules/org/mariadb/  ~/WildFly10/server/wildfly-10.0.0.Final/modules/org/`
-
-Adjust the copied module xml. Add the current jdbc mariadb version.
+Create new module folder structure and add a module.xml
 ```
-cd server/wildfly-10.0.0.Final/modules/org/mariadb/jdbc/mariadb-java-client/main/
-vim module.xml 
+$ mkdir -p server/wildfly-10.1.0.Final/modules/org/mariadb/jdbc/mariadb-java-client/main/
+$ vim server/wildfly-10.1.0.Final/modules/org/mariadb/jdbc/mariadb-java-client/main/module.xml
+```
+
+The module xml should contain the following:
+```xml
+<module xmlns="urn:jboss:module:1.1" name="org.mariadb.jdbc.mariadb-java-client">
+  <resources>
+    <resource-root path="mariadb-java-client-@version.mariadb@.jar"/>
+  </resources>
+
+  <dependencies>
+    <module name="javax.api"/>
+    <module name="javax.transaction.api" />
+  </dependencies>
+</module>
 ```
 
 Copy the jdbc driver into the folder in which the `module.xml` lies.
 Maybe the jdbc driver is already in the `.m2` folder.
 ```
-cp ~/.m2/repository/org/mariadb/jdbc/mariadb-java-client/1.1.8/mariadb-java-client-1.1.8.jar ./
+$ cp ~/.m2/repository/org/mariadb/jdbc/mariadb-java-client/1.1.8/mariadb-java-client-1.1.8.jar server/wildfly-10.1.0.Final/modules/org/mariadb/jdbc/mariadb-java-client/main/
 ```
 
-Adjust the `standalone.xml`, add the driver tag and adjust the datasource.
-For the datasource contains the url, username and password which is needed.
+Adjust the copied module xml. Add the current jdbc mariadb version.
 ```
-vim standalone/configuration/standalone.xml
+$ vim server/wildfly-10.1.0.Final/modules/org/mariadb/jdbc/mariadb-java-client/main/module.xml
 ```
+
+
+Adjust the `standalone.xml`, add the driver tag and adjust the data source.
+The data source should contain the url, username and password which is needed.
+```
+$ vim server/wildfly-10.1.0.Final/standalone/configuration/standalone.xml 
+```
+
 ```
    <datasources>
      <datasource jndi-name="java:jboss/datasources/ExampleDS" pool-name="ExampleDS" enabled="true" use-java-context="true">
