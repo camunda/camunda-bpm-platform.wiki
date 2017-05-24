@@ -628,7 +628,7 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 
 1. The javadocs are staged automatically by the release build. Checkout if the javadocs are available at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.6 (you need to adapt the version in the link to the release version).
 2. Verify that the correct javadocs are present.
-3. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.5-SNAPSHOT)` (adapt versions).
+3. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.7-SNAPSHOT)` (adapt versions).
 
 
 ## Release the Staged Docs
