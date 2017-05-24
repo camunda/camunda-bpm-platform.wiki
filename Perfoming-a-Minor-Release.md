@@ -388,7 +388,7 @@ Next, adjust the configuration for the latest version
      id: "manual"
 -    version: "7.4"
 +    version: "latest"
-+    versionAlias: "7.4"
++    versionAlias: "7.5"
      versions:
        - "latest"
        - "7.4"
