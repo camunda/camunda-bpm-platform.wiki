@@ -907,6 +907,7 @@ See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32
     - jobs/release/ -> everything except [test_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/test_release.dsl) and [maintenance_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/maintenance_release.dsl)
   - **Optional**: Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/job-dsl-generator/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class.  
 **HINT:** This must only be done when there are new branches created for the different projects like Spin, Connect, Commons.
+**HINT:** Don't forget to copy the commit hash from job-dsl-generator to the jenkins-job-dsl-seed-jobs build.gradle.
 
 #### Update master branch
 
