@@ -870,8 +870,8 @@ When the new version is 7.x, a new instance migration project that performs upgr
 [cmmn-model-pom]: https://github.com/camunda/camunda-cmmn-model/blob/master/pom.xml
 [dmn-model-pom]: https://github.com/camunda/camunda-dmn-model/blob/master/pom.xml
 [xml-model-pom]: https://github.com/camunda/camunda-xml-model/blob/master/pom.xml
-[spin-pom]: https://github.com/camunda/camunda-connect/blob/master/pom.xml
-[connect-pom]: https://github.com/camunda/camunda-spin/blob/master/pom.xml
+[spin-pom]: https://github.com/camunda/camunda-spin/blob/master/pom.xml
+[connect-pom]: https://github.com/camunda/camunda-connect/blob/master/pom.xml
 
 ### Example commit for above code changes
 
