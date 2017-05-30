@@ -51,7 +51,7 @@ This is done on the release day:
 
 ## [Phase 4: After the Release](#phase-4)
 
-- [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (CL)
+- [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (*)
 - [ ] [Camunda CI tasks](#ci-tasks) (CL)
 
 ***
@@ -637,7 +637,7 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 #### 2. Start job `camunda-docs-release (manual-7.4)`
 #### 3. Start all other `camunda-docs-release (manual-7.X)` jobs
 #### 4. Start the `camunda-docs-release (manual-develop)` job
-#### 5. As part of an alpha release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
+#### 5. As part of an minor release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
 ##### 5.1 Tag the docs
 ```
 git checkout master
@@ -761,7 +761,7 @@ XX
 
 ```
 git checkout master
-git merge 7.6.0-alpha3
+git merge 7.6.0
 ```
 
 ## Publish the release on Twitter
@@ -771,7 +771,7 @@ Let Darya know that a new release is available by sending her the following emai
 ```
 Hi Darya,
 
-we have published a new alpha release:
+we have published a new minor release:
 
 * The version is 7.6.0.
 * The link to the blogpost is https://blog.camunda.org/post/2016/11/camunda-bpm-760-released
