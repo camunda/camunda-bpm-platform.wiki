@@ -260,6 +260,8 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 # Update the Community Download Page
 
+Sources are here: https://github.com/camunda/camunda.org-new
+
 #### 1. Change the download hyperlinks in the download page (`download/index.php`):
 ```diff
 --- a/download/index.php
