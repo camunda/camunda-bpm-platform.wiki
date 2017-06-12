@@ -260,27 +260,6 @@ https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(
 
 # Update the Community Download Page
 
-Send Email to Neville & **CC Daniel**:
-
-```
-Hi Neville,
-
-we have staged a new Community Alpha release.
-
-* The version is 7.6.0-alpha3.
-* The link to the blogpost will be https://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha3-released
-
-Could you please update the community download page accordingly?
-If you do not have time to do this today, no biggie let me know.
-
-Thank you,
-XX
-```
-
----
-
-## If Neville is not available
-
 #### 1. Change the download hyperlinks in the download page (`download/index.php`):
 ```diff
 --- a/download/index.php
