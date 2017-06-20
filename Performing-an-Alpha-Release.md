@@ -46,8 +46,8 @@ https://ci.camunda.com/jenkins/release/view/Release-Master/
 Click on the "Run" icon. Make sure to set the configuration to something like:
 
 ```
-DEVELOPMENT_VERSION: 7.6.0-SNAPSHOT
-RELEASE_VERSION:     7.6.0-alpha3
+DEVELOPMENT_VERSION: 7.7.0-SNAPSHOT
+RELEASE_VERSION:     7.7.0-alpha1
 PUSH_REMOTE:         true
 RELEASE_TYPE:        ALPHA
 OVERRIDE_TAG:        false
