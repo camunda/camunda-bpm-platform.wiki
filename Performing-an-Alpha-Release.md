@@ -429,6 +429,6 @@ If you want you can also create an appointment for 4 pm to drink a beer.
 
 Should be choosen by round-robin of the candidate list:
 
-Tom
-Yana
-Svetlana
+* Tom
+* Yana
+* Svetlana
