@@ -91,13 +91,13 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
     
     *For Example:*  
 
-    >org.camunda.bpm.model:camunda-cmmn-model:7.6.0-alpha3  
-    >org.camunda.bpm:camunda-bom:7.6.0-alpha3  
-    >org.camunda.bpm.model:camunda-bpmn-model:7.6.0-alpha3  
-    >org.camunda.bpm.model:camunda-dmn-model:7.6.0-alpha3  
-    >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.6.0-alpha3  
-    >org.camunda.bpm.model:camunda-xml-model:7.6.0-alpha3  
-    >org.camunda.bpm.webapp:camunda-webapp:7.6.0-alpha3
+    >org.camunda.bpm.model:camunda-cmmn-model:7.7.0-alpha1  
+    >org.camunda.bpm:camunda-bom:7.7.0-alpha1  
+    >org.camunda.bpm.model:camunda-bpmn-model:7.7.0-alpha1  
+    >org.camunda.bpm.model:camunda-dmn-model:7.7.0-alpha1  
+    >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.7.0-alpha1  
+    >org.camunda.bpm.model:camunda-xml-model:7.7.0-alpha1  
+    >org.camunda.bpm.webapp:camunda-webapp:7.7.0-alpha1
 
 5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
 6. Done.
@@ -114,8 +114,8 @@ As part of an alpha release, the current `master` content needs to be released a
 ```
 git checkout master
 git pull
-git tag -a 7.6.0-alpha3 # the comment should be '7.6.0-alpha3'
-git push origin 7.6.0-alpha3
+git tag -a 7.7.0-alpha1 # the comment should be '7.7.0-alpha1'
+git push origin 7.7.0-alpha1
 ```
 
 #### 2. Release the tag as latest
@@ -124,7 +124,7 @@ Set the branch `latest` to the tag
 
 ```
 git checkout latest
-git reset --hard 7.6.0-alpha3
+git reset --hard 7.7.0-alpha1
 ```
 
 Edit the config file on the branch
@@ -210,7 +210,7 @@ Commit and push
 
 ```bash
 git add -A
-git commit -m "release 7.6.0-alpha1"
+git commit -m "release 7.7.0-alpha1"
 git push origin master
 ```
 
@@ -222,7 +222,7 @@ Verify that the correct javadocs are present.
 
 After that, release the javadocs by triggering the following build:
 
-https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.6)/
+https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.7)/
 
 # Release Jira
 
@@ -248,7 +248,7 @@ All releases are handled as HUGO page variables in the document header. Add the 
 Commit the changes and build the enterprise page:
 
 ```
-git commit -m "chore(download): add 7.6.0-alpha3 to download page"
+git commit -m "chore(download): add 7.7.0-alpha1 to download page"
 
 git push origin master
 ```
@@ -270,8 +270,8 @@ Sources are here: https://github.com/camunda/camunda.org-new
  
  <div class="page-section">
    <div class="container">
--    <h2 id="latest">Latest: 7.6.0-alpha2</h2>
-+    <h2 id="latest">Latest: 7.6.0-alpha3</h2>
+-    <h2 id="latest">Latest: 7.7.0-alpha1</h2>
++    <h2 id="latest">Latest: 7.7.0-alpha2</h2>
  
      <p>
 -      Current alpha version, released on July 06, 2016 - <a target="_blank" href="http://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha2-released/">Release Notes</a>
@@ -283,10 +283,10 @@ Sources are here: https://github.com/camunda/camunda.org-new
                This distribution includes Camunda BPM as part of <strong>Apache Tomcat 8</strong>
              </p>
              <div class="text-center">
--              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+              <a href="//camunda.org/release/camunda-bpm/tomcat/7.6/camunda-bpm-tomcat-7.6.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
+-              <a href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-bpm-tomcat-7.7.0-alpha1.zip" class="download-bpm btn btn-default btn-lg">zip</a>
+-              <a href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-bpm-tomcat-7.7.0-alpha1.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
++              <a href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-bpm-tomcat-7.7.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
++              <a href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-bpm-tomcat-7.7.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
              </div>
            </div>
  
@@ -294,10 +294,10 @@ Sources are here: https://github.com/camunda/camunda.org-new
                This distribution includes Camunda BPM as part of <strong>JBoss AS 7</strong>
              </p>
              <div class="text-center">
--              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+              <a href="//camunda.org/release/camunda-bpm/jboss/7.6/camunda-bpm-jboss-7.6.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
+-              <a href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-bpm-jboss-7.7.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
+-              <a href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-bpm-jboss-7.7.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
++              <a href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-bpm-jboss-7.7.0-alpha1.zip" class="download-bpm btn btn-default btn-lg">zip</a>
++              <a href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-bpm-jboss-7.7.0-alpha1.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
              </div>
            </div>
  
@@ -305,17 +305,17 @@ Sources are here: https://github.com/camunda/camunda.org-new
                This distribution includes Camunda BPM as part of <strong>WildFly 10</strong>
              </p>
              <div class="text-center">
--              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha3.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.6/camunda-bpm-wildfly10-7.6.0-alpha3.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
+-              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.7/camunda-bpm-wildfly10-7.7.0-alpha2.zip" class="download-bpm btn btn-default btn-lg">zip</a>
+-              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.7/camunda-bpm-wildfly10-7.7.0-alpha2.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
++              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.7/camunda-bpm-wildfly10-7.7.0-alpha1.zip" class="download-bpm btn btn-default btn-lg">zip</a>
++              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.7/camunda-bpm-wildfly10-7.7.0-alpha1.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
              </div>
            </div>
 ```
 
 #### 2. Push it on `master`
 ```
-git commit -am ":beer:(download) release version 7.6.0-alpha3"
+git commit -am ":beer:(download) release version 7.7.0-alpha1"
 git push origin master
 ```
 #### 3. Cherry-pick on `live`
@@ -327,20 +327,20 @@ git push origin live
 
 # Write a Blogpost
 
-#### 1. Update the 'master' and create a branch 7.6.0-alpha3 on the [blog repository](https://github.com/camunda/blog.camunda.org).
+#### 1. Update the 'master' and create a branch 7.7.0-alpha1 on the [blog repository](https://github.com/camunda/blog.camunda.org).
 
 ```
 git checkout master
 git pull origin master
-git checkout -b 7.6.0-alpha3
+git checkout -b 7.7.0-alpha1
 ```
 
 #### 2. Create a file 'camunda-bpm-760-alpha3-released.md' at /content/post/2016/08/ and push it to the repo.
 
 ```
-git add /content/post/2016/08/camunda-bpm-760-alpha3-released.md
+git add /content/post/2017/06/camunda-bpm-770-alpha1-released.md
 git commit
-git push origin 7.6.0-alpha3
+git push origin 7.7.0-alpha1
 ```
 
 #### 3. Ask everyone that created important features for that release to add to the blog post.
@@ -361,13 +361,13 @@ s c01a668 commit 3
 
 #### 5. Before you publish it ensure that the camunda.org download page is up to date.   
 
-Note: The title of the blogpost must be in the following format: Camunda 7.6.0-Alpha3 released.   
+Note: The title of the blogpost must be in the following format: Camunda 7.7.0-Alpha1 released.   
 
 #### 6. Publish the blog post by merging the branch with the master:
 
 ```
 git checkout master
-git merge 7.6.0-alpha3
+git merge 7.7.0-alpha1
 ```
 
 ### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
@@ -385,7 +385,7 @@ Hi Darya,
 
 we have published a new alpha release:
 
-* The version is 7.6.0-alpha3.
+* The version is 7.7.0-alpha1.
 * The link to the blogpost is https://blog.camunda.org/post/2016/07/camunda-bpm-760-alpha3-released
 * The most noteworthy thing about this release is "Support for BPMN Conditional Events"
 * We propose to include the following image (XX Link) in the tweet.
@@ -402,13 +402,13 @@ If you get an out of office reply, tweet yourself by logging into the Camunda BP
 
 Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost (adapt elements in bold):
 
-> Title: Camunda BPM **7.6.0-alpha3** released   
+> Title: Camunda BPM **7.7.0-alpha1** released   
 > Category: Announcements   
 > Text:   
 > Hi all,
 >   
-> Camunda BPM **7.6.0-alpha3** has been released today.   
-> Read all about it on our blog: **https://blog.camunda.org/post/2016/08/camunda-bpm-760-alpha3-released/**.
+> Camunda BPM **7.7.0-alpha1** has been released today.   
+> Read all about it on our blog: **https://blog.camunda.org/post/2017/06/camunda-bpm-770-alpha1-released/**.
 
 # Celebrate the Release
 
