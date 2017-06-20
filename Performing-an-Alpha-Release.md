@@ -60,10 +60,10 @@ Click Build.
 Wait for the following jobs to turn green before continuing with the next step (check e.g. [here](https://ci.camunda.com/jenkins/release/view/Release-Master/builds)):
 
 
-* 7.6/MASTER-RELEASE-upload-artifacts
-* 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
-* 7.6/MASTER-RELEASE-upload-artifacts-EE
-* 7.6/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
+* 7.7/MASTER-RELEASE-upload-artifacts
+* 7.7/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
+* 7.7/MASTER-RELEASE-upload-artifacts-EE
+* 7.7/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
 
 Please also check that there are no issues at the jenkins 'Release' build(see [here](https://hq2.camunda.com/broken.html)).
 
