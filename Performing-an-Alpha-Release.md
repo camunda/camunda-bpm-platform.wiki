@@ -424,3 +424,11 @@ The product team shows to everyone what is inside the release.
 
 If you want you can also create an appointment for 4 pm to drink a beer.
 **Heaps Up**! Before you treat your colleagues to a beer check the level of the fridge (at least two hours beforehand)!!!
+
+# Choose the next Release Manager
+
+Should be choosen by round-robin of the candidate list:
+
+Tom
+Yana
+Svetlana
