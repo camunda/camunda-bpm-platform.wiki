@@ -23,7 +23,7 @@ Steps marked with (*) are be performed by the "Release Manager".
 DM = Daniel Meyer   
 MS = Michael Schöttes   
 RG = Robert Gimbel   
-TL = Thorben Lindhauer
+TL = Thorben Lindhauer   
 MB = Matthijs Burke
 
 # Check Preconditions
