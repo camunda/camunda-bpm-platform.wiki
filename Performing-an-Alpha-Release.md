@@ -226,9 +226,36 @@ After that, release the javadocs by triggering the following build:
 
 https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.7)/
 
-# Release Jira
+# Release JIRA
+The goal for releasing the JIRA is to add the version you would like to release to issues which have already been closed as well as bug report issues which won't be included in the release because their status is **not closed**. To achieve this, please make sure that the alpha version you would like to release [already exists](https://app.camunda.com/jira/browse/CAM/?selectedTab=com.atlassian.jira.jira-projects-plugin:versions-panel). If not, ask Michael or Matthijs to create this alpha version in JIRA.
 
-Make sure Robert releases the Jira. If Robert is not available, coordinate with Michael and/or Daniel.
+To add the release version to the respective "fixVersion" field of all issues which have already been closed, go to the [issues page](https://app.camunda.com/jira/issues) and make sure that the advanced search is enabled. 
+
+Put the following query in the search box:
+
+```
+project = CAM AND fixVersion = 7.8.0 AND status = Closed
+```
+Make sure that you have set the right minor version within the query.
+
+1. Click on "Tools -> all .. issue(s)". 
+2. Select all issues and click on "Next".
+3. Select "Edit Issues" and click on "Next". 
+4. Select "Change Fix Version/s" and make sure that "Add to existing" is selected in the dropdown.
+5. Select the version you would like to release. 
+6. Click on "Next". 
+7. Click on "Confirm". 
+8. After the completion of the bulk operation, click on "Acknowledge".
+
+To add the release version to the respective "affectedVersion" field of all the issues which won't be included in the release, use the following query in the search box:
+
+```
+project = CAM AND fixVersion = 7.8.0 AND type = "Bug Report" AND status != closed
+```
+
+The further steps are the same as already mentioned.
+
+If you have any questions feel free to approach Robert. If Robert is not available, you can ask Michael and/or Daniel.
 
 # Update the Enterprise Download Page
 
@@ -328,6 +355,8 @@ git push origin live
 ```
 
 # Write a Blogpost
+
+For the blogpost you will need the link to the release notes in JIRA. To generate it, go to [this page](https://app.camunda.com/jira/secure/ReleaseNote.jspa), select the version you would like to release, set the format to "html" and click on "Create".
 
 #### 1. Update the 'master' and create a branch 7.7.0-alpha1 on the [blog repository](https://github.com/camunda/blog.camunda.org).
 
