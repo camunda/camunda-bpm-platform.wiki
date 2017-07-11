@@ -83,7 +83,37 @@ Please also check that there are no issues at the jenkins 'Release' build (see [
 
 # Test Release
 
-Test the release. If you are satisfied with the release, send an email to camundabpm@camunda.com:
+For each application server one developer should perform a test. Download the release artifacts from http://stage.docs.camunda.org/enterprise/download/
+
+### Standard Regression Test
+1. Download the release artifact from the enterprise download page
+2. Combine the platform with a database of choice.
+3. Start the platform  
+3.1 Check the server log that no exceptions occur  
+4. Open Admin  
+4.1 Check if the dashboard and main menu contain the sections 'Users', 'Groups', 'Tenants', 'Authorizations', 'System'  
+4.2 Add a license key to the platform  
+5. Open Tasklist  
+5.1 Start a new invoice process  
+5.2 Walk through the invoice process step by step  
+6. Open Cockpit  
+6.1 Use the dashboard search plugin to find all finished invoice instances (There should be at least one)  
+6.2 Go to the runtime instance view of the invoice showcase
+6.2 Switch to the history view
+6.3 Migrate all instances from the invoice process version 1 to version 2  
+6.4 Use the dashboard search plugin to find all instances started after a certain date  
+6.5 Cancel these instances by using the batch operations  
+6.6 Select a process instance and go to the process instance view  
+6.7 Perform a process instance modification  
+6.8 Add a variable to the process instance  
+
+### Release Specific Test
+According to the implemented feature topics choose some of the new feature to to test them manually. 
+If you don't know wich fixes are worth the effort use the following rule of thumb: 
+* Prefer UI features as the test coverage is usually lower compared to backend features. Use different browser for the test.
+* Prefer features related to customer support issues as our customers expect that these features are working correctly.
+
+If you are satisfied with the release, send an email to camundabpm@camunda.com:
 
 ```
 Hey,
