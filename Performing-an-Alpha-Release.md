@@ -7,12 +7,12 @@ Steps:
 - [ ] [Make calendar appointments](#make-calendar-appointments) (*)
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
+- [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
 - [ ] [Test Release](#test-release) (MS,MB)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release Jira](#release-jira) (RG,*)
-- [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
@@ -80,6 +80,34 @@ Wait for the following jobs to turn green before continuing with the next step (
 * 7.8/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
 
 Please also check that there are no issues at the jenkins 'Release' build (see [here](https://hq2.camunda.com/broken.html)).
+
+# Update the Enterprise Download Page
+
+Add the latest release to the following page [`camunda-docs-static/enterprise/content/download.md`](https://github.com/camunda/camunda-docs-static/blob/master/enterprise/content/download.md).
+
+All releases are handled as HUGO page variables in the document header. Add the release in the following format:
+
+```
+  branches:
+  - branch: "7.8"
+    releases:
+    - number: "7.8.0-alpha2"
+      note: "https://blog.camunda.org/post/2017/07/camunda-bpm-780-alpha2-released/"
+      date: "2017.07.31"
+```
+
+# Release the Enterprise Page
+
+Commit the changes and build the enterprise page:
+
+```
+git commit -m "chore(download): add 7.8.0-alpha2 to download page"
+
+git push origin master
+```
+
+Review your commit on http://stage.docs.camunda.org/enterprise/download/
+
 
 # Test Release
 
@@ -299,34 +327,9 @@ The further steps are the same as already mentioned.
 
 If you have any questions feel free to approach Robert. If Robert is not available, you can ask Michael and/or Daniel.
 
-# Update the Enterprise Download Page
+# Publish the Enterprise Page
 
-Add the latest release to the following page [`camunda-docs-static/enterprise/content/download.md`](https://github.com/camunda/camunda-docs-static/blob/master/enterprise/content/download.md).
-
-All releases are handled as HUGO page variables in the document header. Add the release in the following format:
-
-```
-  branches:
-  - branch: "7.8"
-    releases:
-    - number: "7.8.0-alpha2"
-      note: "https://blog.camunda.org/post/2017/07/camunda-bpm-780-alpha2-released/"
-      date: "2017.07.31"
-```
-
-## Release the Enterprise Page
-
-Commit the changes and build the enterprise page:
-
-```
-git commit -m "chore(download): add 7.8.0-alpha2 to download page"
-
-git push origin master
-```
-
-Review your commit on http://stage.docs.camunda.org/enterprise/download/
-
-Once it is staged there, release it by triggering the following build:
+Release the Enterprise documentation by triggering the following build:
 https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(enterprise)/
 
 # Update the Community Download Page
