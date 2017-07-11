@@ -14,6 +14,7 @@ Steps:
 - [ ] [Release Jira](#release-jira) (RG,*)
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
+- [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
 - [ ] [Twitter](#twitter) (*)
@@ -26,6 +27,7 @@ MS = Michael Schöttes
 RG = Robert Gimbel   
 TL = Thorben Lindhauer   
 MB = Matthijs Burke
+SM = Sebastian Menski
 
 # Make calendar appointments
 ## **Code Freeze camunda BPM 7.8.0-alpha2**
@@ -363,6 +365,10 @@ git checkout -b live origin/live
 git cherry-pick master
 git push origin live
 ```
+
+# Release Docker
+
+Please ask Sebastian Menski to release the docker image.
 
 # Write a Blogpost
 
