@@ -6,16 +6,16 @@ The release procedure has 2 phases:
 
 - [ ] [Close the Branch](#close-the-branch)
 - [ ] [Trigger the release build](#trigger-the-release-build)
-- [ ] [Update the Enterprise Download Page](#update-enterprise-download-page)
-- [ ] [Test the Release Build](#patch-release-test)
+- [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
+- [ ] [Test the Release Build](#test-the-release-build)
 - [ ] [Unblock the Branch](#unblock-the-branch)
 - [ ] [Release Javadocs](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#release-javadocs)
 
 ## Phase 2: Publish the Release
 
 - [ ] [Release the Patch Version in JIRA](#release-version-in-jira)
-- [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page)
-- [ ] [Inform EE Customer (Mailchimp)](#inform-enterprise-customer)
+- [ ] [Publish the Enterprise Page](#publish-the-enterprise-page)
+- [ ] [Inform EE Customer (Mailchimp)](#inform-ee-customers)
 - [ ] [Close JIRA Tickets in Backlog](#close-jira-tickets-in-backlog)
 
 ## Close the Branch
@@ -124,13 +124,20 @@ the release test passed, you can commit the 7.7 branch again :)
 
 ```
 
+## Release the Patch Version in JIRA
+
+Select the released version in JIRA ```Projects/camunda bpmn/versions``` click Release and enter the release date.
+
+On this page you will find the link to the JIRA release notes.
+
+
 ## Publish the Enterprise Page
 
 Once the release test has been done, release the enterprise docs by triggering the following build:
 https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(enterprise)/
 
 
-## Inform EE Customer (Mailchimp)
+## Inform EE Customers
 
 Find a detailed instruction in confluence: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
 
@@ -149,3 +156,7 @@ we have published a new patch release:
 Best,
 XX
 ```
+
+## Close JIRA Tickets in Backlog
+
+This is a task for the first level support.
