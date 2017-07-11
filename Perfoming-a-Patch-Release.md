@@ -13,7 +13,7 @@ The release procedure has 2 phases:
 
 ## Phase 2: Publish the Release
 
-- [ ] [Release the Patch Version in JIRA](#release-version-in-jira)
+- [ ] [Release the Patch Version in JIRA](#release-the-patch-version-in-jira)
 - [ ] [Publish the Enterprise Page](#publish-the-enterprise-page)
 - [ ] [Inform EE Customer (Mailchimp)](#inform-ee-customers)
 - [ ] [Close JIRA Tickets in Backlog](#close-jira-tickets-in-backlog)
