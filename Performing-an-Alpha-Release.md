@@ -304,7 +304,7 @@ To add the release version to the respective "fixVersion" field of all issues wh
 Put the following query in the search box:
 
 ```
-project = CAM AND fixVersion = 7.8.0 AND status = Closed
+project = CAM AND fixVersion = 7.8.0 AND fixVersion != 7.8.0-alpha2 AND status = Closed
 ```
 Make sure that you have set the right minor version within the query.
 
