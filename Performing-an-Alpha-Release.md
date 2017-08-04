@@ -12,7 +12,7 @@ Steps:
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
-- [ ] [Release Jira](#release-jira) (RG,*)
+- [ ] [Release Jira](#release-jira)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
@@ -24,7 +24,6 @@ Steps:
 Steps marked with (*) are be performed by the "Release Manager".    
 DM = Daniel Meyer   
 MS = Michael Schöttes   
-RG = Robert Gimbel   
 TL = Thorben Lindhauer   
 MB = Matthijs Burke
 SM = Sebastian Menski
@@ -325,7 +324,7 @@ project = CAM AND fixVersion = 7.8.0 AND type = "Bug Report" AND status != close
 
 The further steps are the same as already mentioned.
 
-If you have any questions feel free to approach Robert. If Robert is not available, you can ask Michael and/or Daniel.
+If you have any questions feel free to approach Roman. If Roman is not available, you can ask Michael and/or Daniel.
 
 # Publish the Enterprise Page
 
