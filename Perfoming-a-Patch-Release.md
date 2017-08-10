@@ -4,6 +4,7 @@ The release procedure has 2 phases:
 
 ## Phase 1: Prepare the Release
 
+- [ ] [Check Preconditions](#check-preconditions)
 - [ ] [Close the Branch](#close-the-branch)
 - [ ] [Trigger the release build](#trigger-the-release-build)
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page)
@@ -17,6 +18,11 @@ The release procedure has 2 phases:
 - [ ] [Publish the Enterprise Page](#publish-the-enterprise-page)
 - [ ] [Inform EE Customer (Mailchimp)](#inform-ee-customers)
 - [ ] [Close JIRA Tickets in Backlog](#close-jira-tickets-in-backlog)
+
+## Check Preconditions
+
+- There are no code problems ([check ci](https://cambpm.ci.camunda.cloud/view/all/job/7.7/view/Broken/) - replace the version in path with the appropriate one)
+- There are no code tickets in review or test
 
 ## Close the Branch
 
