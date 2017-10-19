@@ -355,7 +355,7 @@ git commit -a -m "chore(release): create 7.6 docs jobs"
 git push origin master
 ```
 
-After drinking 1 espresso, the new jobs should now appear on https://app.camunda.com/jenkins/view/camunda%20docs/
+After drinking 1 espresso, the new jobs should now appear on https://cambpm.ci.camunda.cloud/job/camunda-docs/
 
 Trigger `camunda-docs-manual-stage (7.6, 7.6)` and check the result at http://stage.docs.camunda.org/manual/7.6/
 
@@ -628,12 +628,12 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 
 1. The javadocs are staged automatically by the release build. Checkout if the javadocs are available at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.6 (you need to adapt the version in the link to the release version).
 2. Verify that the correct javadocs are present.
-3. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.7-SNAPSHOT)` (adapt versions).
+3. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/job/camunda-docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.7-SNAPSHOT)` (adapt versions).
 
 
 ## Release the Staged Docs
 
-#### 1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+#### 1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/job/camunda-docs/)
 #### 2. Start job `camunda-docs-release (manual-7.4)`
 #### 3. Start all other `camunda-docs-release (manual-7.X)` jobs
 #### 4. Start the `camunda-docs-release (manual-develop)` job
@@ -694,10 +694,10 @@ git push -f origin latest
 
 * The content will be published to http://stage.docs.camunda.org/manual/latest/
 
-* Make sure, that [this](https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
+* Make sure, that [this](https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
 
 * Once the release is staged there, release it by triggering the following build:
-[camunda docs release](https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/)   
+[camunda docs release](https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-release%20(manual-latest)/)   
 
 * Now the new content is available in http://docs.camunda.org/manual/latest/
 
@@ -733,12 +733,12 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Getting Started
 
-1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/job/camunda-docs/)
 2. Start job `camunda-docs-release (get-started)`
 
 ## Release the Enterprise Download Page
 
-1. Go to [Jenkins Camunda Docs Jobs](https://app.camunda.com/jenkins/view/camunda%20docs/)
+1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/job/camunda-docs/)
 2. Start job `camunda-docs-release (enterprise)`
 
 ## Release the Community Download Page

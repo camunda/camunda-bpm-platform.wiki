@@ -140,7 +140,7 @@ On this page you will find the link to the JIRA release notes.
 ## Publish the Enterprise Page
 
 Once the release test has been done, release the enterprise docs by triggering the following build:
-https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(enterprise)/
+https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-release%20(enterprise)/
 
 
 ## Inform EE Customers
