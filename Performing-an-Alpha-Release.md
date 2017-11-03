@@ -105,7 +105,9 @@ git commit -m "chore(download): add 7.8.0-alpha2 to download page"
 git push origin master
 ```
 
-Review your commit on http://stage.docs.camunda.org/enterprise/download/
+> Review your commit on http://stage.docs.camunda.org/enterprise/download/
+
+> Make sure that the link to the release notes works as expected.
 
 
 # Test Release
