@@ -883,7 +883,6 @@ To provide support for the new minor version, following steps have to be complet
 
 - [ ] Adjust [Job DSL Generator](#jobdslgenerator)
 - [ ] Adjust [JobDSL](#jobdsl) for Jenkins
-- [ ] [Create new Jenkins for maintenance branch](#create-new-jenkins-for-maintenance-branch)
 
 ### [Job DSL Generator](https://github.com/camunda-ci/job-dsl-generator)
 
@@ -916,18 +915,6 @@ See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32
     - current=current+1
     - previous=previous+1
   - add the new maintenance version to [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy) if not already present.
-
-### Create new Jenkins for maintenance branch
-
-#### [Camunda CI Bootstrap](https://github.com/camunda-ci/camunda-ci-bootstrap)
-- In [docker-compose.yml](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/service/ci2/docker-compose.yml#L73-L95), add a new entry for the new _maintenance branch_ Jenkins.
-  - Adjust the values for
-    - container_name
-    - BRANCH
-    - volume directory
-    - ports
-- Add [healthcheck](https://github.com/camunda-ci/camunda-ci-bootstrap/blob/master/datacenter/consul/ci2/jenkins.json#L16-L26) for the new Jenkins to consul config
-- Deploy new healthcheck by updating the healthcheck file on the node where the new Jenkins is running. Restart Consul on node so new healthcheck is picked up.
 
 #### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
 - Add URL for _maintenance branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
