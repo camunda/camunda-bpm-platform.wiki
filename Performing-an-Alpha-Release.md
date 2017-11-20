@@ -8,7 +8,7 @@ Steps:
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
-- [ ] [Test Release](#test-release) (MS,MB)
+- [ ] [Test Release](#test-release) (MS, *)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
@@ -25,7 +25,6 @@ Steps marked with (*) are be performed by the "Release Manager".
 DM = Daniel Meyer   
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
-MB = Matthijs Burke
 SM = Sebastian Menski
 
 # Make calendar appointments
