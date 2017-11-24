@@ -13,7 +13,7 @@ Example: last release 1.3.1, new release 1.4.0
     * Check 'Release' checkbox
     * Adjust RELEASE_VERSION to new release 1.4.0.
     * Adjust DEVELOPMENT_VERSION to next release version 1.5.0-SNAPSHOT
-    * Leave the other field as they are and click on 'Build' button.
+    * Leave the other fields as they are and click on 'Build' button.
 
 <img src="https://raw.githubusercontent.com/wiki/camunda/camunda-bpm-platform/img/releases/spin-minor-release.PNG" align="left" >
 
@@ -45,7 +45,7 @@ Example: last release 1.4.0, new release 1.4.1
     * Check 'Release' checkbox
     * Adjust RELEASE_VERSION to new release 1.4.1.
     * Adjust DEVELOPMENT_VERSION to next release version 1.4.2-SNAPSHOT
-    * Leave the other field as they are and click on 'Build' button.
+    * Leave the other fields as they are and click on 'Build' button.
 
 3. After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/commit/fb8a23f020dd1ab50635018e7af7523a4c15d955) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/1.4/pom.xml) to 1.4.0
 4.  Adjust camunda-bpm-platform [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) file with the new spin [1.4.1 version](https://github.com/camunda/camunda-bpm-platform/commit/282a79ec000216e22af07fb86442340ad7b891e2)
