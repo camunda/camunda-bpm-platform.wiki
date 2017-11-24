@@ -210,20 +210,8 @@ git push origin 7.6.0
 
 ## Release all secondary Camunda projects
 
-1. Check the [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml#L34-L43), if there there are secondary projects with an alpha version.
-2. If that's the case we need to release them. Let's, for example, assume that camunda commons has the version `1.3-alpha5`. 
-3. Go to the [camunda commons release job](https://ci.camunda.com/jenkins/master/view/All/job/camunda-commons-DISTRO-RELEASE/release/) and run it with following settings:
-```
-RELEASE_VERSION: 1.4.0
-DEVELOPMENT_VERSION: 1.5.0-SNAPSHOT
-PUSH_CHANGES: true
-USE_LOCAL_CHECKOUT: false
-SKIP_DEPLOY_TO_MAVEN_CENTRAL: false
-SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false
-```
-4. Release the new version on Maven central as described [here](#release-maven-central).
-
-Release the camunda cammons version 1.4.0 and update all cross reference in other projects.
+1. Check the [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml#L34-L43), if there there are secondary projects with an alpha/snapshot version.
+2. If that's the case we need to release them. Follow this [procedure](https://github.com/camunda/camunda-bpm-platform/wiki/Release-secondary-projects)
 
 **Hint:**
 When releasing a secondary project, other secondary projects might have cross references to it and you should update the accordingly. E.g., for camunda-commons you need to update the `pom.xml` files of the following projects as well:
