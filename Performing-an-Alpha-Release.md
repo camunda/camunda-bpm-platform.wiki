@@ -238,10 +238,10 @@ git push -f origin latest
 
 * The content will be published to http://stage.docs.camunda.org/manual/latest/
 
-* Make sure, that [this](https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
+* Make sure, that [this](https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
 
 * Once the release is staged there, release it by triggering the following build:
-[camunda docs release](https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-release%20(manual-latest)/)   
+[camunda docs release](https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(manual-latest)/)   
 
 * Now the new content is available in http://docs.camunda.org/manual/latest/
 
@@ -294,7 +294,7 @@ Verify that the correct javadocs are present.
 
 After that, release the javadocs by triggering the following build:
 
-https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.8)/
+https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.8)/
 
 # Release JIRA
 The goal for releasing the JIRA is to add the version you would like to release to issues which have already been closed as well as bug report issues which won't be included in the release because its status is **not closed**. To achieve this, please make sure that the alpha version you would like to release [already exists](https://app.camunda.com/jira/browse/CAM/?selectedTab=com.atlassian.jira.jira-projects-plugin:versions-panel). If not, ask Michael or Matthijs to create this alpha version in JIRA.
@@ -330,7 +330,7 @@ If you have any questions feel free to approach Roman. If Roman is not available
 # Publish the Enterprise Page
 
 Release the Enterprise documentation by triggering the following build:
-https://cambpm.ci.camunda.cloud/job/camunda-docs/job/camunda-docs-release%20(enterprise)/
+https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
 
 # Update the Community Download Page
 
