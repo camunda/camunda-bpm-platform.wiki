@@ -31,7 +31,7 @@ These steps can be done a couple of days before the release:
 - [ ] [Stage Enterprise Download Page](#stage-enterprise-download-page) (*, MS)
 - [ ] [Stage Community Download Page](#stage-community-download-page) (*)
 
-## [Phase 3: Publish the Release](phase-3)
+## [Phase 3: Publish the Release](#phase-3)
 
 This is done on the release day:
 
