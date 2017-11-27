@@ -7,7 +7,7 @@ The following example is for camunda-spin project. However the process is valid 
 
 Example: last release 1.3.1, new release 1.4.0
 
-1. Trigger the build of the Jenkins job for the [master](https://cambpm.ci.camunda.cloud/view/all/job/camunda-bpm-github-org/job/camunda-spin/job/master/)
+1. Trigger the build of the Jenkins job for the [master](https://cambpm.ci.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-spin/job/master/)
 
     * Click on 'Build with Parameters'
     * Check 'Release' checkbox
@@ -39,8 +39,8 @@ Hint: It takes about two hours til the artifacts are searchable on Maven Central
 
 Example: last release 1.4.0, new release 1.4.1
 
-1. Create [1.4 branch](https://github.com/camunda/camunda-spin/tree/1.4) on spin project. This will automatically create a new Jenkins job - [1.4](https://cambpm.ci.camunda.cloud/view/all/job/camunda-bpm-github-org/job/camunda-spin/job/1.4/)
-2. Trigger the build of the Jenkins job for the [1.4](https://cambpm.ci.camunda.cloud/view/all/job/camunda-bpm-github-org/job/camunda-spin/job/1.4/)
+1. Create [1.4 branch](https://github.com/camunda/camunda-spin/tree/1.4) on spin project. This will automatically create a new Jenkins job - [1.4](https://cambpm.ci.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-spin/job/1.4/)
+2. Trigger the build of the Jenkins job for the [1.4](https://cambpm.ci.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-spin/job/1.4/)
     * Click on 'Build with Parameters'
     * Check 'Release' checkbox
     * Adjust RELEASE_VERSION to new release 1.4.1.
