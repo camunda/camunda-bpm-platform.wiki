@@ -1,11 +1,11 @@
 # Release Procedure
 
 Steps marked with (*) are be performed by the "Release Manager".  
-SD = Svetlana Dorokhova
-DM = Daniel Meyer
-RS = Roman Smirnov
-MS = Michael Schöttes
-CL = Christian Lipphardt
+SD = Svetlana Dorokhova     
+DM = Daniel Meyer     
+RS = Roman Smirnov      
+MS = Michael Schöttes      
+CL = Christian Lipphardt      
 
 The release itself procedure has 4 phases:
 
