@@ -852,7 +852,7 @@ git merge 7.6.0
 
 ## Publish the release on Twitter
 
-Let Darya know that a new release is available by sending her the following email (Please **CC Daniel**):
+Let Darya know that a new release is available by sending her the following email (Please **CC Daniel, Roman**):
 
 ```
 Hi Darya,
