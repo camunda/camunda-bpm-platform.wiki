@@ -243,6 +243,7 @@ Hey,
 
 please stop pushing to master since we are going to build the 7.x release.
 ```
+*Keep in mind that staged artifacts are kept up to 6 days, arrange the build no more than 6 days before the official release.
 
 ## Trigger the Release Build
 
@@ -565,7 +566,154 @@ Commit and push to master:
 git commit -a -m "chore(release): add 7.4.0 to download page"
 git push origin master
 ```
-### Stage Community Download Page
+
+-----
+
+# Phase 3
+
+## Release Jira
+
+Talk to Svetlana or Roman.
+
+## Release Maven Central
+
+We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
+
+1. Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
+2. On the left side, click on the 'Staging Repositories' link.
+3. After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
+4. Mark each repository you want to release.
+    
+    *For Example:*  
+
+    >org.camunda.bpm:camunda-bom:7.6.0  
+    >org.camunda.bpm.webapp:camunda-webapp:7.6.0  
+    >org.camunda.bpm.model:camunda-bpmn-model:7.6.0  
+    >org.camunda.bpm.model:camunda-dmn-model:7.6.0  
+    >org.camunda.bpm.model:camunda-cmmn-model:7.6.0  
+    >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.6.0  
+    >org.camunda.bpm.model:camunda-xml-model:7.6.0
+
+5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
+6. Done.
+
+## Release Javadocs
+
+1. The javadocs are staged automatically by the release build. Checkout if the javadocs are available at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.6 (you need to adapt the version in the link to the release version).
+2. Verify that the correct javadocs are present.
+3. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.7-SNAPSHOT)` (adapt versions).
+
+
+## Release the Staged Docs
+
+#### 1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
+#### 2. Start job `camunda-docs-release (manual-7.4)`
+#### 3. Start all other `camunda-docs-release (manual-7.X)` jobs
+#### 4. As part of an minor release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
+##### 4.1 Tag the docs
+```
+git checkout master
+git pull
+git tag -a 7.6.0 # the comment should be '7.6.0'
+git push origin 7.6.0
+```
+
+##### 4.2 Release the tag as latest
+
+Set the branch `latest` to the tag
+
+```
+git checkout latest
+git reset --hard 7.6.0
+```
+
+Edit the config file on the branch
+
+```diff
+--- a/config.yaml
++++ b/config.yaml
+@@ -1,5 +1,5 @@
+ ---
+-baseurl: "/manual/develop/"
++baseurl: "/manual/latest/"
+ languageCode: "en-us"
+ title: "Camunda BPM documentation"
+ theme: "camunda"
+@@ -20,7 +20,7 @@ params:
+       url: "/enterprise"
+   section:
+     id: "manual"
+-    version: "develop"
++    version: "latest"
+     versionAlias: "7.6"
+     versions:
+       - "latest"
+```
+
+##### 4.3 Run `hugo` and check result
+
+##### 4.4 Commit changes
+```
+git commit -a -m "chore(release): release master as latest"
+```
+
+##### 4.5 Force push to latest
+```
+git push -f origin latest
+```
+
+##### 4.6 Release Stage
+
+* The content will be published to http://stage.docs.camunda.org/manual/latest/
+
+* Make sure, that [this](https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
+
+* Once the release is staged there, release it by triggering the following build:
+[camunda docs release](https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(manual-latest)/)   
+
+* Now the new content is available in http://docs.camunda.org/manual/latest/
+
+#### 5. Send an email to `camundabpm@camunda.com`
+
+```
+Hi all,
+
+I have now released the current version of the docs as 7.5 and latest. Master has been bumped to 7.6.
+If you are still documenting things that are relevant for 7.5, you need to
+
+- commit to master
+- cherry-pick to 7.5 branch
+- cherry-pick to latest branch
+
+Thanks
+```
+
+## Push Redirects / URL rewrites adjustments
+
+1. Go the [camunda-docs-static](https://github.com/camunda/camunda-docs-static) repository, check that the branch `7.4-release` is available and [these steps](#adjust-redirects--url-rewrites) were performed.
+2. Merge the `7.4-release` branch into master:
+```
+git checkout master
+git merge 7.4-release
+git push origin master
+```
+
+## Adjust Google Custom Search Engine
+
+Talk to Roman
+https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
+
+## Release the Getting Started
+
+1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
+2. Start job `camunda-docs-release (get-started)`
+
+## Release the Enterprise Download Page
+
+1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
+2. Start job `camunda-docs-release (enterprise)`
+
+## Release the Community Download Page
 
 Sources are here: https://github.com/camunda/camunda.org-new
 
@@ -684,162 +832,14 @@ git push origin master
 
 #### 3. Check the result at http://stage.camunda.org/
 
------
-
-# Phase 3
-
-## Release Jira
-
-Talk to Svetlana or Roman.
-
-## Release Maven Central
-
-We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
-
-1. Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
-2. On the left side, click on the 'Staging Repositories' link.
-3. After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
-4. Mark each repository you want to release.
-    
-    *For Example:*  
-
-    >org.camunda.bpm:camunda-bom:7.6.0  
-    >org.camunda.bpm.webapp:camunda-webapp:7.6.0  
-    >org.camunda.bpm.model:camunda-bpmn-model:7.6.0  
-    >org.camunda.bpm.model:camunda-dmn-model:7.6.0  
-    >org.camunda.bpm.model:camunda-cmmn-model:7.6.0  
-    >org.camunda.bpm.dmn:camunda-engine-dmn-bom:7.6.0  
-    >org.camunda.bpm.model:camunda-xml-model:7.6.0
-
-5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
-6. Done.
-
-## Release Javadocs
-
-1. The javadocs are staged automatically by the release build. Checkout if the javadocs are available at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.6 (you need to adapt the version in the link to the release version).
-2. Verify that the correct javadocs are present.
-3. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/). After that, release the javadocs by triggering the the job `camunda-docs-release (javadoc-camunda-bpm-platform-7.6)` and `camunda-docs-release (javadoc-camunda-bpm-platform-7.7-SNAPSHOT)` (adapt versions).
-
-
-## Release the Staged Docs
-
-#### 1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
-#### 2. Start job `camunda-docs-release (manual-7.4)`
-#### 3. Start all other `camunda-docs-release (manual-7.X)` jobs
-#### 4. Start the `camunda-docs-release (manual-develop)` job
-#### 5. As part of an minor release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
-##### 5.1 Tag the docs
-```
-git checkout master
-git pull
-git tag -a 7.6.0 # the comment should be '7.6.0'
-git push origin 7.6.0
-```
-
-##### 5.2 Release the tag as latest
-
-Set the branch `latest` to the tag
-
-```
-git checkout latest
-git reset --hard 7.6.0
-```
-
-Edit the config file on the branch
-
-```diff
---- a/config.yaml
-+++ b/config.yaml
-@@ -1,5 +1,5 @@
- ---
--baseurl: "/manual/develop/"
-+baseurl: "/manual/latest/"
- languageCode: "en-us"
- title: "Camunda BPM documentation"
- theme: "camunda"
-@@ -20,7 +20,7 @@ params:
-       url: "/enterprise"
-   section:
-     id: "manual"
--    version: "develop"
-+    version: "latest"
-     versionAlias: "7.6"
-     versions:
-       - "latest"
-```
-
-##### 5.3 Run `hugo` and check result
-
-##### 5.4 Commit changes
-```
-git commit -a -m "chore(release): release master as latest"
-```
-
-##### 5.5 Force push to latest
-```
-git push -f origin latest
-```
-
-##### 5.6 Release Stage
-
-* The content will be published to http://stage.docs.camunda.org/manual/latest/
-
-* Make sure, that [this](https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-manual-stage%20(latest,%20latest)/) build has already been triggered and successfully passed through.  
-
-* Once the release is staged there, release it by triggering the following build:
-[camunda docs release](https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(manual-latest)/)   
-
-* Now the new content is available in http://docs.camunda.org/manual/latest/
-
-#### 6. Send an email to `camundabpm@camunda.com`
-
-```
-Hi all,
-
-I have now released the current version of the docs as 7.5 and latest. Master has been bumped to 7.6.
-If you are still documenting things that are relevant for 7.5, you need to
-
-- commit to master
-- cherry-pick to 7.5 branch
-- cherry-pick to latest branch
-
-Thanks
-```
-
-## Push Redirects / URL rewrites adjustments
-
-1. Go the [camunda-docs-static](https://github.com/camunda/camunda-docs-static) repository, check that the branch `7.4-release` is available and [these steps](#adjust-redirects--url-rewrites) were performed.
-2. Merge the `7.4-release` branch into master:
-```
-git checkout master
-git merge 7.4-release
-git push origin master
-```
-
-## Adjust Google Custom Search Engine
-
-Talk to Roman
-https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
-
-## Release the Getting Started
-
-1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
-2. Start job `camunda-docs-release (get-started)`
-
-## Release the Enterprise Download Page
-
-1. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
-2. Start job `camunda-docs-release (enterprise)`
-
-## Release the Community Download Page
-
-Cherry-pick your stuff from master to live
+#### 4. Cherry-pick your stuff from master to live
 
 ```
 git checkout -b live origin/live
 git cherry-pick master
 git push origin live
 ```
+Check the result at http://camunda.org/
 
 ## Release the Blog Post
 
