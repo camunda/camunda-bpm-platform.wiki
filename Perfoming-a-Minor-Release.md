@@ -20,6 +20,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Stage a Blogpost](#stage-the-blog-post) (*)
 - [ ] [Release all secondary Camunda projects](#release-all-secondary-camunda-projects) (*)
 - [ ] [Update the Entity Relationship Diagrams](#update-the-entity-relationship-diagrams) (*)
+- [ ] Schedule the Spring Boot Starter release - [Release guide](https://github.com/camunda/camunda-bpm-spring-boot-starter/wiki/Minor-release)
 
 ## [Phase 2: Prepare the Release](#phase-2)
 
