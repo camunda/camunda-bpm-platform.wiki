@@ -1,9 +1,10 @@
 # Release Procedure
 
 Steps marked with (*) are be performed by the "Release Manager".  
-DM = Daniel Meyer  
-MS = Michael Schöttes  
-RG = Robert Gimbel   
+SD = Svetlana Dorokhova
+DM = Daniel Meyer
+RS = Roman Smirnov
+MS = Michael Schöttes
 CL = Christian Lipphardt
 
 The release itself procedure has 4 phases:
@@ -35,12 +36,12 @@ These steps can be done a couple of days before the release:
 
 This is done on the release day:
 
-- [ ] [Release Jira](#release-jira) (DM, RG)
+- [ ] [Release Jira](#release-jira) (SD, RS)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
 - [ ] [Push Redirects / URL rewrites adjustments](#push-redirects--url-rewrites-adjustments) (*)
-- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM, RG)
+- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (RS)
 - [ ] [Release the Getting Started](#release-the-getting-started) (*)
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
 - [ ] [Release the Community Download Page](#release-the-community-download-page) (*)
@@ -206,7 +207,7 @@ git commit
 git push origin 7.6.0
 ```
 
-#### 3. Ask Daniel write the blog post.
+#### 3. Ask Roman write the blog post.
 
 ## Release all secondary Camunda projects
 
@@ -688,7 +689,7 @@ git push origin master
 
 ## Release Jira
 
-Talk to Robert or Daniel.
+Talk to Svetlana or Roman.
 
 ## Release Maven Central
 
@@ -816,7 +817,7 @@ git push origin master
 
 ## Adjust Google Custom Search Engine
 
-Talk to Robert or Daniel
+Talk to Roman
 https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Getting Started
