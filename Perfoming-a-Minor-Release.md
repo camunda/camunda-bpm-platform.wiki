@@ -715,6 +715,10 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Community Download Page
 
+> TODO: this section needs to be updated to new process. 
+
+> Also, this page needs to be updated: https://docs.camunda.org/manual/7.8/installation/standalone-webapplication/#download
+
 Sources are here: https://github.com/camunda/camunda.org-new
 
 #### 1. Change the download hyperlinks in the download page (download/index.php) and home page (index.php):
