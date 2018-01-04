@@ -38,6 +38,7 @@ These steps can be done a couple of days before the release:
 This is done on the release day:
 
 - [ ] [Release Jira](#release-jira) (SD, RS)
+- [ ] [Add new Version to Delivery Manager](#add-new-version-to-delivery-manager) (MS)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
@@ -574,6 +575,10 @@ git push origin master
 ## Release Jira
 
 Talk to Svetlana or Roman.
+
+## Add new Version to Delivery Manager
+
+Select the **Versions** tab on the [Delivery Manager](https://delivery-manager.camunda.com/delivery-manager/) dashboard. Add the latest version to the list of versions.
 
 ## Release Maven Central
 
