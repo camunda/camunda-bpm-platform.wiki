@@ -13,7 +13,7 @@ Steps:
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release Jira](#release-jira)
-- [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
+- [ ] [Update the Download Page](#update-the-download-page) (*)
 - [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
@@ -40,7 +40,7 @@ SM = Sebastian Menski
 # Check Preconditions
 
 - There are no Snapshot dependencies to secondary projects like Spin or Connect ([Release procedure](https://github.com/camunda/camunda-bpm-platform/wiki/Release-secondary-projects)). For that, check [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) for snapshot dependencies (All snapshot dependencies contain the word 'SNAPSHOT' in their name).
-- There are no code problems ([check ci](https://hq2.camunda.com/broken.html) section "Master" and "Release")
+- There are no code problems ([check ci](https://hq2.camunda.com/broken) section "Master" and "Release")
 - [Release Test Job](https://ci.camunda.com/jenkins/release/view/Release-Test/) passed successfully recently
 - Send an email to camundabpm@camunda.com:
 ```
@@ -333,21 +333,24 @@ If you have any questions feel free to approach Roman. If Roman is not available
 Release the Enterprise documentation by triggering the following build:
 https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
 
-# Update the Community Download Page
+# Update the Download Page
 
-Due to the change of Camunda's webdomains it is currently required to contact Jakob Freund or Felix Mueller in order to set the download link live. 
-
-Therefore, it is required to provide 
-
-the direct link to the tar.gz and .zip file of the tomcat distribution. You can find both here: 
-
-https://camunda.org/release/camunda-bpm/tomcat/7.9/
-
-Additionally you need to provide the release nodes for the current version. You can find them in Jira:
+You need to provide the release nodes for the current version. You can find them in Jira:
 
 https://app.camunda.com/jira/secure/BrowseProject.jspa/?selectedTab=com.atlassian.jira.jira-projects-plugin:versions-panel
 
 Select the current version and hit the 'release notes' tab and provide the coresponding link. 
+
+You can try first to push your changes to [master](https://github.com/camunda/camunda.com-new/blob/master/data/releases.json) and check your change on [stage](https://app.camunda.com/jenkins/view/All/job/stage.camunda.com-new%20(master)/).
+
+Or you can push directly on live (keep in mind that everyone can see it after that). You need to update the following file:
+https://github.com/camunda/camunda.com-new/blob/live/data/releases.json
+(Similar to this [commit](https://github.com/camunda/camunda.com-new/commit/f5fd96375a38f34d521a0f4278233be47e5aaca1))
+
+Your push will trigger automatically a Jenkins job here:
+https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
+If everything is ok with it, you check your change under downloads page.
+
 
 
 # Release Docker
@@ -390,7 +393,7 @@ s x536897 commit 2
 s c01a668 commit 3
 ```
 
-#### 5. Before you publish it ensure that the camunda.org download page is up to date.   
+#### 5. Before you publish it ensure that the camunda.com download page is up to date.   
 
 Note: The title of the blogpost must be in the following format: Camunda 7.9.0-alpha3 Released.   
 
