@@ -13,7 +13,7 @@ Steps:
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release Jira](#release-jira)
-- [ ] [Update the Download Page](#update-the-download-page) (*)
+- [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
@@ -333,7 +333,7 @@ If you have any questions feel free to approach Roman. If Roman is not available
 Release the Enterprise documentation by triggering the following build:
 https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
 
-# Update the Download Page
+# Update the Community Download Page
 
 You need to provide the release nodes for the current version. You can find them in Jira:
 
@@ -342,6 +342,8 @@ https://app.camunda.com/jira/secure/BrowseProject.jspa/?selectedTab=com.atlassia
 Select the current version and hit the 'release notes' tab and provide the coresponding link. 
 
 You can try first to push your changes to [master](https://github.com/camunda/camunda.com-new/blob/master/data/releases.json) and check your change on [stage](https://app.camunda.com/jenkins/view/All/job/stage.camunda.com-new%20(master)/).
+
+Note: "showAlpha": true when releasing alpha
 
 Or you can push directly on live (keep in mind that everyone can see it after that). You need to update the following file:
 https://github.com/camunda/camunda.com-new/blob/live/data/releases.json
