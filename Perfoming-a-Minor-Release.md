@@ -568,6 +568,13 @@ git commit -a -m "chore(release): add 7.4.0 to download page"
 git push origin master
 ```
 
+### Stage Community Download Page
+
+Repository: [camunda.com-new](https://github.com/camunda/camunda.com-new)
+You need to adjust [releases.json](https://github.com/camunda/camunda.com-new/blob/master/data/releases.json) and check your change on [stage](https://app.camunda.com/jenkins/view/All/job/stage.camunda.com-new%20(master)/).
+
+Note: "showAlpha" must be set to false when releasing minor 
+
 -----
 
 # Phase 3
@@ -720,135 +727,21 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Community Download Page
 
-> TODO: this section needs to be updated to new process. 
-
 > Also, this page needs to be updated: https://docs.camunda.org/manual/7.8/installation/standalone-webapplication/#download
 
-Sources are here: https://github.com/camunda/camunda.org-new
+Sources are here: https://github.com/camunda/camunda.com-new/live
 
-#### 1. Change the download hyperlinks in the download page (download/index.php) and home page (index.php):
+#### 1. Update ee and ce sections in [releases.json](https://github.com/camunda/camunda.com-new/blob/live/data/releases.json) 
 
-```diff
---- a/download/index.php
-+++ b/download/index.php
-@@ -28,9 +28,9 @@
- 
- <div class="page-section">
-   <div class="container">
--    <h1>7.7.0</h1>
-+    <h1>7.8.0</h1>
- 
--    <p>Current stable version, released on May 30, 2017 (<a target="_blank" href="http://blog.camunda.org/post/2017/05/camunda-bpm-770-released/">Release Notes</a>).</p>
-+    <p>Current stable version, released on November 30, 2017 (<a target="_blank" href="http://blog.camunda.org/post/2017/11/camunda-bpm-780-released/">Release Notes</a>).</p>
- 
- 
- 
-@@ -43,8 +43,8 @@
-           <div class="panel-body">
-             <p>This distribution includes Camunda BPM as part of <strong>Apache Tomcat 8</strong></p>
-             <div class="text-center">
--              <a href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-bpm-tomcat-7.7.0.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--              <a href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-bpm-tomcat-7.7.0.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+              <a href="//camunda.org/release/camunda-bpm/tomcat/7.8/camunda-bpm-tomcat-7.8.0.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+              <a href="//camunda.org/release/camunda-bpm/tomcat/7.8/camunda-bpm-tomcat-7.8.0.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-             </div>
-           </div>
-           <div class="panel-footer">
-@@ -61,8 +61,8 @@
-           <div class="panel-body">
-             <p>This distribution includes Camunda BPM as part of <strong>JBoss AS 7</strong></p>
-             <div class="text-center">
--              <a href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-bpm-jboss-7.7.0.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--              <a href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-bpm-jboss-7.7.0.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+              <a href="//camunda.org/release/camunda-bpm/jboss/7.8/camunda-bpm-jboss-7.8.0.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+              <a href="//camunda.org/release/camunda-bpm/jboss/7.8/camunda-bpm-jboss-7.8.0.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-             </div>
-           </div>
-           <div class="panel-footer">
-@@ -79,8 +79,8 @@
-           <div class="panel-body">
-             <p>This distribution includes Camunda BPM as part of <strong>WildFly 10</strong></p>
-             <div class="text-center">
--              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.7/camunda-bpm-wildfly10-7.7.0.zip" class="download-bpm btn btn-default btn-lg">zip</a>
--              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.7/camunda-bpm-wildfly10-7.7.0.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-+              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.8/camunda-bpm-wildfly10-7.8.0.zip" class="download-bpm btn btn-default btn-lg">zip</a>
-+              <a href="//camunda.org/release/camunda-bpm/wildfly10/7.8/camunda-bpm-wildfly10-7.8.0.tar.gz" class="download-bpm btn btn-default btn-lg">tar.gz</a>
-             </div>
-           </div>
-           <div class="panel-footer">
-@@ -112,7 +112,7 @@
-     </p>
- 
-     <div class="alert alert-info" role="alert">
--      <strong>Enterprise Edition 7.7.4 is available (<a target="_blank" data-track="Download/Bugfixes" href="https://app.camunda.com/jira/browse/CAM-8187?jql=project%20%3D%20%22camunda%20BPM%22%20and%20type%20%3D%20%22Bug%20Report%22%20and%20(fixVersion%20%3D%207.7.1%20or%20fixVersion%20%3D%207.7.2%20or%20fixVersion%20%3D%207.7.3%20or%20fixVersion%20%3D%207.7.4)">43 Bugfixes since 7.7.0</a>)</strong>
-+      <strong>Enterprise Edition is available</strong>
-       <br>
-       You are downloading a community distribution of Camunda BPM which may contain bugs and is not supported by any SLA (service level agreement).
-       <br>
-@@ -122,6 +122,8 @@
-   </div>
- </div>
- 
-+<?php
-+/*
- <div class="page-section">
-   <div class="container">
-     <h2 id="latest">Latest: 7.8.0-alpha6</h2>
-@@ -199,6 +201,8 @@
-     </div>
-   </div>
- </div>
-+*/
-+?>
- 
- <div class="page-section">
-   <div class="container">
-@@ -217,10 +221,10 @@
-       </thead>
-       <tbody>
-         <tr>
--          <th>7.7.0</th>
--          <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/tomcat/7.7/camunda-webapp-tomcat-standalone-7.7.0.war">war</a></td>
--          <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-webapp-jboss-standalone-7.7.0.war">war</a></td>
--          <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.7/camunda-webapp-jboss-standalone-7.7.0.war">war</a></td>
-+          <th>7.8.0</th>
-+          <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/tomcat/7.8/camunda-webapp-tomcat-standalone-7.8.0.war">war</a></td>
-+          <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.8/camunda-webapp-jboss-standalone-7.8.0.war">war</a></td>
-+          <td class="text-center"><a class="download-standalone btn btn-default btn-sm" href="//camunda.org/release/camunda-bpm/jboss/7.8/camunda-webapp-jboss-standalone-7.8.0.war">war</a></td>
-         </tr>
-       </tbody>
-     </table>
-diff --git a/index.php b/index.php
-index 5f2d0be..8ed8b7a 100644
---- a/index.php
-+++ b/index.php
-@@ -18,7 +18,7 @@
-     </p>
- 
-     <p class="version">
--      <small>Currently v7.7.0 &middot; Released in May 2017</small>
-+      <small>Currently v7.8.0 &middot; Released in November 2017</small>
-     </p>
-   </div>
- </div>
-```
-
-#### 2. Push it on `master`
+#### 2. Push it on `live`
 ```
 git commit -am ":beer:(download) 7.8.0 released"
-git push origin master
-```
-
-#### 3. Check the result at http://stage.camunda.org/
-
-#### 4. Cherry-pick your stuff from master to live
-
-```
-git checkout -b live origin/live
-git cherry-pick master
 git push origin live
 ```
-Check the result at http://camunda.org/
+
+#### 3. Check the jenkins build at https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
+
+#### 4. Check the result at http://camunda.com/
 
 ## Release the Blog Post
 
