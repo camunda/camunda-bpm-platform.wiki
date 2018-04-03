@@ -72,10 +72,10 @@ Click Build.
 Wait for the following jobs to turn green before continuing with the next step (check e.g. [here](https://ci.camunda.com/jenkins/release/view/Release-Master/builds)):
 
 
-* 7.8/MASTER-RELEASE-upload-artifacts
-* 7.8/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
-* 7.8/MASTER-RELEASE-upload-artifacts-EE
-* 7.8/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
+* 7.9/MASTER-RELEASE-upload-artifacts
+* 7.9/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
+* 7.9/MASTER-RELEASE-upload-artifacts-EE
+* 7.9/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
 
 Please also check that there are no issues at the jenkins 'Release' build (see [here](https://nginx.service.consul/broken/)).
 
@@ -90,7 +90,7 @@ All releases are handled as HUGO page variables in the document header. Add the 
   - branch: "7.9"
     releases:
     - number: "7.9.0-alpha3"
-      note: "https://blog.camunda.org/post/2017/07/camunda-bpm-780-alpha3-released/"
+      note: "https://blog.camunda.org/post/2017/07/camunda-bpm-790-alpha3-released/"
       date: "2017.07.31"
 ```
 
@@ -288,13 +288,13 @@ git push origin master
 
 # Release Javadocs
 
-The javadocs are staged automatically by the release build at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.8.
+The javadocs are staged automatically by the release build at http://stage.docs.camunda.org/javadoc/camunda-bpm-platform/7.9.
 
 Verify that the correct javadocs are present.
 
 After that, release the javadocs by triggering the following build:
 
-https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.8)/
+https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(javadoc-camunda-bpm-platform-7.9)/
 
 # Release JIRA
 The goal for releasing the JIRA is to add the version you would like to release to issues which have already been closed as well as bug report issues which won't be included in the release because its status is **not closed**. To achieve this, please make sure that the alpha version you would like to release [already exists](https://app.camunda.com/jira/browse/CAM/?selectedTab=com.atlassian.jira.jira-projects-plugin:versions-panel). If not, ask Michael or Matthijs to create this alpha version in JIRA.
@@ -304,7 +304,7 @@ To add the release version to the respective "fixVersion" field of all issues wh
 Put the following query in the search box:
 
 ```
-project = CAM AND fixVersion = 7.9.0 AND fixVersion != 7.9.0-alpha3 AND status = Closed
+project = CAM AND fixVersion = 7.9.0 AND fixVersion != 7.9.0-alpha3 AND status = Closed AND fixVersion NOT IN(7.9.0-alpha1, 7.9.0-alpha2)
 ```
 Make sure that you have set the right minor version within the query.
 
@@ -371,10 +371,10 @@ git pull origin master
 git checkout -b 7.9.0-alpha3
 ```
 
-#### 2. Create a file 'camunda-bpm-780-alpha3-released.md' at /content/post/2017/07/ and push it to the repo.
+#### 2. Create a file 'camunda-bpm-790-alpha3-released.md' at /content/post/2017/07/ and push it to the repo.
 
 ```
-git add /content/post/2017/07/camunda-bpm-780-alpha3-released.md
+git add /content/post/2017/07/camunda-bpm-790-alpha3-released.md
 git commit
 git push origin 7.9.0-alpha3
 ```
@@ -422,7 +422,7 @@ Hi Darya,
 we have published a new alpha release:
 
 * The version is 7.9.0-alpha3.
-* The link to the blogpost is https://blog.camunda.org/post/2017/07/camunda-bpm-780-alpha3-released
+* The link to the blogpost is https://blog.camunda.org/post/2017/07/camunda-bpm-790-alpha3-released
 * The most noteworthy thing about this release is "Support for BPMN Conditional Events"
 * We propose to include the following image (XX Link) in the tweet.
 
@@ -444,7 +444,7 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 > Hi all,
 >   
 > Camunda BPM **7.9.0-alpha3** has been released today.   
-> Read all about it on our blog: **https://blog.camunda.org/post/2017/07/camunda-bpm-780-alpha3-released/**.
+> Read all about it on our blog: **https://blog.camunda.org/post/2017/07/camunda-bpm-790-alpha3-released/**.
 
 # Celebrate the Release
 
@@ -458,10 +458,3 @@ Make an appointment for 'alle@' which takes place 'In Front of the TV' at 4:00 p
 > **Heads Up**! Before you treat your colleagues to a beer check the level of the fridge (at least two hours beforehand)!!!
 
 # Adjust this wiki page for the next Release Manager
-
-# Choose the next Release Manager
-
-Should be chosen by round-robin of the candidate list:
-
-* Yana
-* Svetlana
