@@ -353,7 +353,7 @@ Your push will trigger automatically a Jenkins job here:
 https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
 If everything is ok with it, you check your change under downloads page.
 
-
+In case you don't have permissions for this repository please ask Roman for help.
 
 # Release Docker
 
