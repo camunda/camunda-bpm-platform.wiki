@@ -29,7 +29,7 @@ SM = Sebastian Menski
 
 # Make calendar appointments
 ## **Blog post contribution camunda BPM 7.9.0-alpha3**
-> 🕔  se a reminder in the evening of the day before the code freeze so everyone has their blogpost contribution committed.
+> 🕔  set a reminder in the evening of the day before the code freeze so everyone has their blogpost contribution committed.
 > Audience: camundabpm@camunda.com 
 ## **Code Freeze camunda BPM 7.9.0-alpha3**
 > 🕔  in the evening of the day before the build will take place until its end.  
