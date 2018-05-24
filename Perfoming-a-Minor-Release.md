@@ -878,6 +878,7 @@ To provide support for the new minor version, following steps have to be complet
 - Create the necessary maintenance configurations for the Job DSL Generator. This includes:
   - supported databases
   - supported servers
+  - add new maintenance version and increment development version by 1
 
 See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32106d6ba4bd425e8413e12195be860a63a) for 7.6 for example.
 
@@ -893,9 +894,7 @@ See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32
     - jobs/hq
     - jobs/infrastructure
     - jobs/release/ -> everything except [test_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/test_release.dsl) and [maintenance_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/maintenance_release.dsl)
-  - **Optional**: Adjust the _branchesForProject_ map in [RepositoryBranchResolver](https://github.com/camunda-ci/job-dsl-generator/blob/master/src/main/groovy/util/RepositoryBranchResolver.groovy) class.  
-**HINT:** This must only be done when there are new branches created for the different projects like Spin, Connect, Commons.
-**HINT:** Don't forget to copy the commit hash from job-dsl-generator to the jenkins-job-dsl-seed-jobs build.gradle.
+**HINT:** Don't forget to copy the commit hash from job-dsl-generator to the jenkins-job-dsl-seed-jobs repository.
 
 #### Update master branch
 
@@ -903,10 +902,8 @@ See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32
   - Increase versions in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file.
     - current=current+1
     - previous=previous+1
-  - add the new maintenance version to [Versions.groovy](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/groovy/version/Versions.groovy) if not already present.
 
 #### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
-- Add URL for _maintenance branch_ Jenkins to [nginx.conf](https://github.com/camunda-ci/camunda-docker-nginx/blob/datacenter/etc/nginx/nginx.conf) on _datacenter_ branch
-- Add URL for _maintenance branch_ Jenkins to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
-- Wait for Infrastructure Jenkins to build Nginx-Datacenter image and redeploy it
+- Add entry for new maintenance branch to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
+- Wait for Infrastructure Jenkins to build Nginx images (master and datacenter) and redeploy them
 
