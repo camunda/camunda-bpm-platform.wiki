@@ -795,8 +795,9 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 
 # Phase 4
 
+* time: when the artifacts are built
 ## Camunda BPM Platform code changes
-
+* time: when the [jobs](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release/_edit#ci-tasks) below are ready
 ### Update "old version" in maven
 
 Update the `camunda.version.old` property in:
