@@ -13,6 +13,7 @@ The release itself procedure has 4 phases:
 
 These tasks can be done within the two weeks before the release:
 
+- [ ] [Request the new license book from Ulrike](#request-the-new-license-book) (RS)
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides) (*)
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples) (*)
 - [ ] [Write Update Guide](#write-update-guide) (*)
@@ -60,6 +61,10 @@ This is done on the release day:
 ***
 
 # Phase 1
+
+## Request the new license book
+
+Ask Ulrike to create the new license book. When received, put it to [`distro/license-book`](https://github.com/camunda/camunda-bpm-platform/tree/master/distro/license-book) folder.
 
 ## Adjust and migrate Getting Started guides
       
