@@ -460,4 +460,3 @@ Make an appointment for 'alle@' which takes place 'In Front of the TV' at 4:00 p
 
 > **Heads Up**! Before you treat your colleagues to a beer check the level of the fridge (at least two hours beforehand)!!!
 
-# Adjust this wiki page for the next Release Manager
