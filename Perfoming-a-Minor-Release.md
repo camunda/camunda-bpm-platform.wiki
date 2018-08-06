@@ -92,6 +92,7 @@ In most cases it will be the commit which is tagged as `Step-1`.
 The `HASH~1` should be the commit hash which was before the commit, on which the pom.xml was added.
 If the autosquash is present in the `.gitconfig` the rebase orders the commits in the opened editor.
 The editor can simply be closed. The changes are now propagated to the other commits.
+(Please note, if you need to change the Start tag commit, you will need to use `--root` instead of `HASH-1`.)
 ```
   $ vim pom.xml
   $ git ll
