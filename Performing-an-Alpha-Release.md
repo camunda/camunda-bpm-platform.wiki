@@ -417,10 +417,10 @@ Find a detailed instruction in confluence: https://app.camunda.com/confluence/di
 
 # Twitter
 
-Let Darya know that a new release is available by sending her the following email (Please **CC Daniel**):
+Let Ganesh know that a new release is available by sending her the following email (Please **CC Daniel**):
 
 ```
-Hi Darya,
+Hi Ganesh,
 
 we have published a new alpha release:
 
