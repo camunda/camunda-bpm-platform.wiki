@@ -40,15 +40,16 @@ Note: Do this after the platform artifacts are released or together with them
 
 We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
 
-    * Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
-    * On the left side, click on the 'Staging Repositories' link.
-    * After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
-    *For Example:*  
+* Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
+* On the left side, click on the 'Staging Repositories' link.
+* After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
 
-    >org.camunda.bpm.model:camunda-spin:1.4.0  
+*For Example:*  
 
-    * Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
-    * Done.
+>org.camunda.bpm.model:camunda-spin:1.4.0  
+
+* Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
+* Done.
 
 Hint: It takes about two hours til the artifacts are searchable on Maven Central.
 
