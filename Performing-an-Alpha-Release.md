@@ -28,15 +28,25 @@ TL = Thorben Lindhauer
 SM = Sebastian Menski
 
 # Make calendar appointments
+
+## Deciding on the release date
+Decide upon the exact date for the release day. How to find the release day:
+* it is always a Friday, except if the Friday is a holiday, then it's the day before (Thursday) and so on.
+* take the last day of the month and find the Friday that is "closest" to that date. Closest means that you have to count the number of days from the last day of the month to the previous/next Friday.
+> 🕔  set a reminder on that date for the release presentation. Audience: everyone at Camunda.
+
 ## **Blog post contribution camunda BPM 7.9.0-alpha3**
 > 🕔  set a reminder in the evening of the day before the code freeze so everyone has their blogpost contribution committed.
 > Audience: camundabpm@camunda.com 
+
 ## **Code Freeze camunda BPM 7.9.0-alpha3**
 > 🕔  in the evening of the day before the build will take place until its end.  
 > Audience: camundabpm@camunda.com 
+
 ## **Build camunda BPM 7.9.0-alpha3**
 > 🕗  as the duration of the build lasts at least two hours, make sure to start it asap in the morning and keep in mind that it might fail.  
 > Audience: camundabpm@camunda.com
+
 ## **Celebrate camunda BPM 7.9.0-alpha3**
 > Please see [Celebrate The Release](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#celebrate-the-release).
 
