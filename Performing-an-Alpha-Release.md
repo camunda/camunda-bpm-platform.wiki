@@ -17,7 +17,7 @@ Steps:
 - [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
-- [ ] [Twitter](#twitter) (*)
+- [ ] [Twitter](#twitter) (*, GV)
 - [ ] [Forum Announcement](#forum) (*)
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
 
@@ -26,6 +26,7 @@ DM = Daniel Meyer
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
 SM = Sebastian Menski
+GV = Ganesh Venkatesh
 
 # Make calendar appointments
 
