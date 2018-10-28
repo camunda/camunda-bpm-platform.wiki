@@ -15,8 +15,21 @@ settings are present in your `.gitconfig`:
 
 The following steps to update the get started guides must be done for each repository. Like bpmn20, dmn11 and so on.
 
-- At first clone the corresponding get started repository which should be updated.
-- Fix the minor camunda bpmn version in the `pom.xml`.
+- At first clone the corresponding get started repository which should be updated. If you already clone the repository before fetch all of the changes done via the jobs + the correct tags:
+```
+  $ git fetch --tags
+  $ git reset --hard origin/master
+```
+- to make sure you have all the commits and tags
+```
+  $ git ll
+  $ git l Bonus # for camunda-get-started-spring repository
+```
+- Test the repository by adjusting the minor camunda bpmn version in the `pom.xml`.
+- If everything works after releasing the artifacts you can simply trigger the following jenkins job, keep in mind to adjust the versions of it:
+https://ci.camunda.com/jenkins/release/view/All/job/update-get-started-poms/build?delay=0sec
+
+# In case manual changes are needed
 - Check out on which commit the pom.xml was first created. We use the corresponding commit hash
 for the next steps as `HASH`.
 - Commit the changes as fixup for the commit on which the `pom.xml` was added.
@@ -32,7 +45,7 @@ The editor can simply be closed. The changes are now propagated to the other com
   $ git commit -a --fixup=HASH
   $ git rebase -i HASH~1
 ```
-- Overwrite the exsting tags with the new commit hashs. Since the commits are rebased the commit hashes are changed, too. So use for the next step `git ll` to
+- Overwrite the existing tags with the new commit hashs. Since the commits are rebased the commit hashes are changed, too. So use for the next step `git ll` to
 get the actual hashes. The tags must be overridden with the new commits and changes.
 For this you can use the following script:
 ```sh
@@ -59,4 +72,11 @@ After the execution the tags must be **force** pushed.
 $ git ll
 $ ./tag.sh
 $ git push --tags --force origin master
+```
+
+# Repository camunda-get-started-spring and bonus tag
+
+If you want to need to change something on camunda-get-started-spring repo, don't forget the Bonus tag. 
+```
+  $ git checkout Bonus
 ```
