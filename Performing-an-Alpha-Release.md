@@ -55,7 +55,7 @@ Decide upon the exact date for the release day. How to find the release day:
 
 - There are no Snapshot dependencies to secondary projects like Spin or Connect ([Release procedure](https://github.com/camunda/camunda-bpm-platform/wiki/Release-secondary-projects)). For that, check [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) for snapshot dependencies (All snapshot dependencies contain the word 'SNAPSHOT' in their name).
 - There are no code problems ([check ci](https://hq2.camunda.com/broken) section "Master" and "Release")
-- [Release Test Job](https://ci.camunda.com/jenkins/release/view/Release-Test/) passed successfully recently
+- [Release Test Job](https://release.cambpm.camunda.cloud/view/Release-Test/) passed successfully recently
 - Send an email to camundabpm@camunda.com:
 ```
 Hey,
@@ -67,7 +67,7 @@ please stop pushing to master since we are going to build the alpha release.
 
 Open the following URL in Jenkins:
 
-https://ci.camunda.com/jenkins/release/view/Release-Master/
+https://release.cambpm.camunda.cloud/view/Release-Master/
 
 Click on the "Run" icon. Make sure to set the configuration to something like:
 
@@ -83,7 +83,7 @@ BRANCH:              master
 ```
 
 Click Build. 
-Wait for the following jobs to turn green before continuing with the next step (check e.g. [here](https://ci.camunda.com/jenkins/release/view/Release-Master/builds)):
+Wait for the following jobs to turn green before continuing with the next step (check e.g. [here](https://release.cambpm.camunda.cloud/view/Release-Master/builds)):
 
 
 * 7.9/MASTER-RELEASE-upload-artifacts
