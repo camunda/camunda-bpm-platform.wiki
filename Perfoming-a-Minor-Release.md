@@ -185,7 +185,7 @@ When releasing a secondary project, other secondary projects might have cross re
 
 - There are no Snapshot dependencies to secondary projects like Spin Connect (check [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) for snapshot dependencies)
 - There are no code problems ([check ci](https://hq2.camunda.com/broken.html) section "master")
-- [Release Test Job](https://ci.camunda.com/jenkins/release/view/Release-Test/) passed successfully recently
+- [Release Test Job](https://release.cambpm.camunda.cloud/view/Release-Test/) passed successfully recently
 - There are no code tickets in review or test
 - Send an email to camundabpm@camunda.com:
 ```
@@ -198,8 +198,7 @@ please stop pushing to master since we are going to build the 7.x release.
 ## Trigger the Release Build
 
 Open the following URL in Jenkins:
-
-https://ci.camunda.com/jenkins/release/view/Release-Master/
+https://release.cambpm.camunda.cloud/view/Release-Master/
 
 Set correct versions, select Release Type = "Final" and click on the "Run" icon.
 
@@ -666,7 +665,7 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Getting Started
 
-1. Trigger the [update-get-started-poms](https://ci.camunda.com/jenkins/release/view/All/job/update-get-started-poms/), do not forget to enter the correct versions.
+1. Trigger the [update-get-started-poms](https://release.cambpm.camunda.cloud/view/All/job/update-get-started-poms/), do not forget to enter the correct versions.
 2. Check the repos if everything is correct (including tags).
 3. Go to [Jenkins Camunda Docs Jobs](https://cambpm.ci.camunda.cloud/view/Docs/)
 4. Start job `camunda-docs-release (get-started)`
