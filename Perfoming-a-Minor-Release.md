@@ -184,7 +184,7 @@ When releasing a secondary project, other secondary projects might have cross re
 ## Check Preconditions
 
 - There are no Snapshot dependencies to secondary projects like Spin Connect (check [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) for snapshot dependencies)
-- There are no code problems ([check ci](https://hq2.camunda.com/broken.html) section "master")
+- There are no code problems ([check ci](https://hq2.camunda.com/broken) section "master")
 - [Release Test Job](https://release.cambpm.camunda.cloud/view/Release-Test/) passed successfully recently
 - There are no code tickets in review or test
 - Send an email to camundabpm@camunda.com:
