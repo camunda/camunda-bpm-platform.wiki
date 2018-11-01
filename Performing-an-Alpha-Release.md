@@ -91,7 +91,7 @@ Wait for the following jobs to turn green before continuing with the next step (
 * 7.9/MASTER-RELEASE-upload-artifacts-EE
 * 7.9/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
 
-Please also check that there are no issues at the jenkins 'Release' build (see [here](https://nginx.service.consul/broken/)).
+Please also check that there are no issues at the jenkins 'Release' build (see [here](https://hq2.camunda.com/broken)).
 
 # Update the Enterprise Download Page
 
