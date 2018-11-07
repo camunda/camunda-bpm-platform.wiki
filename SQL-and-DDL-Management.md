@@ -29,6 +29,12 @@ A complete naming example for a create script:
 `activiti.db2.create.engine.sql`, for a drop script:
 `activiti.mssql.drop.history.sql`.
 
+## DB Specifics
+
+### MySql/MariaDB
+
+If a column of type `TIMESTAMP` is created without any constraint or with constraint `NOT NULL`, when an update statement is executed against the containing table, the value of this column's fields is automatically updated with the current timestamp. To prevent this, columns that need timestamp values should use the `DATETIME` type.
+
 ## Testing
 The `create` and `drop` scripts are tested using the Engine [testsuite](https://github.com/camunda/camunda-bpm-platform/tree/master/engine/src/test/). The test suite is executed against all supported databases.
 During the tests the scripts are executed through the engine to create the necessary tables before testing and dropping them afterwards.
