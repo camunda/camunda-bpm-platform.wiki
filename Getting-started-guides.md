@@ -1,6 +1,3 @@
-# Old procedure
-
-
 Before updating the get started guides make sure the following
 settings are present in your `.gitconfig`:
 
