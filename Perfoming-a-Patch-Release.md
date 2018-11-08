@@ -147,12 +147,28 @@ https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(e
 
 Find a detailed instruction in confluence: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
 
+## Release the Community Download Page
+
+Sources are here: https://github.com/camunda/camunda.com-new/live
+
+#### 1. Update ee section in [releases.json](https://github.com/camunda/camunda.com-new/blob/live/data/releases.json) 
+
+#### 2. Push it on `live`
+```
+git commit -am "chore(download): 7.7.1 released"
+git push origin live
+```
+
+#### 3. Check the jenkins build at https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
+
+#### 4. Check the result at http://camunda.com/
+
 ## Twitter
 
-Let Darya know that a new release is available by sending her the following email (Please **CC Daniel**):
+Let Ganesh know that a new release is available by sending her the following email (Please **CC Daniel**):
 
 ```
-Hi Darya,
+Hi Ganesh,
 
 we have published a new patch release:
 
