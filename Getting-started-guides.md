@@ -37,6 +37,8 @@ git rebase -i --autosquash --root
 git push --force-with-lease
 ```
 
+Run the job to update the tags
+
 # Repository camunda-get-started-spring and bonus tag
 
 If you want to need to change something on camunda-get-started-spring repo, don't forget the Bonus tag. 
