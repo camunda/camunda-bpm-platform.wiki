@@ -21,7 +21,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Stage a Blogpost](#stage-the-blog-post) (*)
 - [ ] [Release all secondary Camunda projects](#release-all-secondary-camunda-projects) (*)
 - [ ] [Update the Entity Relationship Diagrams](#update-the-entity-relationship-diagrams) (*)
-- [ ] Schedule the releases of side projects: [Spring Boot Starter](https://github.com/camunda/camunda-bpm-spring-boot-starter/wiki/Minor-release), [Wildfly Swarm](https://github.com/camunda/camunda-bpm-wildfly-swarm), [JS External Task Client](https://github.com/camunda/camunda-external-task-client-js), [Java External Task Client](https://github.com/camunda/camunda-external-task-client-java)
+- [ ] Schedule the releases of side projects: [Spring Boot Starter](https://github.com/camunda/camunda-bpm-spring-boot-starter/wiki/Minor-release), [Wildfly Swarm](https://github.com/camunda/camunda-bpm-wildfly-swarm), [JS External Task Client](https://github.com/camunda/camunda-external-task-client-js/wiki/Release-procedure), [Java External Task Client](https://github.com/camunda/camunda-external-task-client-java)
 
 ## [Phase 2: Prepare the Release](#phase-2)
 
