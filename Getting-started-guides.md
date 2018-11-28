@@ -33,22 +33,22 @@ git fetch --tags
 git reset --hard origin/master
 ```
 
-Then you need to change whatever you want, fixup the commit which first introduced the changed file and force push the changes:
+Then you need to change whatever you want, fixup the commit (HASH) which first introduced the changed file and force push the changes:
 ```
 git ll
-git commit -a --fixup=
+git commit -a --fixup=HASH
 git rebase -i --autosquash --root
 git push --force-with-lease
 ```
 
-Run the job to update the tags
+As last step run the job to update the tags
 
 # Repository camunda-get-started-spring and bonus tag
 
 If you want to need to change something on camunda-get-started-spring repo, don't forget the Bonus tag. 
 ```
 git checkout Bonus
-git commit -a --fixup=
+git commit -a --fixup=HASH
 git rebase -i --autosquash --root
 git push --tags --force
 
