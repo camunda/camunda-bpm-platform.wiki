@@ -27,10 +27,14 @@ git l Bonus # for camunda-get-started-spring repository
 https://release.cambpm.camunda.cloud/view/all/job/update-get-started-poms/
 
 # In case manual changes are needed
+First pull all of the latest changes
 ```
 git fetch --tags
 git reset --hard origin/master
+```
 
+Then you need to change whatever you want, fixup the commit which first introduced the changed file and force push the changes:
+```
 git ll
 git commit -a --fixup=
 git rebase -i --autosquash --root
