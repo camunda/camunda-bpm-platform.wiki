@@ -24,7 +24,7 @@ git l Bonus # for camunda-get-started-spring repository
 ```
 - Test the repository by adjusting the minor camunda bpmn version in the `pom.xml`.
 - If everything works after releasing the artifacts you can simply trigger the following jenkins job, keep in mind to adjust the versions of it:
-https://ci.camunda.com/jenkins/release/view/All/job/update-get-started-poms/build?delay=0sec
+https://release.cambpm.camunda.cloud/view/all/job/update-get-started-poms/
 
 # In case manual changes are needed
 ```
