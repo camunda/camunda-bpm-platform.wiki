@@ -50,11 +50,11 @@ If you want to need to change something on camunda-get-started-spring repo, don'
 git checkout Bonus
 git commit -a --fixup=HASH
 git rebase -i --autosquash --root
+./tag.sh
 git push --tags --force
 
 git checkout master
 git reset --hard Bonus~
-./tag.sh
 git push --tags --force origin master
 ```
 
