@@ -58,6 +58,20 @@ git reset --hard Bonus~
 git push --tags --force origin master
 ```
 
+tag.sh:
+```
+#!/bin/bash
+    git tag -l -n1 | while read -r tag; do
+        name=$(echo ${tag} | cut -d ' ' -f 1)
+        msg=$(echo ${tag} | cut -d ' ' -f 2-)
+        hash=$(git rev-list --pretty=oneline HEAD | grep "${msg}" | cut -d ' ' -f 1)
+
+        if [ -n "${hash}" ]; then
+            git tag -f -a "${name}" -m "${msg}" $hash
+        fi
+    done
+```
+
 # Old procedure
 - Check out on which commit the pom.xml was first created. We use the corresponding commit hash
 for the next steps as `HASH`.
