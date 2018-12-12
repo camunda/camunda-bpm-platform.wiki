@@ -85,9 +85,11 @@ Test and adjust the existing Camunda BPM Examples for the new minor release. Do 
 
 Optional: Create a new branch for the minor release to push all the changes to the branch and merge it to master when the new minor release exists. This allow to have the examples runnable until the release is finished.
 
-> When making changes to the `Java` classes in the examples, always set the current year as the last year in the license header's "Copyright" line. For example, for 2018 we should set:
->
-> Copyright © 2013-**2018** camunda services GmbH and ...
+### Changes to the `Java` source files in the examples
+When making changes to the `Java` classes in the examples, always set the current year as the last year in the license header's "Copyright" line. For example, for 2018 we should set:
+
+Copyright © 2013-**2018** camunda services GmbH and ...
+
 ## Write Update Guide
 
 Document the steps which are necessary to update from Camunda BPM 7.4.x to 7.5.0 for the different application server.
