@@ -21,7 +21,7 @@ The release procedure has 2 phases:
 
 ## Check Preconditions
 
-- There are no code problems ([check ci](https://cambpm.ci.camunda.cloud/view/all/job/7.7/view/Broken/) - replace the version in path with the appropriate one)
+- There are no code problems ([check ci](https://ci.cambpm.camunda.cloud/view/all/job/7.7/view/Broken/) - replace the version in path with the appropriate one)
 - There are no code tickets in review or test
 
 ## Close the Branch
@@ -140,7 +140,7 @@ On this page you will find the link to the JIRA release notes.
 ## Publish the Enterprise Page
 
 Once the release test has been done, release the enterprise docs by triggering the following build:
-https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
+https://ci.cambpm.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
 
 
 ## Inform EE Customers
