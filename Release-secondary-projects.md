@@ -1,12 +1,12 @@
-The following example is for camunda-spin project. However the process is valid for all of these project:
+The following example is for camunda-spin project. Other secondary projects
+* camunda-connect
+* camunda-commons
+* ...
+
+This process is valid for the sideprojects as well:
 * camunda-bpm-spring-boot-starter
 * camunda-bpm-wildfly-swarm
 * camunda-external-task-client-java
-
-special cases
-* camunda-connect
-* camunda-spin
-* camunda-commons
 
 ## Minor release
 
@@ -27,9 +27,9 @@ Example: last release 1.3.1, new release 1.4.0
 <img src="https://raw.githubusercontent.com/wiki/camunda/camunda-bpm-platform/img/releases/spin-minor-release.PNG" align="left" >
 
 
-2. [Applies only for special cases] After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/commit/6ef9b8bc72b4637db2e88594b4f3b856bfcc46c4#diff-600376dffeb79835ede4a0b285078036) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/master/pom.xml) to 1.3.1
+2. [Applies only for secondary projects] After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/commit/6ef9b8bc72b4637db2e88594b4f3b856bfcc46c4#diff-600376dffeb79835ede4a0b285078036) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/master/pom.xml) to 1.3.1
 
-3. [Applies only for special cases] Adjust camunda-bpm-platform [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) file with the new spin [1.4.0 version](https://github.com/camunda/camunda-bpm-platform/commit/cbf0f2e8d397b5df9a58d273d00f930705797787#diff-75a56b1fc9bfafc36e14133db750da8b)
+3. [Applies only for secondary projects] Adjust camunda-bpm-platform [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) file with the new spin [1.4.0 version](https://github.com/camunda/camunda-bpm-platform/commit/cbf0f2e8d397b5df9a58d273d00f930705797787#diff-75a56b1fc9bfafc36e14133db750da8b)
 
 ### Test the build
 Run the examples if there are any.
