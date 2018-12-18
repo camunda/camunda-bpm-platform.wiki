@@ -58,6 +58,7 @@ Hint: It takes about two hours til the artifacts are searchable on Maven Central
 Example: last release 1.4.0, new release 1.4.1
 
 1. Create [1.4 branch](https://github.com/camunda/camunda-spin/tree/1.4) on spin project. This will automatically create a new Jenkins job - [1.4](https://ci.cambpm.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-spin/job/1.4/)
+For sideprojects, a version adjustment must be performed, example: https://github.com/camunda/camunda-bpm-spring-boot-starter/commit/46974bb6e14732b21b4471ae91a34fecd6ce7dd8
 2. Trigger the build of the Jenkins job for the [1.4](https://ci.cambpm.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-spin/job/1.4/)
     * Click on 'Build with Parameters'
     * Check 'Release' checkbox
