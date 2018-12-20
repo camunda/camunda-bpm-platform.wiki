@@ -1,12 +1,14 @@
-The following example is for camunda-spin project. Other secondary projects
+Secondary projects
 * camunda-connect
 * camunda-commons
-* ...
+* camunda-spin
 
 This process is valid for the sideprojects as well:
 * camunda-bpm-spring-boot-starter
 * camunda-bpm-wildfly-swarm
 * camunda-external-task-client-java
+
+The following example is for camunda-spin project.
 
 ## Minor release
 
