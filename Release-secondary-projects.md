@@ -33,7 +33,7 @@ Example: last release 1.3.1, new release 1.4.0
 
 3. [Applies only for secondary projects] Adjust camunda-bpm-platform [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) file with the new spin [1.4.0 version](https://github.com/camunda/camunda-bpm-platform/commit/cbf0f2e8d397b5df9a58d273d00f930705797787#diff-75a56b1fc9bfafc36e14133db750da8b)
 
-### Test the build
+### Test the build [for sideproject]
 Run the examples if there are any.
 
 ### Release Maven Central
