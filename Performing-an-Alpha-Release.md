@@ -462,7 +462,7 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 
 # Celebrate the Release
 
-Make an appointment for 'alle@' which takes place 'In Front of the TV' at 4:00 pm. The camunda BPM team shows to everyone what is inside the release.
+Make an appointment for 'berlin@' which takes place 'In Front of the TV' at 4:00 pm. The camunda BPM team shows to everyone what is inside the release.
 
 ## Requirements
 * post the blog post till then
