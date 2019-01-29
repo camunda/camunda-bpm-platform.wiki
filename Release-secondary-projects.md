@@ -29,7 +29,7 @@ Example: last release 1.3.1, new release 1.4.0
 <img src="https://raw.githubusercontent.com/wiki/camunda/camunda-bpm-platform/img/releases/spin-minor-release.PNG" align="left" >
 
 
-2. [Applies only for secondary projects] After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/commit/6ef9b8bc72b4637db2e88594b4f3b856bfcc46c4#diff-600376dffeb79835ede4a0b285078036) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/master/pom.xml) to 1.4.0
+2. [Applies only for secondary projects] After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/blob/1cf619b0fac23adfb40ea9a9be7c8c4225853898/pom.xml#L27) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/master/pom.xml) to 1.4.0
 
 3. [Applies only for secondary projects] Adjust camunda-bpm-platform [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) file with the new spin [1.4.0 version](https://github.com/camunda/camunda-bpm-platform/commit/cbf0f2e8d397b5df9a58d273d00f930705797787#diff-75a56b1fc9bfafc36e14133db750da8b)
 
@@ -68,7 +68,7 @@ For sideprojects, a version adjustment must be performed, example: https://githu
     * Adjust DEVELOPMENT_VERSION to next release version 1.4.2-SNAPSHOT
     * Leave the other fields as they are and click on 'Build' button.
 
-3. After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/commit/fb8a23f020dd1ab50635018e7af7523a4c15d955) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/1.4/pom.xml) to 1.4.1
+3. After the successful build adjust the [spin.version.old](https://github.com/camunda/camunda-spin/blob/1cf619b0fac23adfb40ea9a9be7c8c4225853898/pom.xml#L27) in the [pom.xml](https://github.com/camunda/camunda-spin/blob/1.4/pom.xml) to 1.4.1
 4.  Adjust camunda-bpm-platform [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) file with the new spin [1.4.1 version](https://github.com/camunda/camunda-bpm-platform/commit/282a79ec000216e22af07fb86442340ad7b891e2)
 5. Release Maven Central - We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
     * Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
