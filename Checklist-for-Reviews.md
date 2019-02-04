@@ -11,7 +11,7 @@
 * Is the code ported to all branches listed in the *Fix Version* field of the JIRA ticket?
 * Are all versions in the field *Fix Version* specified, so they contain no wildcard characters (like 7.5.**x**) in their name?
 * Is a licence header included in the newly created source files?
-* Does the code keep internal concepts out of the public API?
+* Does the code keep internal concepts and classes out of the public API?
 
 # If the code introduces new API
 
