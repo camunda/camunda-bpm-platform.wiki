@@ -9,7 +9,7 @@ This scenario can be generalized to any number of actors and resources.
 ## What are the actors and resources in the context of Camunda and relational databases?
 
 - Actors: Threads/Transactions
-- Resources: Exclusive locks in the database
+- Resources: Long-lasting locks in the database
 
 ### What kinds of locks does a relational database use?
 
