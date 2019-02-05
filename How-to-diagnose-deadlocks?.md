@@ -48,6 +48,7 @@ Every database may handle this differently. Especially snapshot isolation works 
 - The database does not only acquire row locks, but table locks or range locks (on tables or indexes)
 - The flush ordering mechanism does not work correctly
 - Multiple engine commands are executed in the context of one managed transaction. The engine flushes at the end of every command, so there is no consistent flush order over all those commands.
+- The customer runs custom SQL statements on Camunda or their own tables that acquire long-lasting locks out of order.
 
 This list is obviously not exhaustive, but should cover most cases.
 
@@ -59,6 +60,7 @@ This list is obviously not exhaustive, but should cover most cases.
 - Does the deadlock occur frequently?
 - Can it be easily reproduced?
 - What are the locks that are acquired in conflicting order?
+- Do they run custom statements in the engine transaction?
 
 ### Tools for diagnosis:
 
