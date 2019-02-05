@@ -94,7 +94,7 @@ From one version to the next, the behavior of an API method must not change. In 
 
 Exceptions:
 
-* The old behavior is an obvious bug in any usage scenario.
+* The old behavior is a bug in any usage scenario.
 * The old behavior is a technicality that is not specified by Javadoc or the product documentation (e.g. changing a `List` return value from `null` to an empty list)
 * The old behavior is deliberately changed; Constraints: This must be described in the migration guide and there shold be a configuration flag to restore the old behavior, so people can opt-in to backwards compatibility.
 
