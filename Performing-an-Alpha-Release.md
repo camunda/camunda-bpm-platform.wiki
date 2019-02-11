@@ -5,6 +5,7 @@ Process:
 
 Steps:
 - [ ] [Make calendar appointments](#make-calendar-appointments) (*)
+- [ ] [Prepare the blogpost](#prepare-the-blogpost) (*)
 - [ ] [Check Preconditions](#check-preconditions) (*)
 - [ ] [Trigger the release build](#trigger-the-release-build) (*)
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
@@ -15,7 +16,7 @@ Steps:
 - [ ] [Release Jira](#release-jira) (*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Release Docker](#release-docker) (SM, *)
-- [ ] [Write a Blogpost](#write-a-blogpost) (TL, *)
+- [ ] [Release the blogpost](#release-the-blogpost) (TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, TL)
 - [ ] [Twitter](#twitter) (*, GV)
 - [ ] [Forum Announcement](#forum) (*)
@@ -50,6 +51,32 @@ Decide upon the exact date for the release day. How to find the release day:
 
 ## **Celebrate camunda BPM 7.9.0-alpha3**
 > Please see [Celebrate The Release](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#celebrate-the-release).
+
+# Prepare the Blogpost
+
+Goal: Prepare a blogpost skeleton on a remote branch, such that your colleagues can contribute their sections.
+
+#### 1. Decide on Content
+
+Select four to five significant new features/fixes to be described in more detail. You can validate the choice with Thorben. Ask your colleagues to contribute sections for the features they have built.
+
+#### 2. Update the 'master' and create a branch 7.9.0-alpha3 on the [blog repository](https://github.com/camunda/blog.camunda.org).
+
+```
+git checkout master
+git pull origin master
+git checkout -b 7.9.0-alpha3
+```
+
+#### 3. Create a file 'camunda-bpm-790-alpha3-released.md' at /content/post/2017/07/ and push it to the repo.
+
+It should contain an introduction (feature overview, release notes, download encouragement) and conclusion (feedback encouragement, outlook). You can use the blogpost of the last alpha release as a blueprint.
+
+```
+git add /content/post/2017/07/camunda-bpm-790-alpha3-released.md
+git commit
+git push origin 7.9.0-alpha3
+```
 
 # Check Preconditions
 
@@ -373,29 +400,17 @@ In case you don't have permissions for this repository please ask SRE for help.
 
 Please ask Sebastian Menski to release the docker image.
 
-# Write a Blogpost
 
-For the blogpost you will need the link to the release notes in JIRA. To generate it, go to [this page](https://app.camunda.com/jira/secure/ReleaseNote.jspa), select the version you would like to release, set the format to "html" and click on "Create".
+# Release the Blogpost
 
-#### 1. Update the 'master' and create a branch 7.9.0-alpha3 on the [blog repository](https://github.com/camunda/blog.camunda.org).
 
-```
-git checkout master
-git pull origin master
-git checkout -b 7.9.0-alpha3
-```
+#### 1. Update the release notes link
 
-#### 2. Create a file 'camunda-bpm-790-alpha3-released.md' at /content/post/2017/07/ and push it to the repo.
+Update the link to the release notes in the blogpost's introduction. To generate it, go to [this page](https://app.camunda.com/jira/secure/ReleaseNote.jspa), select the version you would like to release, set the format to "html" and click on "Create". Ask Thorben if you do not have permissions to perform this step.
 
-```
-git add /content/post/2017/07/camunda-bpm-790-alpha3-released.md
-git commit
-git push origin 7.9.0-alpha3
-```
+#### 2. Ensure that everyone has contributed their content.
 
-#### 3. Ask everyone that created important features for that release to add to the blog post.
-
-#### 4. Squash all the commits to one single commit
+#### 3. Squash all the commits to one single commit
 
 ```
 git rebase -i master
@@ -409,18 +424,18 @@ s x536897 commit 2
 s c01a668 commit 3
 ```
 
-#### 5. Before you publish it ensure that the camunda.com download page is up to date.   
+#### 4. Before you publish it ensure that the camunda.com download page is up to date.
 
-Note: The title of the blogpost must be in the following format: Camunda 7.9.0-alpha3 Released.   
+Note: The title of the blogpost must be in the following format: Camunda 7.9.0-alpha3 Released.
 
-#### 6. Publish the blog post by merging the branch with the master:
+#### 5. Publish the blog post by merging the branch with the master:
 
 ```
 git checkout master
 git merge 7.9.0-alpha3
 ```
 
-### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
+### 6. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
 
 # Inform EE Customer (Mailchimp)
 
