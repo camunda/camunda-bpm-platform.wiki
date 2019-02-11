@@ -46,7 +46,7 @@ Decide upon the exact date for the release day. How to find the release day:
 > Audience: camundabpm@camunda.com 
 
 ## **Build camunda BPM 7.9.0-alpha3**
-> 🕗  as the duration of the build lasts at least two hours, make sure to start it asap in the morning and keep in mind that it might fail.  
+> 🕗  as the duration of the build lasts at least two hours, make sure to start it asap in the morning and keep in mind that it might fail. Make sure you have no other appointments on this day.
 > Audience: camundabpm@camunda.com
 
 ## **Celebrate camunda BPM 7.9.0-alpha3**
