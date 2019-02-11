@@ -33,7 +33,8 @@ GV = Ganesh Venkatesh
 Decide upon the exact date for the release day. How to find the release day:
 * it is always a Friday, except if the Friday is a holiday, then it's the day before (Thursday) and so on.
 * take the last day of the month and find the Friday that is "closest" to that date. Closest means that you have to count the number of days from the last day of the month to the previous/next Friday.
-> 🕔  set a reminder on that date for the release presentation. Audience: everyone at Camunda.
+* Ask the optimize team if they want to participate in the release presentation
+> 🕔  set a reminder on that date for the release presentation (~3 pm). Audience: everyone at Camunda.
 
 ## **Blog post contribution camunda BPM 7.9.0-alpha3**
 > 🕔  set a reminder in the evening of the day before the code freeze so everyone has their blogpost contribution committed.
