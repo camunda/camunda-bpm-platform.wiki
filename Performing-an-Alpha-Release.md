@@ -12,17 +12,16 @@ Steps:
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
-- [ ] [Release Jira](#release-jira)
+- [ ] [Release Jira](#release-jira) (*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Release Docker](#release-docker) (SM, *)
-- [ ] [Write a Blogpost](#write-a-blogpost) (DM, TL, *)
-- [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, RG)
+- [ ] [Write a Blogpost](#write-a-blogpost) (TL, *)
+- [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, TL)
 - [ ] [Twitter](#twitter) (*, GV)
 - [ ] [Forum Announcement](#forum) (*)
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
 
 Steps marked with (*) are be performed by the "Release Manager".    
-DM = Daniel Meyer   
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
 SM = Sebastian Menski
@@ -340,7 +339,7 @@ project = CAM AND fixVersion = 7.9.0 AND type = "Bug Report" AND status = open A
 
 The further steps are the same as already mentioned.
 
-If you have any questions feel free to approach Roman. If Roman is not available, you can ask Michael and/or Daniel.
+If you have any questions feel free to approach Thorben. If Thorben is not available, you can ask Michael and/or Roman.
 
 # Publish the Enterprise Page
 
@@ -367,7 +366,7 @@ Your push will trigger automatically a Jenkins job here:
 https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
 If everything is ok with it, you check your change under downloads page.
 
-In case you don't have permissions for this repository please ask Roman for help.
+In case you don't have permissions for this repository please ask SRE for help.
 
 # Release Docker
 
