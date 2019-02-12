@@ -22,7 +22,7 @@ Steps:
 - [ ] [Forum Announcement](#forum) (*)
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
 
-Steps marked with (*) are be performed by the "Release Manager".    
+Steps marked with (*) are to be performed by the "Release Manager".    
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
 SM = Sebastian Menski
