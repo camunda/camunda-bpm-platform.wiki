@@ -72,7 +72,7 @@ In case you examine a cluster, collect logs from all cluster nodes. Apply the sa
 ### The job spends a lot of time in the thread pool's queue.
 
 * The thread pool is busy doing other things (e.g. executing other jobs). Analyze why this is the case (can be caused by Camunda code (e.g. query performance) or user code (e.g. long-running computations)).
-* Check the queue size. A smaller queue can be better than a bigger queue. The jobs are already locked when they enter the queue. If the queue is saturated, job acquisition will back off and not lock jobs that then simply time out while sitting in the queue.
+* Check the queue size. A smaller queue can be better than a bigger queue. The jobs are already locked when they enter the queue. If the queue is saturated, job acquisition will back off instead of locking jobs that then simply time out while sitting in the queue.
 
 ### The job acquisition polls the job only with delay, because the acquisition is idle
 
