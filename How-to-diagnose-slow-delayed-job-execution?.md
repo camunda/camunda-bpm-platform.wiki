@@ -63,7 +63,7 @@ Example log snippet:
 13-Feb-2019 18:10:29.010 FEIN [pool-2-thread-2] org.camunda.commons.logging.BaseLogger.logDebug ENGINE-13006 Finishing command -------------------- ExecuteJobsCmd ----------------------
 ```
 
-A real-world log file contains much many more log entries. Strip down the log file to the entries relevant to a single job. You can identify entries that belong to the same command execution via the thread id.
+A real-world log file contains much more entries. Strip down the log file to the entries relevant to a single job. You can identify entries that belong to the same command execution via the thread id.
 
 In case you examine a cluster, collect logs from all cluster nodes. Apply the same diagnosing process to all logs.
 
