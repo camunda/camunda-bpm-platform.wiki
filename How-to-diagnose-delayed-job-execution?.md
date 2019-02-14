@@ -15,7 +15,7 @@ Lifecycle of a job:
 1. Execution thread picks up job and executes it
 1. Job Execution finishes
 
-Time can be spent between any of those steps.
+Delays can occur between any of these events.
 
 ## How to understand where time is spent?
 
