@@ -78,6 +78,12 @@ In case you examine a cluster, collect logs from all cluster nodes. Apply the sa
 
 * Explain that the problem does not occur under load. Recommend to tweak job acquisition wait timeout to reduce delay.
 
+### Job acquisition and execution are busy processing other jobs
+
+* This may be acceptable if it is only a temporary burst
+* If this is a permanent situation, then the processing resources should be increased
+* Prioritized job execution can help to improve fairness
+
 ### Time is spent in the Camunda SQL queries
 
 * Diagnose SQL performance.
