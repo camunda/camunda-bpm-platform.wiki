@@ -670,7 +670,7 @@ https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Getting Started
 
-1. Trigger the [update-get-started-poms](https://release.cambpm.camunda.cloud/view/all/job/update-get-started-poms/), do not forget to enter the correct versions.
+1. Trigger the [update-get-started-poms](https://release.cambpm.camunda.cloud/job/maintenance/job/update-get-started-poms/), do not forget to enter the correct versions.
 2. Check the repos if everything is correct (including tags).
 3. Go to [Jenkins Camunda Docs Jobs](https://ci.cambpm.camunda.cloud/view/Docs/)
 4. Start job `camunda-docs-release (get-started)`
