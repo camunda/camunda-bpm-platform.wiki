@@ -25,7 +25,7 @@ Steps:
 Steps marked with (*) are to be performed by the "Release Manager".    
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
-SM = Sebastian Menski
+SM = Sebastian Menski   
 CM = Charley Mann
 
 # Make calendar appointments
