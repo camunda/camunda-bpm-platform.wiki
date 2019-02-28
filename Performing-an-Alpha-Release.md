@@ -18,7 +18,7 @@ Steps:
 - [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Release the blogpost](#release-the-blogpost) (TL, *)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, TL)
-- [ ] [Twitter](#twitter) (*, GV)
+- [ ] [Twitter](#twitter) (*, CM)
 - [ ] [Forum Announcement](#forum) (*)
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
 
@@ -26,7 +26,7 @@ Steps marked with (*) are to be performed by the "Release Manager".
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
 SM = Sebastian Menski
-GV = Ganesh Venkatesh
+CM = Charley Mann
 
 # Make calendar appointments
 
@@ -443,10 +443,10 @@ Find a detailed instruction in confluence: https://app.camunda.com/confluence/di
 
 # Twitter
 
-Let Ganesh know that a new release is available by sending her the following email (Please **CC Daniel**):
+Let Charley know that a new release is available by sending her the following email (Please **CC Daniel**):
 
 ```
-Hi Ganesh,
+Hi Charley,
 
 we have published a new alpha release:
 
