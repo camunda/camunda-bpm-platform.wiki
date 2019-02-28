@@ -442,7 +442,7 @@ git checkout master
 git merge 7.9.0-alpha3
 ```
 
-### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
+#### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
 
 # Inform EE Customer (Mailchimp)
 
