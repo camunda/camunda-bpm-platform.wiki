@@ -410,7 +410,14 @@ Update the link to the release notes in the blogpost's introduction. To generate
 
 #### 2. Ensure that everyone has contributed their content.
 
-#### 3. Squash all the commits to one single commit
+#### 3. Proofread the paragraphs and check for potential enterprise features.
+
+All enterprise features need to have a disclaimer like
+```
+> Please bear in mind that this feature is only available in the Enterprise Edition of the Camunda BPM platform. To try it out anyway, please request a [Free Trial or Quote](https://camunda.com/enterprise/)
+```
+
+#### 4. Squash all the commits to one single commit
 
 ```
 git rebase -i master
@@ -424,18 +431,18 @@ s x536897 commit 2
 s c01a668 commit 3
 ```
 
-#### 4. Before you publish it ensure that the camunda.com download page is up to date.
+#### 5. Before you publish it ensure that the camunda.com download page is up to date.
 
 Note: The title of the blogpost must be in the following format: Camunda 7.9.0-alpha3 Released.
 
-#### 5. Publish the blog post by merging the branch with the master:
+#### 6. Publish the blog post by merging the branch with the master:
 
 ```
 git checkout master
 git merge 7.9.0-alpha3
 ```
 
-### 6. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
+### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
 
 # Inform EE Customer (Mailchimp)
 
