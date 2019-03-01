@@ -11,12 +11,13 @@ Steps:
 - [ ] [Update the Enterprise Download Page](#update-the-enterprise-download-page) (MS,*)
 - [ ] [Test Release](#test-release) (MS, *)
 - [ ] [Release Maven Central](#release-maven-central) (*)
+- [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release Jira](#release-jira) (*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
-- [ ] [Release Docker](#release-docker) (SM, *)
 - [ ] [Release the blogpost](#release-the-blogpost) (TL, *)
+- [ ] [Publish the Enterprise Page](#publish-the-enterprise-page) (*)
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, TL)
 - [ ] [Twitter](#twitter) (*, CM)
 - [ ] [Forum Announcement](#forum) (*)
@@ -218,6 +219,11 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 Hint: It takes about two hours til the artifacts are searchable on Maven Central.
 
 
+# Release Docker
+
+Please ask Sebastian Menski to release the docker image.
+
+
 # Release the Documentation (Manual)
 
 As part of an alpha release, the current `master` content needs to be released as `latest` at the [docs repository](https://github.com/camunda/camunda-docs-manual).
@@ -369,11 +375,6 @@ The further steps are the same as already mentioned.
 
 If you have any questions feel free to approach Thorben. If Thorben is not available, you can ask Michael and/or Roman.
 
-# Publish the Enterprise Page
-
-Release the Enterprise documentation by triggering the following build:
-https://ci.cambpm.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
-
 # Update the Community Download Page
 
 You need to provide the release nodes for the current version. You can find them in Jira:
@@ -395,11 +396,6 @@ https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
 If everything is ok with it, you check your change under downloads page.
 
 In case you don't have permissions for this repository please ask SRE for help.
-
-# Release Docker
-
-Please ask Sebastian Menski to release the docker image.
-
 
 # Release the Blogpost
 
@@ -443,6 +439,11 @@ git merge 7.9.0-alpha3
 ```
 
 #### 7. Check if everything worked out just fine at the [blog page](https://blog.camunda.org/).
+
+# Publish the Enterprise Page
+
+Release the Enterprise documentation by triggering the following build:
+https://ci.cambpm.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
 
 # Inform EE Customer (Mailchimp)
 
