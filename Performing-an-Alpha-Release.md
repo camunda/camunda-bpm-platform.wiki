@@ -369,7 +369,6 @@ To add the release version to the respective "affectedVersion" field of all the 
 ```
 project = CAM AND fixVersion = 7.9.0 AND type = "Bug Report" AND status = open
 ```
-**Note:** add the already released alpha versions to the query
 
 The further steps are the same as already mentioned.
 
