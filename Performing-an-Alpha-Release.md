@@ -367,7 +367,7 @@ Make sure that you have set the right minor version within the query.
 To add the release version to the respective "affectedVersion" field of all the issues which won't be included in the release, use the following query in the search box:
 
 ```
-project = CAM AND fixVersion = 7.9.0 AND type = "Bug Report" AND status = open AND affectedVersion is EMPTY
+project = CAM AND fixVersion = 7.9.0 AND type = "Bug Report" AND status = open
 ```
 **Note:** add the already released alpha versions to the query
 
