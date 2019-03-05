@@ -824,4 +824,4 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
 
 ## CI tasks
 
-Create an issue for SRE to provide support for the new minor version. Following [steps](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/SRE-418/docs/NewVersion.md) have to be completed.
+Create an issue for SRE to provide support for the new minor version. Following [steps](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/docs/NewVersion.md) have to be completed.
