@@ -5,7 +5,7 @@ SD = Svetlana Dorokhova
 DM = Daniel Meyer     
 RS = Roman Smirnov      
 MS = Michael Schöttes      
-CL = Christian Lipphardt      
+SRE = sre@camunda.com
 
 The release itself procedure has 4 phases:
 
@@ -56,7 +56,7 @@ This is done on the release day:
 ## [Phase 4: After the Release](#phase-4)
 
 - [ ] [Camunda BPM Platform code changes](#camunda-bpm-platform-code-changes) (*)
-- [ ] [Camunda CI tasks](#ci-tasks) (CL)
+- [ ] [Camunda CI tasks](#ci-tasks) (SRE)
 
 ***
 
@@ -824,42 +824,4 @@ See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df16
 
 ## CI tasks
 
-To provide support for the new minor version, following steps have to be completed:
-
-- [ ] Adjust [Job DSL Generator](#jobdslgenerator)
-- [ ] Adjust [JobDSL](#jobdsl) for Jenkins
-
-### [Job DSL Generator](https://github.com/camunda-ci/job-dsl-generator)
-
-- Create the necessary maintenance configurations for the Job DSL Generator. This includes:
-  - supported databases
-  - supported servers
-  - add new maintenance version and increment development version by 1
-
-See [this commit](https://github.com/camunda-ci/job-dsl-generator/commit/1097f32106d6ba4bd425e8413e12195be860a63a) for 7.6 for example.
-
-### [JobDSL](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs)
-
-#### Create maintenance branch
-
-- Branch _master_ and rename it to the new maintenance minor release version, e.g. 7.6.
-- On _maintenance_ branch:
-  - change the value of the property ```maintenance``` to ```true``` in file [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/src/main/resources/jobdsl.config).
-  - remove all jobs not related to maintenance, that includes everything from:
-    - jobs/master
-    - jobs/hq
-    - jobs/infrastructure
-    - jobs/release/ -> everything except [test_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/test_release.dsl) and [maintenance_release.dsl](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/7.6/jobs/release/maintenance_release.dsl)
-**HINT:** Don't forget to copy the commit hash from job-dsl-generator to the jenkins-job-dsl-seed-jobs repository.
-
-#### Update master branch
-
-- On _master_:
-  - Increase versions in [jobdsl.config](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/src/main/resources/jobdsl.config) file.
-    - current=current+1
-    - previous=previous+1
-
-#### [Camunda Nginx](https://github.com/camunda-ci/camunda-docker-nginx)
-- Add entry for new maintenance branch to [broken jobs](https://github.com/camunda-ci/camunda-docker-nginx/blob/master/html/broken.html#L117-L126) site
-- Wait for Infrastructure Jenkins to build Nginx images (master and datacenter) and redeploy them
-
+Create an issue for SRE to provide support for the new minor version. Following [steps](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/SRE-418/docs/NewVersion.md) have to be completed.
