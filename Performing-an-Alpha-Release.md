@@ -40,6 +40,7 @@ Decide upon the exact date for the release day. How to find the release day:
 ## **Release presentation**
 The release presentation is done remotely via Zoom.
 > 🕔 set a reminder on that date for the release presentation (~3 pm). Audience: alle@camunda.com. Location: none
+
 > 🕔 book a room for the team where we can hold the presentation. Audience: camundabpm@camunda.com Location: Any room with enough space.
 
 ## **Blog post contribution camunda BPM 7.9.0-alpha3**
