@@ -494,5 +494,5 @@ In the afternoon, present the release remotely via Zoom. If you like you can mod
 ## Requirements
 
 * post the blog post till then
-* have a laptop, to show the webapps and the blog post
 * talk **before** with the people who should present the new features
+* ask those people to set up demos on their machines
