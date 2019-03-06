@@ -495,4 +495,4 @@ In the afternoon, present the release remotely via Zoom. If you like you can mod
 
 * post the blog post till then
 * talk **before** with the people who should present the new features
-* ask those people to set up demos on their machines
+* ask those people to set up demos on their machines that they can share on screen
