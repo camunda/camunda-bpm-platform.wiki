@@ -38,8 +38,8 @@ Decide upon the exact date for the release day. How to find the release day:
 * Ask the optimize and modeler teams if they want to participate in the release presentation
 
 ## **Release presentation**
-The release presentation is done remotely via Zoom.
-> 🕔 set a reminder on that date for the release presentation (~3 pm). Audience: alle@camunda.com. Location: none
+The release presentation is done remotely via Zoom. Ask Kerstin Hebel to set up a Zoom meeting and obtain a shareable link. 
+> 🕔 set a reminder on that date for the release presentation (~3 pm). Include the Zoom link in the invitation. Audience: alle@camunda.com. Location: none
 
 > 🕔 book a room for the team where we can hold the presentation. Audience: camundabpm@camunda.com Location: Any room with enough space.
 
@@ -487,9 +487,9 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 > Camunda BPM **7.9.0-alpha3** has been released today.   
 > Read all about it on our blog: **https://blog.camunda.org/post/2017/07/camunda-bpm-790-alpha3-released/**.
 
-# Celebrate the Release
+# Present and Celebrate the Release
 
-In the afternoon, present the release in the Pool. If you like you can moderate the presentation. If you prefer someone else do it (which is perfectly fine), please ask Thorben.
+In the afternoon, present the release remotely via Zoom. If you like you can moderate the presentation. If you prefer someone else do it (which is perfectly fine), please ask Thorben. All presenters should be present and be able to actively participate in a Zoom conference.
 
 ## Requirements
 
