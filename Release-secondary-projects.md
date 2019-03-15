@@ -7,6 +7,7 @@ This process is valid for the sideprojects as well:
 * camunda-bpm-spring-boot-starter
 * camunda-bpm-wildfly-swarm
 * camunda-external-task-client-java
+* camunda-bpm-assert
 
 The following example is for camunda-spin project.
 
