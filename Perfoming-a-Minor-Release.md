@@ -39,6 +39,7 @@ These steps can be done a couple of days before the release:
 This is done on the release day:
 
 - [ ] [Release Jira](#release-jira) (SD, RS)
+- [ ] [Forward Security Reports](#forward-security-reports) (TL, RS)
 - [ ] [Add new Version to Delivery Manager](#add-new-version-to-delivery-manager) (MS)
 - [ ] [Release Maven Central](#release-maven-central) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
@@ -535,6 +536,14 @@ Note: "showAlpha" must be set to false when releasing minor
 ## Release Jira
 
 Talk to Svetlana or Roman.
+
+## Forward Security Reports
+
+Determine all security reports for which fixes have are released and forward them to 1) Thorben 2) Roman. They will then take care of publishing security notices. Find all such issues with the following JIRA query:
+
+```
+project = CAM AND fixVersion = <released version> AND type = "Security Report"
+```
 
 ## Add new Version to Delivery Manager
 
