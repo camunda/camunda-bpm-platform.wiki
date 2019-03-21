@@ -15,6 +15,7 @@ Steps:
 - [ ] [Release the documentation (manual)](#release-the-documentation-manual) (*)
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release Jira](#release-jira) (*)
+- [ ] [Forward Security Reports](#forward-security-reports) (*)
 - [ ] [Update the Community Download Page](#update-the-community-download-page) (*)
 - [ ] [Release the blogpost](#release-the-blogpost) (TL, *)
 - [ ] [Publish the Enterprise Page](#publish-the-enterprise-page) (*)
@@ -378,6 +379,14 @@ project = CAM AND fixVersion = 7.9.0 AND type = "Bug Report" AND status = open
 The further steps are the same as already mentioned.
 
 If you have any questions feel free to approach Thorben. If Thorben is not available, you can ask Michael and/or Roman.
+
+# Forward Security Reports
+
+Determine all security reports for which fixes have are released and forward them to 1) Thorben 2) Roman. They will then take care of publishing security notices. Find all such issues with the following JIRA query:
+
+```
+project = CAM AND fixVersion = <released version> AND type = "Security Report"
+```
 
 # Update the Community Download Page
 
