@@ -15,6 +15,7 @@ The release procedure has 2 phases:
 ## Phase 2: Publish the Release
 
 - [ ] [Release the Patch Version in JIRA](#release-the-patch-version-in-jira)
+- [ ] [Forward Security Reports](#forward-security-reports)
 - [ ] [Publish the Enterprise Page](#publish-the-enterprise-page)
 - [ ] [Inform EE Customer (Mailchimp)](#inform-ee-customers)
 - [ ] [Close JIRA Tickets in Backlog](#close-jira-tickets-in-backlog)
@@ -135,6 +136,15 @@ the release test passed, you can commit the 7.7 branch again :)
 Select the released version in JIRA ```Projects/camunda bpmn/versions``` click Release and enter the release date.
 
 On this page you will find the link to the JIRA release notes.
+
+
+# Forward Security Reports
+
+Determine all security reports for which fixes have are released and forward them to 1) Thorben 2) Roman. They will then take care of publishing security notices. Find all such issues with the following JIRA query:
+
+```
+project = CAM AND fixVersion = <released version> AND type = "Security Report"
+```
 
 
 ## Publish the Enterprise Page
