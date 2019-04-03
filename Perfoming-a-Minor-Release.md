@@ -51,7 +51,7 @@ This is done on the release day:
 - [ ] [Release the Community Download Page](#release-the-community-download-page) (*)
 - [ ] [Release the Blog Post](#release-the-blog-post) (*)
 - [ ] [Publish the release on Twitter](#publish-the-release-on-twitter) (*+DM)
-- [ ] [Send Mailings](#send-mailings) (MS)
+- [ ] [Send Mailings](#send-mailings) (IK,MS)
 - [ ] [Make a Forum Announcement](#forum-announcement) (*)
 
 ## [Phase 4: After the Release](#phase-4)
@@ -740,7 +740,7 @@ If you get an out of office reply, tweet yourself by logging into the Camunda BP
 
 ## Send mailings
 
-Talk to Michael or Jakob to send the mailings.
+Talk to Ilias or Michael to send the mailings.
 
 ## Forum Announcement
 
