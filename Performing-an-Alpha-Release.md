@@ -19,7 +19,7 @@ Steps:
 - [ ] [Check Docker Images](#check-docker-images) (*)
 - [ ] [Release the blogpost](#release-the-blogpost) (TL, *)
 - [ ] [Publish the Enterprise Page](#publish-the-enterprise-page) (*)
-- [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (MS, TL)
+- [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (IK, MS, TL)
 - [ ] [Twitter](#twitter) (*, CM)
 - [ ] [Forum Announcement](#forum) (*)
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
@@ -27,7 +27,7 @@ Steps:
 Steps marked with (*) are to be performed by the "Release Manager".    
 MS = Michael Schöttes   
 TL = Thorben Lindhauer   
-SM = Sebastian Menski   
+IK = Ilias Kourtoudis  
 CM = Charley Mann
 
 # Make calendar appointments
@@ -462,7 +462,9 @@ https://ci.cambpm.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(e
 
 # Inform EE Customer (Mailchimp)
 
-Find a detailed instruction in confluence: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
+Notify Ilias Kourtoudis, that a new alpha has been released.
+
+Find a detailed instruction in confluence how to publish an enterprise release notification: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
 
 # Twitter
 
