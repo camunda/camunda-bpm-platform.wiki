@@ -54,7 +54,7 @@ The release presentation is done remotely via Zoom. Ask Kerstin Hebel to set up 
 
 ## **Build camunda BPM 7.9.0-alpha3**
 > 🕗  as the duration of the build lasts at least two hours, make sure to start it asap in the morning and keep in mind that it might fail. Make sure you have no other appointments on this day.
-> Audience: camundabpm@camunda.com
+> Audience: camundabpm@camunda.com, sre@camunda.com
 
 ## **Celebrate camunda BPM 7.9.0-alpha3**
 > Please see [Celebrate The Release](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#celebrate-the-release).
