@@ -39,7 +39,7 @@ Decide upon the exact date for the release day. How to find the release day:
 * Ask the optimize and modeler teams if they want to participate in the release presentation
 
 ## **Release presentation**
-The release presentation is done remotely via Zoom. Ask Kerstin Hebel to set up a Zoom meeting and obtain a shareable link. 
+The release presentation is done remotely via Zoom. Create a Zoom meeting for the presentation. Ask Backoffice for a pro account. 
 > 🕔 set a reminder on that date for the release presentation (~3 pm). Include the Zoom link in the invitation. Audience: alle@camunda.com. Location: none
 
 > 🕔 book a room for the team where we can hold the presentation. Audience: camundabpm@camunda.com Location: Any room with enough space.
@@ -53,7 +53,7 @@ The release presentation is done remotely via Zoom. Ask Kerstin Hebel to set up 
 > Audience: camundabpm@camunda.com 
 
 ## **Build camunda BPM 7.9.0-alpha3**
-> 🕗  as the duration of the build lasts at least two hours, make sure to start it asap in the morning and keep in mind that it might fail. Make sure you have no other appointments on this day.
+> 🕗  as the duration of the build lasts at least two hours, make sure to start it in the evening before the release and keep in mind that it might fail. Make sure you have no other appointments on the day of the release.
 > Audience: camundabpm@camunda.com, sre@camunda.com
 
 ## **Celebrate camunda BPM 7.9.0-alpha3**
