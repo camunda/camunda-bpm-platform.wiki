@@ -1,0 +1,25 @@
+Intro:
+
+* This document is currently a draft of the Camunda Runtime team.
+* We use it to gather ideas for rules and best practices around coding style
+* We will then discuss this in the team and our ultimate goal is to produce a checkstyle config plus best practices document out of this
+
+How to contribute: 
+
+* Please add ideas for the coding style below
+* Add your name to a point that you submit
+* Please do not edit points of other people => that's what the discussion is for :)
+* The list doesn't have to be exhaustive, especially regarding purely formal things
+* Rules: Things that must always be followed
+* Best Practices: Things that should be followed, but exceptions can be made
+
+---
+
+Rules:
+
+* Indentation is two spaces (Thorben)
+* In our "main" code base (so excluding tests, etc.), modifier `private` is not allowed for fields and methods; `protected` should be used instead (Thorben)
+
+Best Practices:
+
+* ..
