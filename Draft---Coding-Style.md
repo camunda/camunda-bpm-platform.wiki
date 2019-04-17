@@ -9,6 +9,7 @@ How to contribute:
 * Please add ideas for the coding style below
 * Add your name to a point that you submit
 * Please do not edit points of other people => that's what the discussion is for :)
+* It is fine to add a point that contradicts another point => that's what the discussion is for :)
 * The list doesn't have to be exhaustive, especially regarding purely formal things
 * Rules: Things that must always be followed
 * Best Practices: Things that should be followed, but exceptions can be made
