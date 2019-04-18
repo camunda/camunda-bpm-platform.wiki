@@ -23,6 +23,7 @@ Rules:
 * Names of `static final` member variables (class fields) are uppercase with words separated by underscores ("_")  (Tassilo)
 * Methods in a method chaining statement are on a separate line after the first method call. (Nikola)
 * Methods with more than 3 parameters have their parameters listed on separate lines. (Nikola)
+* Avoid constructors with more than 3 parameters; Use setters or add a static `from` method (Tassilo)
 
 Best Practices:
 
