@@ -24,3 +24,8 @@ Best Practices:
 * Query tests should assert the results, not only the count of results (Thorben)
 * If you need to scroll down to see the whole test, consider to break it down (Tassilo)
 * A test should always have at least one assertion (Thorben)
+* Use fluent AssertJ assertions (Tassilo)
+* If possible, use JUnit 4 conventions (e.g. test rule, exception rule) (Tassilo)
+* Write blackbox tests (Tassilo)
+  * Avoid to write tests that relay on internal API (e.g. for preparing a certain state)
+  * Avoid to test internal API
