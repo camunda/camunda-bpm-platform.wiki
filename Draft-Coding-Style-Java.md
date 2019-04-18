@@ -21,6 +21,8 @@ Rules:
 * Indentation is two spaces (Thorben)
 * In our "main" code base (so excluding tests, etc.), modifier `private` is not allowed for fields and methods; `protected` should be used instead (Thorben)
 * Names of `static final` member variables (class fields) are uppercase with words separated by underscores ("_")  (Tassilo)
+* Methods in a method chaining statement are on a separate line after the first method call. (Nikola)
+* Methods with more than 3 parameters have their parameters listed on separate lines. (Nikola)
 
 Best Practices:
 
