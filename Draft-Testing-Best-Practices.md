@@ -23,3 +23,4 @@ Best Practices:
 * A test should not make assertions in the `given` or `when` part; These things should be covered by other tests and the test remains concise and focused (Thorben)
 * The `when` part only triggers the code under test; Any lookup for results goes into the `then` part (Thorben)
 * Query tests should assert the results, not only the count of results (Thorben)
+* If you need to scroll down to see the whole test, consider to break it down (Tassilo)
