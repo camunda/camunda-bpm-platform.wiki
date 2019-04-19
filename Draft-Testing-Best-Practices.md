@@ -29,4 +29,5 @@ Best Practices:
 * Write blackbox tests based on public API (Tassilo)
   * Avoid to write tests that relay on internal API (e.g. for preparing a certain state)
   * Avoid to test internal API
+  * Each scenario that can be tested should be tested
 * Writing parameterized tests can be timesaving but if not well designed, readability deteriorates quickly (Tassilo)
