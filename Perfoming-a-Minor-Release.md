@@ -433,8 +433,6 @@ Next we need to adjust the URL rewrites. Please note the examples are given with
 +RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.12-SNAPSHOT [R=307,L]
  RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.11 [R=307,L]
  RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=307,L]
- # Manual without version
- RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
 ```
 
 Commit & push to master
