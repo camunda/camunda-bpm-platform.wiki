@@ -24,7 +24,7 @@ Rules:
 * Methods in a method chaining statement are on a separate line after the first method call. (Nikola)
 * Methods with more than 3 parameters have their parameters listed on separate lines. (Nikola)
 * Avoid constructors with more than 3 parameters; Use setters or add a static `from` method (Tassilo)
-* Use `@Override` annotations
+* Use `@Override` annotations (Thorben)
 
 Best Practices:
 
