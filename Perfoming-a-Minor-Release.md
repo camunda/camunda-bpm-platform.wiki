@@ -420,7 +420,7 @@ git push origin <branch-name>
 
 ### Adjust Redirects / URL rewrites
 
-Next we need to adjust the URL rewrites. First for stage. Go into the repository `camunda-docs-static`:
+Next we need to adjust the URL rewrites. Please note the examples are given with 7.11 release version and 7.12 next development. First for stage. Go into the repository `camunda-docs-static`:
 
 ```diff
 --- a/config/stage/.htaccess
@@ -429,10 +429,10 @@ Next we need to adjust the URL rewrites. First for stage. Go into the repository
  RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
 
  # Javadoc
--RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4-SNAPSHOT [R=301,L]
-+RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
- RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
- RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
+-RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.11-SNAPSHOT [R=307,L]
++RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.12-SNAPSHOT [R=307,L]
+ RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.11 [R=307,L]
+ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=307,L]
  # Manual without version
  RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
 ```
@@ -447,7 +447,7 @@ git push origin master
 This is all that needs to be done for stage. For live we need to set the new version as the default "stable version". However, we should not commit and push this directly to master since it will become visible right away. Instead we prepare a pull request:
 
 ```sh
-git checkout -b 7.4-release
+git checkout -b 7.11-release
 ```
 
 Perform the following edits:
@@ -455,32 +455,52 @@ Perform the following edits:
 ```diff
 --- a/config/live/.htaccess
 +++ b/config/live/.htaccess
-@@ -11,12 +11,12 @@ RewriteRule ^$ /manual/
- RewriteRule ^latest/api-references/java/ /manual/7.3/reference/javadoc/
-
+@@ -8,31 +8,31 @@ RewriteRule ^/?(.*) https://%{SERVER_NAME}/$1 [R=301,L]
+ RewriteRule ^$ /manual/
+ 
+ 
  # Javadoc
--RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4-SNAPSHOT [R=301,L]
-+RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.5-SNAPSHOT [R=301,L]
- RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.4 [R=301,L]
- RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=301,L]
-
- # Manual without version
--RewriteRule ^manual/$ /manual/7.3/ [R=301,L]
-+RewriteRule ^manual/$ /manual/7.4/ [R=301,L]
-
--# Redirect /manual/X to /manual/7.3 if folder X does not exits
-+# Redirect /manual/X to /manual/7.4 if folder X does not exits
- RewriteCond %{REQUEST_URI} ^/manual/([^/]+)
+-RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.11-SNAPSHOT [R=307,L]
++RewriteRule ^manual/develop/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.12-SNAPSHOT [R=307,L]
+ RewriteRule ^manual/latest/reference/javadoc/$ /javadoc/camunda-bpm-platform/7.11 [R=307,L]
+ RewriteRule ^manual/([^/]+)/reference/javadoc/$ /javadoc/camunda-bpm-platform/$1 [R=307,L]
+ 
+ # manual without version
+-RewriteRule ^manual/?$ /manual/7.10/ [R=307,L]
++RewriteRule ^manual/?$ /manual/7.11/ [R=307,L]
+ 
+-RewriteCond %{REQUEST_URI} ^/manual((?!7.10/)[^/]+)
++RewriteCond %{REQUEST_URI} ^/manual((?!7.11/)[^/]+)
  RewriteCond %{DOCUMENT_ROOT}/manual/%1 !-d
--RewriteRule ^manual/(.*) /manual/7.3/$1 [R=301,L]
-+RewriteRule ^manual/(.*) /manual/7.4/$1 [R=301,L]
+-RewriteRule ^manual/(.*) /manual/7.10/ [R=307,L]
++RewriteRule ^manual/(.*) /manual/7.11/ [R=307,L]
+ 
+- # Redirect /manual/X to /manual/7.10/X if folder X does not exist but 7.10/X does
+-RewriteCond %{REQUEST_URI} ^/manual/((?!7.10/)[^/]+)
++ # Redirect /manual/X to /manual/7.11/X if folder X does not exist but 7.11/X does
++RewriteCond %{REQUEST_URI} ^/manual/((?!7.11/)[^/]+)
+ RewriteCond %{DOCUMENT_ROOT}/manual/%1 !-d
+-RewriteCond %{DOCUMENT_ROOT}/manual/7.10/%1 -d
+-RewriteRule ^manual/(.*) /manual/7.10/$1 [R=307,L]
++RewriteCond %{DOCUMENT_ROOT}/manual/7.11/%1 -d
++RewriteRule ^manual/(.*) /manual/7.11/$1 [R=307,L]
+ 
+-# Redirect /manual/X/Y to /manual/7.10/Y if folder X does not exist but 7.10/Y does
+-RewriteCond %{REQUEST_URI} ^/manual/((?!7.10/?)[^/]+)(/[^/]+)?
++# Redirect /manual/X/Y to /manual/7.11/Y if folder X does not exist but 7.11/Y does
++RewriteCond %{REQUEST_URI} ^/manual/((?!7.11/?)[^/]+)(/[^/]+)?
+ RewriteCond %{DOCUMENT_ROOT}/manual/%1 !-d
+-RewriteCond %{DOCUMENT_ROOT}/manual/7.10%2 -d
+-RewriteRule ^manual/[^/]+(/[^/]+(?:/.*))? /manual/7.10$1 [R=307,L]
++RewriteCond %{DOCUMENT_ROOT}/manual/7.11%2 -d
++RewriteRule ^manual/[^/]+(/[^/]+(?:/.*))? /manual/7.11$1 [R=307,L]
 ```
 
 commit and push to branch:
 
 ```sh
-git commit -a -m "chore(release): set 7.4 as default version"
-git push origin 7.4-release
+git commit -a -m "chore(release): set 7.11 as default version"
+git push origin 7.11-release
 ```
 
 Merge this branch into master on the release day.
