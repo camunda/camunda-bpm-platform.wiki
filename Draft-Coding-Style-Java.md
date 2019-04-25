@@ -25,6 +25,7 @@ Rules:
 * Methods with more than 3 parameters have their parameters listed on separate lines. (Nikola)
 * Avoid constructors with more than 3 parameters; Use setters or add a static `from` method (Tassilo)
 * Use `@Override` annotations (Thorben)
+* Do not use `@author` tags (Thorben)
 
 Best Practices:
 
