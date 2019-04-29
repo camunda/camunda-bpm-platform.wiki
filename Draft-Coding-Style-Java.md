@@ -26,6 +26,7 @@ Rules:
 * Avoid constructors with more than 3 parameters; Use setters or add a static `from` method (Tassilo)
 * Use `@Override` annotations (Thorben)
 * Do not use `@author` tags (Thorben)
+* Do not use star imports (Tassilo)
 
 Best Practices:
 
