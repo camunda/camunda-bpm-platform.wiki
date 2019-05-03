@@ -120,10 +120,8 @@ Click Build.
 Wait for the following jobs to turn green before continuing with the next step (check e.g. [here](https://release.cambpm.camunda.cloud/view/Release-Master/builds)):
 
 
-* 7.9/MASTER-RELEASE-upload-artifacts
-* 7.9/MASTER-RELEASE-virus-scan-camunda-bpm-artifacts
-* 7.9/MASTER-RELEASE-upload-artifacts-EE
-* 7.9/MASTER-RELEASE-virus-scan-camunda-bpm-EE-artifacts
+* 7.9-RELEASE-build-camunda-bpm-tags
+* 7.9-RELEASE-build-EE-nightly-tags
 
 Please also check that there are no issues at the jenkins 'Release' build (see [here](https://hq2.camunda.com/broken)).
 
