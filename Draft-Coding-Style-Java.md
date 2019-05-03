@@ -27,6 +27,7 @@ Rules:
 * Use `@Override` annotations (Thorben)
 * Do not use `@author` tags (Thorben)
 * Do not use star imports (Tassilo)
+* No unused imports (Thorben)
 
 Best Practices:
 
