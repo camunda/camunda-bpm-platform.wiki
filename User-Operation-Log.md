@@ -1,4 +1,4 @@
-# User Operation Log Overview
+# Overview of logged actions
 This site provides a detailed overview on all user operation logs that are created by the engine. 
 
 It also links the logs to the Java API methods and their implementing Command classes.
