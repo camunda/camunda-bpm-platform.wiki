@@ -12,6 +12,8 @@ The Camunda Engine uses SQL databases as storage backend so it is necessary to d
 ## Development
 The `create` and `drop` scripts contain all necessary logic to create the required schema for the Engine and Identity mechanism. This includes the creation and deletion of tables, foreign keys and indexes.
 
+All `create` scripts must update the `ACT_GE_SCHEMA_LOG` table by adding a new entry. `insert into ACT_GE_SCHEMA_LOG values ('0', CURRENT_TIMESTAMP, '<schema-version>');` Replace `<schema-version>` with the current version of the engine.
+
 ## Naming
 The naming convention for creating a `create`/`drop` script is:
 
@@ -33,7 +35,7 @@ The `create` and `drop` scripts are tested using the Engine [testsuite](https://
 During the tests, the scripts are executed through the engine to create the necessary tables before testing and dropping them afterward.
 
 ## Location
-The existing `create` and `drop` scripts for the Engine can be found [here](https://github.com/camunda/camunda-bpm-platform/tree/master/engine/src/main/resources/org/camunda/bpm/engine/db).
+The existing `create` and `drop` scripts for the Engine can be found [here].
 
 # Upgrade Scripts
 
@@ -86,20 +88,22 @@ To create a patch level script, follow these guidelines:
 1. Identify which database and Camunda BPM patch versions are affected.
 
 2. Following the [naming rule](ref:#sql-scripts-patch-sql-scripts-naming-convention)
-  1. Create the corresponding patch scripts with the fix for each affected minor version branch. Start by creating them on `master` in the `upgrade`-folder of the distribution located [here].
+    1. Create the corresponding patch scripts with the fix for each affected minor version branch. Start by creating them on `master` in the `upgrade`-folder of the distribution located [here].
 If `master` is affected too, the patch for it will be done in the `create` and `drop` scripts only. Because it is not yet released, database changes are not done in a patch script.
-  2. Add the fix to the `create` and `drop` scripts of each affected database on each minor version branch, except `master` where it is already done through the `create` scripts.
-  3. Make sure you have added **all** patch scripts for **all** versions on master in the `upgrade`-folder. On **each** minor version branch, only patch scripts are added which **belong to the version of the minor branch and previously released minor versions**.
+    2. Add the fix to the `create` and `drop` scripts of each affected database on each minor version branch, except `master` where it is already done through the `create` scripts.
+    3. Make sure you have added **all** patch scripts for **all** versions on master in the `upgrade`-folder. On **each** minor version branch, only patch scripts are added which **belong to the version of the minor branch and previously released minor versions**.
 E.g., on `master`, all patch scripts are available. On `7.2`, only patch scripts affecting `7.2` and lower minor versions are available, i.e., `7.1` and `7.0`. On `7.1`, only patch scripts regarding `7.1` and lower are available.
-  4. For each `patch` script it is necessary to update the table `ACT_GE_SCHEMA_LOG` by adding a new entry. `insert into ACT_GE_SCHEMA_LOG values ('<next-id>', CURRENT_TIMESTAMP, '<target-schema-version>');` Replace `<next-id>` with the id of the last entry incremented 100 (to have some room for patches in between). Also replace `<target-schema-version>` with the target version of the upgrade script.
+    4. For each `patch` script it is necessary to update the table `ACT_GE_SCHEMA_LOG` by adding a new entry. `insert into ACT_GE_SCHEMA_LOG values ('<next-id>', CURRENT_TIMESTAMP, '<target-schema-version>');` Replace `<next-id>` with the id of the last entry incremented 100 (to have some room for patches in between). Also replace `<target-schema-version>` with the target version of the `upgrade` script.
+
 3. To get the testing right, some modifications must be done to the `patch-new-schema` section of the `sql-maven-plugin` and the `generate-test-resources` phase configuration of the `maven-antrun-plugin` in the [database upgrade] and [instance migration] tests.
-  1. Regarding the `maven-antrun-plugin`, it is necessary to add a `touch` command for the patch script of the branch you are currently working on. This action generates a `dummy` patch file during testing for databases where no patch is required.
-  2. The `sql-maven-plugin` is responsible for creating the old schema of the previous minor version, patching the old schema, upgrading to the new minor version, patching the new minor version and finally dropping the schema after the tests.
+    1. Regarding the `maven-antrun-plugin`, it is necessary to add a `touch` command for the patch script of the branch you are currently working on. This action generates a `dummy` patch file during testing for databases where no patch is required.
+    2. The `sql-maven-plugin` is responsible for creating the old schema of the previous minor version, patching the old schema, upgrading to the new minor version, patching the new minor version and finally dropping the schema after the tests.
 **BUT** you only have to do a manual modification if the bug is not also
 present in the previous minor version. If the bug is present in the previous
 minor version it is automatically applied in the `patch-old-schema` execution
 of the `pom.xml`. If this is not the case you have to add it manually to the
 `patch-new-schema` execution of the `pom.xml`.
+
 4. Document the new patch level scripts by adding them to the list of [available SQL Patch scripts](ref:/guides/migration-guide/#patch-level-upgrade-upgrade-your-database-available-sql-patch-scripts) in the migration guide.
 Describe for each patch script file: Affected Camunda BPM minor version, the full name of the patch file, a description what it fixes, the affected databases and a link to the concrete CAM issue in our issue tracker.
 If the **same** fix is in multiple patch scripts, e.g., on different branches, then also **mention** those patch scripts. This is **important**, so the users know that they may have already applied the fix through another patch script from a previous minor version branch.
@@ -113,16 +117,16 @@ The context:
 Steps:
 1. Identify the affected database and Camunda BPM minor versions:
 
-  1. Affected database is `db2`
-  2. Affected versions are `7.1.9`, `7.2.4` and `7.3.0-SNAPSHOT`
+    1. Affected database is `db2`
+    2. Affected versions are `7.1.9`, `7.2.4` and `7.3.0-SNAPSHOT`
 
 2. Creation of the corresponding patch scripts for each affected branch:
-  1. For `7.2`, create the patch file `db2_engine_7.2_patch_7.2.4_to_7.2.5.sql`. For `7.1`, create the patch file `db2_engine_7.1_patch_7.1.9_to_7.1.10.sql`.
+    1. For `7.2`, create the patch file `db2_engine_7.2_patch_7.2.4_to_7.2.5.sql`. For `7.1`, create the patch file `db2_engine_7.1_patch_7.1.9_to_7.1.10.sql`.
 Put all created patch scripts into the `upgrade`-folder on `master`.
 Since `master` is also affected, the fix for it has to be done in the `activiti.db2.create.engine.sql` and `activiti.db2.drop.engine.sql` scripts.
-  2. Add fix to the `activiti.db2.create.engine.sql` and `activiti.db2.drop.engine.sql` on `master`, `7.2` and `7.1` branches.
-  3. Add update of `ACT_GE_SCHEMA_LOG` by adding a new entry with incremented id and script specific target version. In this case, the target versions would be `7.1.10` and `7.2.5`
-  4. Overview of the new files on each affected branch in the `upgrade`-folder:
+    2. Add fix to the `activiti.db2.create.engine.sql` and `activiti.db2.drop.engine.sql` on `master`, `7.2` and `7.1` branches.
+    3. Add update of `ACT_GE_SCHEMA_LOG` by adding a new entry with incremented id and script specific target version. In this case, the target versions would be `7.1.10` and `7.2.5`
+    4. Overview of the new files on each affected branch in the `upgrade`-folder:
 `master`'s `upgrade`-folder now looks like this:
 ```
 upgrade
@@ -196,7 +200,7 @@ For the patch script fixing 7.2.4, following values are added:
 
 
 ## Naming
-As with `upgrade` scripts the naming rule for `patch` scripts must be strictly followed. This is because the file names are parsed to determine the latest database schema version. The naming rule for creating an `upgrade` script is:
+As with `upgrade` scripts the naming rule for `patch` scripts must strictly be followed. This is because the file names are parsed to determine the latest database schema version. The naming rule for creating an `upgrade` script is:
 
 ```
 ${database_type}_${purpose}_${minor_version}_patch_${patch_version_with_bug}_to_${fix_patch_version}.sql
