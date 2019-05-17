@@ -181,6 +181,33 @@ For each application server one developer should perform a test. Download the re
 6.7 Perform a process instance modification  
 6.8 Add a variable to the process instance  
 
+#### Testing with Spring Boot
+Use the spring-boot-example [example webapp ee](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-webapp-ee) as test scenario.  
+
+Check out compatible versions for the release --> [Spring Boot Version Compatibility](https://docs.camunda.org/manual/develop/user-guide/spring-boot-integration/version-compatibility/).  
+
+Change the pom.xml file:
+```
+<properties>
+  <camunda.version>7.11.0-alpha5</camunda.version>
+  <spring.boot.version>2.1.4.RELEASE</spring.boot.version>
+  <camunda.spring.boot.starter.version>3.3.0-SNAPSHOT</camunda.spring.boot.starter.version>
+</properties>
+```
+
+
+Enable Groovy Script Engine if necessary
+
+```
+<!-- https://mvnrepository.com/artifact/org.codehaus.groovy/groovy-jsr223 -->
+<dependency>
+    <groupId>org.codehaus.groovy</groupId>
+    <artifactId>groovy-jsr223</artifactId>
+    <version>2.4.13</version>
+</dependency>
+```
+
+
 ### Release Specific Test
 According to the implemented feature topics choose some of the new feature to to test them manually. 
 If you don't know wich fixes are worth the effort use the following rule of thumb: 
