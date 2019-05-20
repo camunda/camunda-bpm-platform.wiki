@@ -28,6 +28,9 @@ Rules:
 * Do not use `@author` tags (Thorben)
 * Do not use star imports (Tassilo)
 * No unused imports (Thorben)
+* No warnings should be committed (Miklas)
+  * Eclipse/IntelliJ settings that produce the same amount of warnings should be used
+* Cyclomatic Complexity check (Miklas)
 
 Best Practices:
 
