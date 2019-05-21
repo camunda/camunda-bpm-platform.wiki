@@ -79,6 +79,7 @@ Test and adjust the existing Camunda BPM Examples for the new minor release. Do 
 * Clone the Git Repository https://github.com/camunda/camunda-bpm-examples
 * Adjust the `camunda-version` in the Maven `pom.xml` of the current example
 * Follow the README of the current example to test it
+* Adjust the links of the README to point to the new version of the docs (ex.: `https://docs.camunda.org/manual/7.11`)
 * Push the changes to the master branch
 * Do the steps before for all examples
 * Add the new tag to the overview [README](https://github.com/camunda/camunda-bpm-examples/blob/master/README.md) and push it to master
