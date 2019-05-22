@@ -45,7 +45,7 @@ This is done on the release day:
 - [ ] [Release Javadocs](#release-javadocs) (*)
 - [ ] [Release the Staged Docs](#release-the-staged-docs) (*)
 - [ ] [Push Redirects / URL rewrites adjustments](#push-redirects--url-rewrites-adjustments) (*)
-- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (RS)
+- [ ] [Adjust Google Custom Search Engine](#adjust-google-custom-search-engine) (DM)
 - [ ] [Release the Getting Started](#release-the-getting-started) (*)
 - [ ] [Release the Enterprise Download Page](#release-the-enterprise-download-page) (*)
 - [ ] [Release the Community Download Page](#release-the-community-download-page) (*)
