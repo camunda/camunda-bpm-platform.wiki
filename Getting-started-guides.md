@@ -26,11 +26,6 @@ git l Bonus # for camunda-get-started-spring repository
 - If everything works after releasing the artifacts you can simply trigger the following jenkins job, keep in mind to adjust the versions of it:
 https://release.cambpm.camunda.cloud/job/maintenance/job/update-get-started-poms/
 
-# Changes to the `Java` source files
-In case changes to the `Java` source files are needed, always set the current year as the last year in the license header's "Copyright" line and do a [manual change](#in-case-manual-changes-are-needed). For example, for 2018 we should set:
-
-Copyright © 2013-**2018** camunda services GmbH and ...
-
 # In case manual changes are needed
 First pull all of the latest changes
 ```
