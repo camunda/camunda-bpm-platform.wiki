@@ -689,7 +689,7 @@ git push origin master
 
 ## Adjust Google Custom Search Engine
 
-Talk to Roman
+Talk to Daniel
 https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
 ## Release the Getting Started
