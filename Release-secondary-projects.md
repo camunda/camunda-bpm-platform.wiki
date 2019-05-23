@@ -11,7 +11,7 @@ This process is valid for the sideprojects as well:
 
 The following example is for camunda-spin project.
 
-## Minor release
+## Minor/Alpha release
 
 ### Adjust platform version
 When releasing minor version of side project, we should always include the latest minor version of Camunda BPM available at this moment. For this, check the camunda.version property in pom.xml of corresponded project.
@@ -49,6 +49,10 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 * Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Accounts)
 * On the left side, click on the 'Staging Repositories' link.
 * After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
+
+### Release JIRA
+
+Follow the steps in the [Minor Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#release-jira) or [Alpha Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#release-jira).
 
 *For Example:*  
 
@@ -95,3 +99,5 @@ For sideprojects, a version adjustment must be performed, example: https://githu
 
 Hint: It takes about two hours until the artifacts are searchable on Maven Central.
 
+
+5. Release JIRA: Follow the steps in the [Patch Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Patch-Release#release-the-patch-version-in-jira).
