@@ -16,6 +16,7 @@ These tasks can be done within the two weeks before the release:
 - [ ] [Request the new license book from Ulrike](#request-the-new-license-book) (RS)
 - [ ] [Adjust and migrate Getting Started guides](#adjust-and-migrate-getting-started-guides) (*)
 - [ ] [Adjust and migrate Examples](#adjust-and-migrate-examples) (*)
+- [ ] [Adjust and migrate unit testing template](#adjust-and-migrate-unit-testing-template) (*)
 - [ ] [Write Update Guide](#write-update-guide) (*)
 - [ ] [Test standalone webapps](#test-standalone-webapps) (*)
 - [ ] [Stage a Blogpost](#stage-the-blog-post) (*)
@@ -89,6 +90,10 @@ Optional: Create a new branch for the minor release to push all the changes to t
 
 ### Changes to the `Java` source files in the examples
 Make sure the files contain a valid license header.
+
+## Adjust and migrate unit testing template
+
+Bump the Camunda version in https://github.com/camunda/camunda-engine-unittest
 
 ## Write Update Guide
 
