@@ -50,9 +50,6 @@ We have several CI jobs which upload artifacts to Maven Central into their stagi
 * On the left side, click on the 'Staging Repositories' link.
 * After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
 
-### Release JIRA
-
-Follow the steps in the [Minor Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#release-jira) or [Alpha Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#release-jira).
 
 *For Example:*  
 
@@ -62,6 +59,10 @@ Follow the steps in the [Minor Release Guide](https://github.com/camunda/camunda
 * Done.
 
 Hint: It takes about two hours until the artifacts are searchable on Maven Central.
+
+### Release JIRA
+
+Follow the steps in the [Minor Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#release-jira) or [Alpha Release Guide](https://github.com/camunda/camunda-bpm-platform/wiki/Performing-an-Alpha-Release#release-jira).
 
 ## Patch release 
 
