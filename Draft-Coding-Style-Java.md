@@ -33,5 +33,7 @@ Rules:
 * Cyclomatic Complexity check (Miklas)
 
 Best Practices:
-
+* committing guidelines:
+  * when to use chore/feat/fix/...
+  * what to use in brackets (engine/rest/engine-rest/...)
 * ..
