@@ -31,6 +31,8 @@ Rules:
 * No warnings should be committed (Miklas)
   * Eclipse/IntelliJ settings that produce the same amount of warnings should be used
 * Cyclomatic Complexity check (Miklas)
+* Use highest possible syntax level (Tassilo)
+  * For Java 7 this means Diamond Operator, try-with-resources, underscores in numeric literals
 
 Best Practices:
 * committing guidelines:
