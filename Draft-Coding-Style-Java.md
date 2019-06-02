@@ -33,6 +33,7 @@ Rules:
 * Cyclomatic Complexity check (Miklas)
 * Use highest possible syntax level (Tassilo)
   * For Java 7 this means Diamond Operator, try-with-resources, underscores in numeric literals
+* Avoid modifiers: `public` (methods / fields), `static` (fields) & `final` (fields) in interfaces; These are redundant (Tassilo)
 
 Best Practices:
 * committing guidelines:
