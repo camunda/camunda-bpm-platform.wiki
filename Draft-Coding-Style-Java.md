@@ -45,4 +45,5 @@ Best Practices:
 * committing guidelines:
   * when to use chore/feat/fix/...
   * what to use in brackets (engine/rest/engine-rest/...)
+* utilize a plug-in like CheckStyle to allow the IDE to help enforce our coding style across IDEs (https://checkstyle.org/) (Chris)
 * ..
