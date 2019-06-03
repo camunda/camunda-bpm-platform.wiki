@@ -34,7 +34,7 @@ Rules:
 * Use highest possible syntax level (Tassilo)
   * For Java 7 this means Diamond Operator, try-with-resources, underscores in numeric literals
 * Avoid interface modifiers: `public` (methods / fields), `static` (fields) & `final` (fields); These are redundant (Tassilo)
-* Bracket placement:
+* Bracket placement: (Thorben)
 ```java
 if (<expr>) {
   ..
