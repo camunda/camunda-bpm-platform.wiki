@@ -45,6 +45,8 @@ These scripts contain all necessary schema changes to upgrade the existing schem
 ## Development
 The `upgrade` scripts contain all necessary logic to create the required schema for the Engine and Identity mechanism. This includes the creation and deletion of tables, foreign keys, and indexes.
 
+All `upgrade` scripts must update the `ACT_GE_SCHEMA_LOG` table by adding a new entry. `insert into ACT_GE_SCHEMA_LOG values ('<next-id>', CURRENT_TIMESTAMP, '<schema-version>');` Replace `<schema-version>` with the current version of the engine and `<next-id>` with the id of the previous entry incremented by 100. This ensures there is enough space for changes introduced with patches.
+
 ## Naming
 Other than for the `create`/`drop` scripts the naming of `upgrade` scripts must strictly follow a rule. This is because the file names are parsed to determine the latest database schema version. The naming rule for creating an `upgrade` script is:
 
@@ -93,7 +95,7 @@ If `master` is affected too, the patch for it will be done in the `create` and `
     2. Add the fix to the `create` and `drop` scripts of each affected database on each minor version branch, except `master` where it is already done through the `create` scripts.
     3. Make sure you have added **all** patch scripts for **all** versions on master in the `upgrade`-folder. On **each** minor version branch, only patch scripts are added which **belong to the version of the minor branch and previously released minor versions**.
 E.g., on `master`, all patch scripts are available. On `7.2`, only patch scripts affecting `7.2` and lower minor versions are available, i.e., `7.1` and `7.0`. On `7.1`, only patch scripts regarding `7.1` and lower are available.
-    4. For each `patch` script it is necessary to update the table `ACT_GE_SCHEMA_LOG` by adding a new entry. `insert into ACT_GE_SCHEMA_LOG values ('<next-id>', CURRENT_TIMESTAMP, '<target-schema-version>');` Replace `<next-id>` with the id of the last entry incremented 100 (to have some room for patches in between). Also replace `<target-schema-version>` with the target version of the `upgrade` script.
+    4. For each `patch` script it is necessary to update the table `ACT_GE_SCHEMA_LOG` by adding a new entry. `insert into ACT_GE_SCHEMA_LOG values ('<next-id>', CURRENT_TIMESTAMP, '<target-schema-version>');` Replace `<next-id>` with the id of the last entry incremented by 1. Also replace `<target-schema-version>` with the target version of the `upgrade` script.
 
 3. To get the testing right, some modifications must be done to the `patch-new-schema` section of the `sql-maven-plugin` and the `generate-test-resources` phase configuration of the `maven-antrun-plugin` in the [database upgrade] and [instance migration] tests.
     1. Regarding the `maven-antrun-plugin`, it is necessary to add a `touch` command for the patch script of the branch you are currently working on. This action generates a `dummy` patch file during testing for databases where no patch is required.
