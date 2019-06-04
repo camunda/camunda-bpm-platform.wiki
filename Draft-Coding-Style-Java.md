@@ -40,6 +40,7 @@ if (<expr>) {
   ..
 }
 ```
+* Always use a `default` branch in `switch-case` statements (Tobias)
 
 Best Practices:
 * committing guidelines:
