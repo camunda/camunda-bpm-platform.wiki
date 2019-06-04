@@ -32,3 +32,4 @@ Best Practices:
   * Each scenario that can be tested should be tested
 * Writing parameterized tests can be timesaving but if not well designed, readability deteriorates quickly (Tassilo)
 * A test method name should always begin with the word `should` (Thorben)
+* Order of annotations to be determined? (Yana)
