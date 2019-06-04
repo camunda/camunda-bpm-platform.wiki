@@ -2,7 +2,7 @@
 
 * These are the coding style guidelines that should be used for writing Java code
 * Rules must always be followed
-* Best practives should be followed, but exceptions can be madedocument out of this
+* Best practives should be followed, but exceptions can be made
 
 ## Rules:
 
