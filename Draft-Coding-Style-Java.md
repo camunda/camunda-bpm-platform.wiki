@@ -69,7 +69,7 @@ return new MyClass() {
 * use the recommended order of modifiers: ```public protected private abstract default static final transient volatile synchronized native strictfp``` (Tobias)
 
 Best Practices:
-* committing guidelines:
+* committing guidelines: (Miklas)
   * when to use chore/feat/fix/...
   * what to use in brackets (engine/rest/engine-rest/...)
 * utilize a plug-in like CheckStyle to allow the IDE to help enforce our coding style across IDEs (https://checkstyle.org/) (Chris)
