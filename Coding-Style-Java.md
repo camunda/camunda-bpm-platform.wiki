@@ -12,7 +12,7 @@
 * Indentation for chaining method calls on new lines is four spaces
 * No trailing whitespace; no whitespace on empty lines
 * Lines of code must not exceed 100 characters
-* If method signatures exceed 100 characters, each parameter must be on a new line
+* If lines with method signatures exceed 100 characters, each parameter must be on a new line
 * Bracket placement: [Kernighan and Ritchie style](https://en.wikipedia.org/wiki/Indentation_style#K&R_style) ("Egyptian brackets") for nonempty blocks and block-like constructs; plus: opening brackets of classes and methods go on the same line as the declaration
 ```java
 return new MyClass() {
