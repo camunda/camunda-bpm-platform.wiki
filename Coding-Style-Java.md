@@ -9,6 +9,8 @@
 ### General Formatting
 
 * Indentation is two spaces
+* Indentation for chaining method calls on new lines is four spaces
+* No trailing whitespace; no whitespace on empty lines
 * Lines of code must not exceed 100 characters
 * If method signatures exceed 100 characters, each parameter must be on a new line
 * Bracket placement: [Kernighan and Ritchie style](https://en.wikipedia.org/wiki/Indentation_style#K&R_style) ("Egyptian brackets") for nonempty blocks and block-like constructs; plus: opening brackets of classes and methods go on the same line as the declaration
@@ -30,6 +32,8 @@ return new MyClass() {
   }
 };
 ```
+* Local variables must be declared close to their first usage, not at the beginning of the block
+* Names of static final member variables (class fields) are uppercase with words separated by underscores ("_"); All other variable names are camel case
 
 ### Files
 
@@ -45,6 +49,7 @@ return new MyClass() {
   * Methods, fields and classes: Above the declaration, one annotation per line
   * Method parameters and local variables: On the same line
 * Always use a default branch in switch-case statements, may be omitted for switch statements on enums if all values are used
+* Use the recommended order of modifiers: `public protected private abstract default static final transient volatile synchronized native strictfp`
 
 ### Java Language Features
 
@@ -56,12 +61,6 @@ return new MyClass() {
 * All unused imports must be removed
 * Static imports in a single block
 * Non-static imports in a single block, divided from static imports by a blank line
-
-* Local variables must be declared close to their fist usage, not at the beginning of the block
-* Use the recommended order of modifiers: `public protected private abstract default static final transient volatile synchronized native strictfp`
-* No trailing whitespace; no whitespace on empty lines
-* Indentation for chaining method calls on new lines is four spaces
-* Names of static final member variables (class fields) are uppercase with words separated by underscores ("_"); All other variable names are camel case
 
 ### Need exact proposal:
 
