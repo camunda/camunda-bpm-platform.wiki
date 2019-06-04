@@ -18,7 +18,8 @@ Rules:
 * Bracket placement: [Kernighan and Ritchie style](https://en.wikipedia.org/wiki/Indentation_style#K&R_style) ("Egyptian brackets") for nonempty blocks and block-like constructs; plus: opening brackets of classes and methods go on the same line as the declaration
 ```java
 return new MyClass() {
-  @Override public void method() {
+  @Override 
+  public void method() {
     if (condition()) {
       try {
         something();
