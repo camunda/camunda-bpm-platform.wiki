@@ -22,6 +22,7 @@ Rules:
 * In our "main" code base (so excluding tests, etc.), modifier `private` is not allowed for fields and methods; `protected` should be used instead (Thorben)
 * Names of `static final` member variables (class fields) are uppercase with words separated by underscores ("_");  All other variable names are camel case  (Tassilo)
 * Methods in a method chaining statement are on a separate line after the first method call. (Nikola)
+* Indentation for those chaining lines is four spaces (Tobias)
 * Methods with more than 3 parameters have their parameters listed on separate lines. (Nikola)
 * Avoid constructors with more than 3 parameters; Use setters or add a static `from` method (Tassilo)
 * Use `@Override` annotations (Thorben)
@@ -40,7 +41,32 @@ if (<expr>) {
   ..
 }
 ```
-* Always use a `default` branch in `switch-case` statements (Tobias)
+* Bracket placement overall in Kernighan and Ritchie style ("Egyptian brackets") for nonempty blocks and block-like constructs (Tobias)
+```java
+return new MyClass() {
+  @Override public void method() {
+    if (condition()) {
+      try {
+        something();
+      } catch (ProblemException e) {
+        recover();
+      }
+    } else if (otherCondition()) {
+      somethingElse();
+    } else {
+      lastThing();
+    }
+  }
+};
+```
+* Always use a `default` branch in `switch-case` statements, MAY be omitted for switch statements on enums if ALL values are used (Tobias)
+* Everyone should use the same encoding (UTF-8?) (Tobias)
+* Everyone should commit the same line endings (Tobias)
+* Import order: (Tobias)
+    1. static imports in a single block
+    2. non-static imports in a single block, divided from static imports by a blank line
+* variables are declared close to its fist usage, not at the beginning of their block (Tobias)
+* use the recommended order of modifiers: ```public protected private abstract default static final transient volatile synchronized native strictfp``` (Tobias)
 
 Best Practices:
 * committing guidelines:
