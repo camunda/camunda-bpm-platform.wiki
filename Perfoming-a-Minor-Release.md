@@ -75,11 +75,11 @@ This is done on the release day:
 
 # Phase 1
 
-## Request the new license book (EM)
+## Request the new license book
 
 Ask Ulrike to create the new license book. When received, put it to [`distro/license-book`](https://github.com/camunda/camunda-bpm-platform/tree/master/distro/license-book) folder.
 
-## Prepare test plan (* + QA)
+## Prepare test plan
 
 Set a meeting with QA to prepare a test plan for the manual testing of the release:
 1. Pick which features to test by looking at the [Confluence Roadmap list](https://app.camunda.com/confluence/display/camBPM/Roadmap+Camunda+BPM)
@@ -88,14 +88,15 @@ Set a meeting with QA to prepare a test plan for the manual testing of the relea
   * The spreadsheet should include all the possible variations for a testing environment setup (App Server + DB + JDK + OS + Browser)
 3. Check if there are any new supported environments (ex. new Database Versions) and if they are available for testing through [Portainer](https://hq2.camunda.com/portainer/#/templates/).
   - If there is an environment missing, ask SRE to provide it.
-## Adjust and migrate Getting Started guides (*)
+
+## Adjust and migrate Getting Started guides
       
 Follow the procedure here:
 https://github.com/camunda/camunda-bpm-platform/wiki/Getting-started-guides
 
 Keep in mind that the platform version in the `pom.xml` files should be adjusted only for testing. Only commit changes that are needed for the Guides to be functional. The platform version will be permanently adjusted through a Jenkins job at a later phase of the Release process.
 
-## Adjust and migrate Examples (*)
+## Adjust and migrate Examples
 
 Test and adjust the existing Camunda BPM Examples for the new minor release. Do the following steps for this.
 
@@ -114,11 +115,11 @@ Test and adjust the existing Camunda BPM Examples for the new minor release. Do 
 ### Changes to the `Java` source files in the examples
 Make sure the files contain a valid license header.
 
-## Adjust and migrate unit testing template (*)
+## Adjust and migrate unit testing template
 
 Bump the Camunda version in https://github.com/camunda/camunda-engine-unittest
 
-## Write Update Guide (*)
+## Write Update Guide
 
 Document the steps which are necessary to update from Camunda BPM 7.11.x to 7.12.0 for the different application server.
 
@@ -126,7 +127,7 @@ Document the steps which are necessary to update from Camunda BPM 7.11.x to 7.12
 * Create a new folder `711-to-712` under `content/minor`
 * Describe the different steps for the current application server in an own file.
 
-## Stage the blog post (*)
+## Stage the blog post
 
 #### 1. Update the 'master' and create a branch 7.12.0 on the [blog repository](https://github.com/camunda/blog.camunda.org).
 
@@ -146,7 +147,7 @@ git push origin 7.12.0
 
 #### 3. Ask TL to write the blog post.
 
-## Release all secondary Camunda projects (*)
+## Release all secondary Camunda projects
 
 1. Check the [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml#L34-L43), if there are secondary projects with an alpha/snapshot version.
 2. If that's the case we need to release them. Follow this [procedure](https://github.com/camunda/camunda-bpm-platform/wiki/Release-secondary-projects)
@@ -158,7 +159,7 @@ When releasing a secondary project, other secondary projects might have cross-re
 * connect
 * engine
 
-## Update the Entity Relationship Diagrams (*)
+## Update the Entity Relationship Diagrams
 
 1. Go to the [database upgrade scripts](https://github.com/camunda/camunda-bpm-platform/tree/master/engine/src/main/resources/org/camunda/bpm/engine/db/create) and check what changed in the database structure.
 2. Create ERDs for the new version by copying the last version ERDs (ex. erd-bpmn_7.12.mwb from a copy of erd-bpmn_7.12.mwb). Then update the new ERDs accordingly.
@@ -172,7 +173,7 @@ When releasing a secondary project, other secondary projects might have cross-re
 
 # Phase 2
 
-## Check Preconditions (*)
+## Check Preconditions
 
 - There are no Snapshot dependencies to secondary projects like Spin Connect (check [bom](https://github.com/camunda/camunda-bpm-platform/blob/master/bom/pom.xml) for snapshot dependencies)
 - There are no code problems ([check ci](https://hq2.camunda.com/broken) section "master")
@@ -186,7 +187,7 @@ please stop pushing to master since we are going to build the 7.x release.
 ```
 *Keep in mind that staged artifacts are kept up to 6 days, arrange the build no more than 6 days before the official release.
 
-## Trigger the Release Build (*)
+## Trigger the Release Build
 
 Open the following URL in Jenkins:
 https://release.cambpm.camunda.cloud/view/Release-Master/
@@ -197,7 +198,7 @@ Wait for the following jobs to turn green before continuing with the next step:
 * 7.X-RELEASE-build-camunda-bpm-tags
 * 7.X-RELEASE-build-EE-nightly-tags
 
-## Test Release (QA + *)
+## Test Release
 
 Let the team and QA test the release. Share the test plan spreadsheet with the team. If everything is satisfying with the release, send an email to camundabpm@camunda.com:
 
@@ -208,7 +209,7 @@ the release test passed, you can commit to master again :)
 
 ```
 
-## Test standalone webapps (QA)
+## Test standalone webapps
 
 You have to download the CE standalone webapps
 ([`camunda-webapp-SERVER-standalone-VERSION.war`](https://camunda.org/release/camunda-bpm/))
@@ -253,7 +254,7 @@ After finishing the test compare the process engine configuration in
 of the process engine shipped with the distribution. In general the engines
 should be configure identical.
 
-## Stage new version of the docs (*)
+## Stage new version of the docs
 
 ### Create new Manual Branch
 
@@ -322,7 +323,7 @@ git commit -a -m "chore(release): create 7.12 branch"
 git push origin 7.12
 ```
 
-## Create docs stage and release jobs for new branch (SRE)
+## Create docs stage and release jobs for new branch
 
 Ask SRE to perform the following:
 
@@ -590,11 +591,11 @@ Note: "showAlpha" must be set to false when releasing minor
 
 # Phase 3
 
-## Release Jira (EM, TL)
+## Release Jira
 
 Talk to EM or TL.
 
-## Forward Security Reports  (EM, TL)
+## Forward Security Reports
 
 Determine all security reports for which fixes have are released and forward them to 1) TL 2) EM. They will then take care of publishing security notices. Find all such issues with the following JIRA query:
 
@@ -602,11 +603,11 @@ Determine all security reports for which fixes have are released and forward the
 project = CAM AND fixVersion = <released version> AND type = "Security Report"
 ```
 
-## Add new Version to Delivery Manager (*)
+## Add new Version to Delivery Manager
 
 Select the **Versions** tab on the [Delivery Manager](https://delivery-manager.camunda.com/delivery-manager/) dashboard. Add the latest version to the list of versions.
 
-## Release Maven Central (*)
+## Release Maven Central
 
 We have several CI jobs which upload artifacts to Maven Central into their staging repository section. In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
 
@@ -693,7 +694,7 @@ git commit -a -m "chore(release): release master as latest"
 git push -f origin latest
 ```
 
-##### 4.6 Release Stage (*)
+##### 4.6 Release Stage
 
 * The content will be published to http://stage.docs.camunda.org/manual/latest/
 
@@ -719,7 +720,7 @@ If you are still documenting things that are relevant for 7.12, you need to
 Thanks
 ```
 
-## Push Redirects / URL rewrites adjustments (*)
+## Push Redirects / URL rewrites adjustments
 
 1. Go the [camunda-docs-static](https://github.com/camunda/camunda-docs-static) repository, check that the branch `7.12` is available and [these steps](#adjust-redirects--url-rewrites) were performed.
 2. Merge the `7.12` branch into master:
@@ -729,24 +730,24 @@ git merge 7.12
 git push origin master
 ```
 
-## Adjust Google Custom Search Engine (PM)
+## Adjust Google Custom Search Engine
 
 Talk to PM (Daniel)
 https://cse.google.com/cse/setup/basic?cx=007121298374582869478:yaec0vxmc7e
 
-## Release the Getting Started (*)
+## Release the Getting Started
 
 1. Trigger the [update-get-started-poms](https://release.cambpm.camunda.cloud/job/maintenance/job/update-get-started-poms/), do not forget to enter the correct versions.
 2. Check the repos if everything is correct (including tags).
 3. Go to [Jenkins Camunda Docs Jobs](https://ci.cambpm.camunda.cloud/view/Docs/)
 4. Start job `camunda-docs-release (get-started)`
 
-## Release the Enterprise Download Page (*)
+## Release the Enterprise Download Page
 
 1. Go to [Jenkins Camunda Docs Jobs](https://ci.cambpm.camunda.cloud/view/Docs/)
 2. Start job `camunda-docs-release (enterprise)`
 
-## Release the Community Download Page (*)
+## Release the Community Download Page
 
 > This page also needs to be updated: https://docs.camunda.org/manual/7.11/installation/standalone-webapplication/#download
 
@@ -764,7 +765,7 @@ git push origin live
 
 #### 4. Check the result at http://camunda.com/
 
-## Release the Blog Post (*)
+## Release the Blog Post
 
 1. Before you publish it ensure that the `camunda.org` [download page](https://camunda.org/download/) is up to date. Note: The title of the blogpost must be in the following format: Camunda 7.12.0 released.   
 2. Publish the blog post by merging the branch with the master:
@@ -774,7 +775,7 @@ git checkout master
 git merge 7.12.0
 ```
 
-## Publish the release on Twitter (MKT)
+## Publish the release on Twitter
 
 Let Marketing (Charley) know that a new release is available by sending her the following email (Please **CC Daniel, Roman**):
 
@@ -795,11 +796,11 @@ XX
 
 If you get an out of office reply, tweet yourself by logging into the Camunda BPM Twitter account.
 
-## Send mailings (SUP)
+## Send mailings
 
 Talk to Support (Ilias) or Michael to send the mailings.
 
-## Forum Announcement (*)
+## Forum Announcement
 
 Announce the release in https://forum.camunda.org by posting in the Announcements category linking to the blogpost (adapt elements in bold):
 
@@ -818,7 +819,7 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 
 * time: when the artifacts are built
 
-## Camunda BPM Platform code changes (*)
+## Camunda BPM Platform code changes
 
 * time: when the [jobs](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#ci-tasks) below are ready
 
@@ -893,7 +894,7 @@ In the [sql-scripts][sql-scripts] module of the [camunda/camunda-bpm-platform][c
 
 See this [commit](https://github.com/camunda/camunda-bpm-platform/commit/df0df1688e7582eb89ade6a1fc004505501822b8) for [camunda-bpm-platform][camunda-bpm-platform] and [this one](https://github.com/camunda/camunda-commons/commit/1e4b32952eb01fa1e6108a766cd978cc3ed9571b) for [camunda-commons](https://github.com/camunda/camunda-commons/tree/master).
 
-## CI tasks (SRE)
+## CI tasks
 
 Create an issue for SRE to provide support for the new minor version. Following [steps](https://github.com/camunda-ci/jenkins-job-dsl-seed-jobs/blob/master/docs/NewCamBPMVersion.md) have to be completed.
   * A new (7.X) branch needs to be created on the maintenance repo through the https://release.cambpm.camunda.cloud/job/maintenance/job/RELEASE-create-camunda-bpm-maintenance-branch/ job
