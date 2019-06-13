@@ -533,13 +533,44 @@ Perform the following edits:
 commit and push to branch:
 
 ```sh
-git commit -a -m "chore(release): set 7.12 as default version"
+git commit -am "chore(release): set 7.12 as default version"
 git push origin 7.12
 ```
 
 Merge this branch into master on the release day.
 
-Hint: Essentially, you need to replace all the occurences of the string `7.11` with `7.12`.
+Hint: Essentially, you need to replace all the occurrences of the string `7.11` with `7.12`.
+
+#### Update the documentation smoke tests
+
+We also need to [adjust the smoke tests](https://github.com/camunda/camunda-docs-static/blob/master/test/HttpRedirectionTest.yml) for the URL rewrites that we adjusted before. Please note the examples are given with 7.11 release version and 7.12 next development.
+
+```diff
+--- a/test/HttpRedirectionTest.yml
++++ b/test/HttpRedirectionTest.yml
+https://docs.camunda.org:
+  /:
+-    target: /manual/7.11/
++    target: /manual/7.12/
+    status: 307
+  /manual/:
+-    target: /manual/7.11/
++    target: /manual/7.12/
+    status: 307
+  /manual/reference/bpmn20:
+-    target: /manual/7.11/
++    target: /manual/7.12/
+    status: 307
+```
+
+Commit the changes to the release branch and merge this branch into master on the release day:
+
+```sh
+git commit -am "chore(release): update smoke tests to version 7.12"
+git push origin 7.12
+```
+
+Hint: As mentioned before, you need to replace all the occurrences of the string `7.11` with `7.12`.
 
 ### Stage Enterprise Download Page
 
