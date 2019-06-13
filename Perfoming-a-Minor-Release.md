@@ -871,13 +871,13 @@ When the new version is 7.x, a new instance migration project that performs upgr
 
 ### Create upgrade scripts
 
-In the [sql-scripts][sql-scripts] module of the [camunda/camunda-bpm-platform][camunda-bpm-platform]:
+In the [sql-scripts][sql-scripts] folder of the [camunda/camunda-bpm-platform][camunda-bpm-platform]:
 
 1. Create an empty upgrade script for each supported database following the naming pattern ```${database}_engine_${previousVersion}_to_${currentVersion}```.
 2. Follow this [SQL Development Guide](https://github.com/camunda/camunda-bpm-platform/wiki/SQL-and-DDL-Management#development-1) to set the initial content of the new scripts.
 
 [camunda-bpm-platform]: https://github.com/camunda/camunda-bpm-platform/tree/master
-[sql-scripts]: https://github.com/camunda/camunda-bpm-platform/tree/master/distro/sql-script/upgrade
+[sql-scripts]: https://github.com/camunda/camunda-bpm-platform/tree/master/engine/src/main/resources/org/camunda/bpm/engine/db
 [database-pom]: https://github.com/camunda/camunda-bpm-platform/blob/master/database/pom.xml
 [typed-values-pom]: https://github.com/camunda/camunda-commons/blob/master/typed-values/pom.xml
 [instance-migration]: https://github.com/camunda/camunda-bpm-platform/tree/master/qa/test-db-instance-migration
