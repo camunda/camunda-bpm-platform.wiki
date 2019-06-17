@@ -13,7 +13,7 @@ Best Practices:
 * A test should always have at least one assertion
 * Use fluent AssertJ assertions
 * If possible, use JUnit 4 conventions (e.g. test rule, `ExpectedException` rule)
-* Write blackbox tests based on public API (Tassilo)
+* Write blackbox tests based on public API
   * Avoid writing tests that rely on internal API (e.g. for preparing a certain state)
   * Avoid testing internal API
 * Preferred Annotation order:
