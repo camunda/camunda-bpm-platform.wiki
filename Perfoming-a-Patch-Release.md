@@ -19,6 +19,7 @@ The release procedure has 2 phases:
 - [ ] [Publish the Enterprise Page](#publish-the-enterprise-page)
 - [ ] [Inform EE Customer (Mailchimp)](#inform-ee-customers)
 - [ ] [Close JIRA Tickets in Backlog](#close-jira-tickets-in-backlog)
+- [ ] [Improve this guide](#improve-this-guide) (*)
 
 ## Check Preconditions
 
@@ -191,3 +192,9 @@ XX
 ## Close JIRA Tickets in Backlog
 
 This is a task for the first level support.
+
+## Improve this Guide
+
+If you noticed any errors in the guides, any steps that were left out, please edit this document and keep it up to date.
+
+Note: For the version numbers used here it is ok to leave older versions in.
