@@ -65,6 +65,7 @@ This is done on the release day:
 - [ ] [Publish the release on Twitter](#publish-the-release-on-twitter) (MKT + PM)
 - [ ] [Send Mailings](#send-mailings) (SUP)
 - [ ] [Make a Forum Announcement](#forum-announcement) (*)
+- [ ] [Improve this guide](#improve-this-guide) (*)
 
 ## [Phase 4: After the Release](#phase-4)
 
@@ -843,6 +844,11 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 > Camunda BPM **7.12.0** has been released today.   
 > Read all about it on our blog: **https://blog.camunda.org/post/2019/11/camunda-bpm-7120-released/**.
 
+## Improve this Guide
+
+If you noticed any errors in the guides, any steps that were left out, please edit this document and keep it up to date.
+
+Note: For the version numbers used here it is ok to leave older versions in.
 
 -----
 
