@@ -22,6 +22,7 @@ Steps:
 - [ ] [Inform EE Customers (Mailchimp)](#inform-ee-customer-mailchimp) (IK, MS, TL)
 - [ ] [Twitter](#twitter) (*, CM)
 - [ ] [Forum Announcement](#forum) (*)
+- [ ] [Improve this guide](#improve-this-guide) (*)
 - [ ] [Celebrate the release](#celebrate-the-release) (*)
 
 Steps marked with (*) are to be performed by the "Release Manager".    
@@ -524,6 +525,12 @@ Announce the release in https://forum.camunda.org by posting in the Announcement
 >   
 > Camunda BPM **7.9.0-alpha3** has been released today.   
 > Read all about it on our blog: **https://blog.camunda.org/post/2017/07/camunda-bpm-790-alpha3-released/**.
+
+# Improve this Guide
+
+If you noticed any errors in the guides, any steps that were left out, please edit this document and keep it up to date.
+
+Note: For the version numbers used here it is ok to leave older versions in.
 
 # Present and Celebrate the Release
 
