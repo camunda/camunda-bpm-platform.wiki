@@ -153,40 +153,23 @@ Once the release test has been done, release the enterprise docs by triggering t
 https://ci.cambpm.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(enterprise)/
 
 
-## Inform EE Customers
 
-Find a detailed instruction in confluence: https://app.camunda.com/confluence/display/camBPM/Publish+an+Enterprise+Release+Notification+on+Mailchimp
+## Inform Support Team
 
-## Release the Community Download Page
+Send out following mail in order to inform the support team
 
-Sources are here: https://github.com/camunda/camunda.com-new/live
-
-#### 1. Update ee section in [releases.json](https://github.com/camunda/camunda.com-new/blob/live/data/releases.json) 
-
-#### 2. Push it on `live`
+Subject: [RELEASE-NOTICE] Camunda BPM Patch Release x.x.x
 ```
-git commit -am "chore(download): 7.7.1 released"
-git push origin live
-```
+Hi Support Team,
 
-#### 3. Check the jenkins build at https://app.camunda.com/jenkins/view/All/job/camunda.com-new%20(live)/
+Following patch release version have been released for the Camunda BPM platform:
+- X.X.X
+- X.X.X
 
-#### 4. Check the result at http://camunda.com/
+You can close the respective support issues and trigger the Mailchimp campaign.
 
-## Twitter
-
-Let Ganesh know that a new release is available by sending her the following email (Please **CC Daniel**):
-
-```
-Hi Ganesh,
-
-we have published a new patch release:
-
-* The version is 7.7.1.
-* Use the hash tag #EErelease 
-
-Best,
-XX
+Best Regards
+xxx
 ```
 
 ## Close JIRA Tickets in Backlog
@@ -197,4 +180,4 @@ This is a task for the first level support.
 
 If you noticed any errors in the guides, any steps that were left out, please edit this document and keep it up to date.
 
-Note: For the version numbers used here it is ok to leave older versions in.
+Note: For the version numbers used here it is ok to leave older versions in
