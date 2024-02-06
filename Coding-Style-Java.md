@@ -56,6 +56,46 @@ return new MyClass() {
 * Always use a default branch in switch-case statements, may be omitted for switch statements on enums if all values are used
 * Use the recommended order of modifiers: `public protected private abstract default static final transient volatile synchronized native strictfp`
 
+#### The var keyword
+
+**Allowed:**
+- In new Tests, refactoring of existing code
+- Try with Resources Blocks
+- Initialisation of maps, lists, collections etc where the right side of assignment conveys the type
+- Common boilerplate scenarios (Examples: setup / tearDown methods, iterating over generic types, creating and populating a collection)
+- In small methods (2 - 10 lines) where name conveys intent, usage and behavior is simple.
+- With String literal references
+- To reduce Long class names that can add more noise to the overall readability than value e.g:
+    - Example:
+```java
+CommandInvocationContext commandInvocationContext = new CommandInvocationContext(command, processEngineConfiguration, openNew);
+
+// can be replaced with
+var commandInvocationContext = new CommandInvocationContext(command, processEngineConfiguration, openNew);`
+```
+
+**Try to avoid using the var keyword in the following scenarios:**
+
+- In variable assignments that include a function return call where the reader cannot infer the type from the function's name.
+
+Examples:
+
+```java
+var x = resultOfFunction()` is not allowed cause the reader has to rely on the function to infer the type.
+
+var instance = runtimeService.startProcessInstanceById // OK; the type is conceptually ProcessInstance
+var bpmnString = Bpmn.convertToString(modelInstance); // OK; the type String is conveyed by the function name
+```
+
+**General Guidelines:**
+
+- Use var as a guide to choose better naming when the type is not that important
+- Code should be clear from local reasoning
+- Minimize the scope of local variables
+- Code readability should not depend on IDEs
+- Consider var when the initialiser provides enough context for the reader
+
+
 ### Java Language Features
 
 * Use Diamond Operator (`List<String> list = new ArrayList<>();`), [try-with-resources](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html), underscores in numeric literals when it improves readability
