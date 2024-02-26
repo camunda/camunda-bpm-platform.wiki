@@ -60,11 +60,12 @@ return new MyClass() {
 
 We consider the `var` keyword a good match in the following cases:
 
+- There is no need to backport the code to 7.19 and earlier (var is not supported there)
 - New Tests or refactoring of existing code
 - Try-with-resources blocks
-- Initialization of maps, lists, collections, etc where the right side of the assignment conveys the type
+- Initialization of maps, lists, collections, etc, where the right side of the assignment conveys the type
 - Common boilerplate scenarios, e.g. setup / tearDown methods, iterating over generic types, creating and populating a collection
-- Small methods (2 - 10 lines) where the name conveys intent, usage and behavior is simple.
+- Small methods (2 - 10 lines) where the name conveys intent, usage, and behavior is simple.
 - String literal references
 - Reduce long class names that add more noise to the overall readability than value, e.g:
 ```java
